@@ -119,7 +119,7 @@ Most golf-marketed models list **3,000–7,000 ANSI lumens**. BenQ's lineup span
 
 Compare **ANSI lumens** to ANSI lumens. A number without "ANSI" may be measured differently. Throw ratio still decides where each unit can hang; our [short throw vs standard projector guide](/sim-setup/short-throw-vs-standard-projector-golf/) covers that.
 
-::photo{id="1763031120717-d8373cbc4cdf" alt="Golf balls on green carpet indoors"}
+::photo{id="1762951160993-de1082c7721e" alt="Golfer practicing indoors with putting mats"}
 
 ## Why does room light matter more than lumens?
 
