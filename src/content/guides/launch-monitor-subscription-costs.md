@@ -5,8 +5,8 @@ description: "Yearly plans run from $0 (FlightScope Mevo+) to $599.99 (SkyTrak E
 hub: launch-monitors
 kind: comparison
 image:
-  id: "1763031644012-c4b972600c5d"
-  alt: "Golf putter and golf balls on artificial turf"
+  id: "1591491672853-2210e08a15f5"
+  alt: "Smiling golfer sitting in a golf cart next to her bag"
 published: 2026-12-03
 updated: 2026-12-03
 takeaways:
@@ -123,7 +123,7 @@ Usually **course play**, and on some units **the data you bought it for**. The b
 Garmin's membership, the Foresight+ year bundled with the GC3, and most app-store plans renew automatically. Put the renewal date in your calendar the day you activate a trial: Rapsodo gives 45 days and Bushnell 30.
 :::
 
-::photo{id="1763000918659-5469de3d9d5c" alt="Person putting on an indoor green mat"}
+::photo{id="1761315307561-e2ec45a2bb8a" alt="Golf balls and a wedge on a putting green, seen from above"}
 
 ## What does a launch monitor really cost over 3 years?
 

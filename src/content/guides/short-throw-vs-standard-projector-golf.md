@@ -5,8 +5,8 @@ description: "A 0.8 short throw lens fills a 14 ft wide screen from 11.2 ft, ahe
 hub: sim-setup
 kind: comparison
 image:
-  id: "1728771175581-3cb1e21fac92"
-  alt: "Close-up of a home projector casting light in a dark room"
+  id: "1788145687063-7a37303015de"
+  alt: "Outdoor projector screen with chairs in a backyard at night"
 published: 2026-12-08
 updated: 2026-12-08
 takeaways:
@@ -103,7 +103,7 @@ This is our calculation, not a manufacturer figure. It ignores lens offset and a
 BenQ ranks cart mounts as the highest shadow risk, especially when right- and left-handed golfers share the bay, and notes a bumped cart drifts out of alignment. If you test with a cart, mark its position on the floor and expect to move it to a ceiling mount once you know the distance.
 :::
 
-::photo{id="1685122185154-a9a0119c7d53" alt="Large image projected onto a wall beside a staircase"}
+::photo{id="1721733258290-cac1a9204564" alt="Person lying on a blanket watching a projected screen outdoors"}
 
 ## Where should a short throw projector be mounted?
 

@@ -24,7 +24,7 @@ const answers = guides.filter((g) => g.data.faqs.length).slice(0, 6).map((g) => 
   href: guideUrl(g) + '#faq', q: g.data.faqs[0].q, a: firstSentence(g.data.faqs[0].a), hub: hubOf(g.data.hub).short, accent: hubOf(g.data.hub).accent,
 }));
 const HERO = { id: '1762952078331-a680492cffe3', alt: 'Home golf room with a course on the wall screen and green putting mats on a wooden floor' };
-const TOOL_IMG = { id: '1763003275218-6f2c2d0e741a', alt: 'Person putting on an indoor practice green' };
+const TOOL_IMG = { id: '1647250757300-3c62abcfc2a0', alt: 'Golfer addressing a ball on the fairway at sunset' };
 const calcUrl = '/golf-simulators/golf-simulator-room-size-calculator/';
 const schema = [
   { '@context': 'https://schema.org', ...orgSchema },
@@ -131,7 +131,7 @@ const schema = [
               <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker="Calculator" accent={h.accent} image={t.image} />
             ))}
             {items.map((g) => (
-              <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} dek={g.data.description} kicker={g.data.kind === 'comparison' ? 'Comparison' : g.data.kind === 'buying-guide' ? 'Buying guide' : 'Guide'} accent={h.accent} image={g.data.image} />
+              <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} date={g.data.published} dek={g.data.description} kicker={g.data.kind === 'comparison' ? 'Comparison' : g.data.kind === 'buying-guide' ? 'Buying guide' : 'Guide'} accent={h.accent} image={g.data.image} />
             ))}
             {fill.map((t) => t.image ? (
               <Story variant="card" title={t.t} dek={t.dek} kicker="Upcoming guide" badge={t.d} accent={h.accent} image={t.image} />

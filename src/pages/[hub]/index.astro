@@ -76,7 +76,7 @@ const kindLabel = (k: string) => (k === 'comparison' ? 'Comparison' : k === 'buy
       <div class="section-head"><h2>All {hub.short.toLowerCase()} guides</h2></div>
       <div class="cards">
         {info.tools.map((t) => <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker="Calculator" accent={hub.accent} image={t.image} />)}
-        {guides.map((g) => <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} dek={g.data.description} kicker={kindLabel(g.data.kind)} accent={hub.accent} image={g.data.image} />)}
+        {guides.map((g) => <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} date={g.data.published} dek={g.data.description} kicker={kindLabel(g.data.kind)} accent={hub.accent} image={g.data.image} />)}
       </div>
     </section>}
     <section class="section">

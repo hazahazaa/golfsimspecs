@@ -108,7 +108,7 @@ Keep the swing area out from under the door hardware. You have three ways to do 
 
 Trackman's garage guide adds a simple rule: no doors, beams or storage in the swing area, and as few windows as possible, since daylight washes out the screen.
 
-::photo{id="1763042485152-90f540ca8704" alt="Golf ball on a practice ramp on an indoor putting green"}
+::photo{id="1562204320-c7f5f2a04156" alt="Golf irons in a bag, close-up"}
 
 ## Can you keep a car in a garage with a golf simulator?
 

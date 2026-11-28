@@ -6,8 +6,8 @@ hub: golf-simulators
 kind: guide
 featured: true
 image:
-  id: "1762951359246-04032fbbbf55"
-  alt: "Golfer swinging a club indoors on a hitting mat"
+  id: "1775144581077-ef2b00f156e7"
+  alt: "Golfer swinging in a driving range bay with tall nets behind"
 published: 2026-11-29
 updated: 2026-11-29
 takeaways:
@@ -129,7 +129,7 @@ Where the launch monitor sits changes your depth more than anything else. Units 
 
 The room column comes from Shop Indoor Golf's placement guide, a retailer, so treat it as a planning figure. Manufacturer numbers can be stricter. FlightScope's own E6 setup sheet asks for **18 x 13 x 10 ft** (L x W x H; 5.5 x 4 x 3.1 m) for Mevo+, a foot more ceiling than the retailer lists, plus 1 ft between the unit and the back wall. Trackman puts Trackman 4 at **6–9 ft 6 in** behind the hitting area, 7 ft optimal.
 
-::photo{id="1762951160993-de1082c7721e" alt="Golfer practicing indoors next to putting mats"}
+::photo{id="1646592474151-d3841bff594a" alt="Empty finished basement room with white walls and wood floor"}
 
 ## How wide should a golf simulator room be?
 

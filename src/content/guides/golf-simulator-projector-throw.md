@@ -5,8 +5,8 @@ description: "Throw distance = throw ratio × image width. A 12 ft wide image ne
 hub: sim-setup
 kind: guide
 image:
-  id: "1763002947756-1e5c1fa4dc6e"
-  alt: "Man practicing putting on an indoor green mat"
+  id: "1768502171609-a51a20ea027a"
+  alt: "Projector mounted on a ceiling bracket, lens lit"
 published: 2026-12-04
 updated: 2026-12-04
 takeaways:
@@ -119,7 +119,7 @@ Carl's Place uses the same math: a 9 ft tall screen is 16 ft wide in 16:9 and 12
 
 The LK936ST and TK700STi are native 16:9 (3840 × 2160). Throw a 16:9 image onto a 4:3 screen and you either letterbox it, with an unlit band top and bottom, or zoom it until it spills past the sides. BenQ lists a Screen Fill feature on the AH500ST for 1:1, 4:3, 16:10 and 16:9 screens, which is one way around the mismatch. Pick the screen ratio to match the projector, not the other way around.
 
-::photo{id="1763031120717-d8373cbc4cdf" alt="Golf balls on green carpet indoors"}
+::photo{id="1515603403036-f3d35f75ca52" alt="Person standing beside a ceiling-mounted projector and a pull-down screen"}
 
 ## Where should you mount a golf simulator projector safely?
 

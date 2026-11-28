@@ -5,8 +5,8 @@ description: "Radar units track the ball from 6–9 ft behind you; camera units 
 hub: launch-monitors
 kind: comparison
 image:
-  id: "1782936429929-52afffb78e04"
-  alt: "Golf ball sitting on a tee in green grass"
+  id: "1505794718076-13e166c01a33"
+  alt: "Silhouette of a golfer swinging under a sunset sky"
 published: 2026-12-02
 updated: 2026-12-02
 takeaways:
@@ -106,7 +106,7 @@ Placement is close and fixed. Garmin puts the R50 about 1.5 ft (0.5 m) to the si
 
 Club data usually needs markers. Bushnell requires club markers for club data, Garmin includes club tracking stickers with the R50, and Uneekor ships 1,280 club stickers it calls optional. Bushnell's page argues cameras image impact directly, while radar relies on algorithms to estimate it. Treat that as the maker's case, not a test result.
 
-::photo{id="1763031382553-a4a8672b378f" alt="Golf putter and golf balls on green artificial turf"}
+::photo{id="1656799273164-3e499b47cded" alt="Basket of range balls tipped over next to an iron"}
 
 ## Radar vs photometric: how do they compare indoors?
 

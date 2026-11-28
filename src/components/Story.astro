@@ -41,5 +41,6 @@ const Tag = variant === 'lead' ? 'h2' : 'h3';
     <Tag class="hl">{href ? <a href={href}>{title}</a> : title}</Tag>
     {dek && variant !== 'row' && <p class="dek">{dek}</p>}
     {variant === 'lead' && date && <p class="byline">By <strong>GolfSimSpecs Editors</strong>, updated {fmt(date)}</p>}
+    {variant !== 'lead' && date && <p class="card-meta">GolfSimSpecs Editors · <time datetime={date.toISOString().slice(0, 10)}>{fmt(date)}</time></p>}
   </div>
 </article>

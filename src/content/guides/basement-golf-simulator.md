@@ -99,7 +99,7 @@ Worked example: drywall at **8 ft 6 in (2.59 m)**, a duct soffit **10 in** deep 
 Before you buy anything, stand on the mat you'll use, where the tee will go, and make slow full swings with your driver, finish included. Basement ceilings hide pipes and wiring behind drywall. A swing that clips one can break the club, damage a line or send the ball back at you.
 :::
 
-::photo{id="1763043445102-0766411b505d" alt="Putter behind a golf ball on an indoor putting green"}
+::photo{id="1759173084016-08b0fffd377c" alt="Finished basement with a pool table, wood ceiling and a window"}
 
 ## What do you do about support posts?
 

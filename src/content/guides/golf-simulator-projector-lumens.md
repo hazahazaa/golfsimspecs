@@ -5,8 +5,8 @@ description: "BenQ puts the minimum at 3,000 lumens for an 8–9 ft tall screen 
 hub: sim-setup
 kind: guide
 image:
-  id: "1478720568477-152d9b164e26"
-  alt: "Projector beam shining through haze in a dark room"
+  id: "1721733259332-6cf31a73bb0d"
+  alt: "Friends watching a big projected screen outdoors in the evening"
 published: 2026-12-11
 updated: 2026-12-11
 takeaways:
@@ -119,7 +119,7 @@ Most golf-marketed models list **3,000–7,000 ANSI lumens**. BenQ's lineup span
 
 Compare **ANSI lumens** to ANSI lumens. A number without "ANSI" may be measured differently. Throw ratio still decides where each unit can hang; our [short throw vs standard projector guide](/sim-setup/short-throw-vs-standard-projector-golf/) covers that.
 
-::photo{id="1762951160993-de1082c7721e" alt="Golfer practicing indoors with putting mats"}
+::photo{id="1774538272529-53562925d6bd" alt="Projected image on a wall in a dark living room"}
 
 ## Why does room light matter more than lumens?
 

@@ -5,8 +5,8 @@ description: "Indoors, 5 ball numbers are measured at launch: speed, launch angl
 hub: launch-monitors
 kind: guide
 image:
-  id: "1690288505632-bb7f38d663d4"
-  alt: "Golf ball resting next to a golf club head"
+  id: "1535132011086-b8818f016104"
+  alt: "Golfer in a yellow shirt following through after a drive"
 published: 2026-12-07
 updated: 2026-12-07
 takeaways:

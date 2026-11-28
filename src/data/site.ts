@@ -45,7 +45,7 @@ export const HUBS = [
     blurb: 'Projector throw ratio and brightness, impact screen sizes, hitting mats and turf, nets and enclosures.',
     accent: 'screen',
     coming: ['Golf simulator projector throw calculator', 'Impact screen size guide', 'Golf hitting mat buying guide'],
-    image: { id: '1762951633228-46014b766e8b', alt: 'Two golf hitting mats with balls on a wooden floor' } as null | { id: string; alt: string },
+    image: { id: '1604049878752-c90bf1620dfb', alt: 'Golfer placing a ball on a tee on a driving range hitting mat' } as null | { id: string; alt: string },
   },
 ] as const;
 

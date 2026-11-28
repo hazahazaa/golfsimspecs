@@ -429,3 +429,5 @@ a.kicker:hover { color: var(--ink); }
 .tool-promo p { margin: 0 0 18px; max-width: 62ch; color: var(--text-2); }
 .tool-promo .kicker { margin: 0; }
 @media (max-width: 720px) { .tool-promo { grid-template-columns: minmax(0, 1fr); } .tool-photo { min-height: 0; aspect-ratio: 16 / 9; } .tool-copy { padding: 22px 20px; } }
+
+.card-meta { margin: 10px 0 0; font-size: 13px; color: var(--text-3); }

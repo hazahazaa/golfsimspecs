@@ -133,7 +133,7 @@ The pattern lines up with published guidance: most golfers land between 8.5 and 
 Measure to the lowest obstacle over the hitting area, not to the drywall: beams, ducts, light fixtures, sprinkler heads, and in a garage the door track and opener. Then do slow full swings with your driver, finish included, before you buy anything. A swing that hits a joist can break a club, damage the ceiling or send a ball back at you.
 :::
 
-::photo{id="1762950891047-71950c788609" alt="Putting green with golf balls and holes"}
+::photo{id="1535131749006-b7f58c99034b" alt="Golfer at the top of a full driver swing on a tee box"}
 
 ## How do you measure your own swing height?
 

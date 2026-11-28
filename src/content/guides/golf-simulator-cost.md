@@ -142,7 +142,7 @@ The cheapest units tend to lock key data behind a subscription. Rapsodo says mea
 
 Bushnell and Foresight list different Gold prices, so plan on the higher one. For what each tier unlocks, see our [launch monitor subscription costs guide](/launch-monitors/launch-monitor-subscription-costs/).
 
-::photo{id="1567017175336-13e59c9524e7" alt="Shadow of a person standing in front of a window"}
+::photo{id="1675106643681-da7ad12e926f" alt="Set of golf clubs in a carry bag"}
 
 ## What does a golf simulator cost over three years?
 

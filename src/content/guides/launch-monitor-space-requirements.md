@@ -5,8 +5,8 @@ description: "Radar units like the Garmin R10 sit 6–8 ft behind the ball; came
 hub: launch-monitors
 kind: guide
 image:
-  id: "1763114696334-6efac2769d6b"
-  alt: "Golf club and golf ball on a putting green next to a small device"
+  id: "1624456844739-f4949b946645"
+  alt: "Golfer finishing a swing on a hilltop tee"
 published: 2026-11-30
 updated: 2026-11-30
 takeaways:
@@ -132,7 +132,7 @@ FlightScope's own E6 setup sheet lists a lower minimum space of 18 ft long × 13
 Mark the tee spot first with tape, then measure back to the unit and forward to the screen. Most fit problems come from measuring the room and forgetting that the screen sits 1 ft off the wall and the hitting mat isn't at the back.
 :::
 
-::photo{id="1763002487829-a177254d758e" alt="Golf ball dispenser with golf balls on green turf indoors"}
+::photo{id="1696104470342-b1ed3afe8381" alt="Golfer swinging on a fairway at golden hour"}
 
 ## How much width and ceiling does a launch monitor setup need?
 
