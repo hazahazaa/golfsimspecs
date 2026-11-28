@@ -7,8 +7,8 @@ export const SITE = {
   email: 'editors@golfsimspecs.com',
   indexNowKey: '2d0e91e1d92e73c8e04018b6ee853a34',
   // Fill these once the properties exist; scripts only load when set.
-  ga4Id: '',
-  clarityId: '',
+  ga4Id: 'G-PFQSSNB6JD',
+  clarityId: 'zkubyluo0o',
   launched: '2026-11-29',
 };
 
