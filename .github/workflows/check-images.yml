@@ -1,0 +1,21 @@
+name: Check Unsplash images
+on:
+  push:
+    branches: [main]
+    paths: ['src/content/guides/**']
+  workflow_dispatch:
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every image id in guides must load
+        run: |
+          ids=$(grep -rhoE "(id: *['\"]|id=\")[0-9]{10,13}-[0-9a-f]{12}" src/content/guides | grep -oE "[0-9]{10,13}-[0-9a-f]{12}" | sort -u)
+          fail=0
+          for id in $ids; do
+            code=$(curl -s -o /dev/null -w '%{http_code} %{content_type}' "https://images.unsplash.com/photo-$id?w=400")
+            echo "$id $code"
+            case "$code" in "200 image/"*) ;; *) fail=1 ;; esac
+          done
+          exit $fail
