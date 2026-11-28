@@ -1,0 +1,33 @@
+name: Scheduled publish
+on:
+  schedule:
+    - cron: '23 14 * * *' # every day 14:23 UTC (22:23 Bali), offset from RecoverySpecs (13:07)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: publish
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Find guides due today
+        id: due
+        run: node scripts/due-today.mjs >> "$GITHUB_OUTPUT"
+      - name: Commit publish marker (triggers Cloudflare Pages build)
+        if: steps.due.outputs.count != '0'
+        run: |
+          echo "${{ steps.due.outputs.today }} ${{ steps.due.outputs.slugs }}" >> .publish/log.txt
+          git config user.name "golfsimspecs-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .publish/log.txt
+          git commit -m "Scheduled publish: ${{ steps.due.outputs.slugs }}"
+          git push
+      - name: Ping IndexNow once live
+        if: steps.due.outputs.count != '0'
+        run: |
+          sleep 120
+          node scripts/indexnow.mjs ${{ steps.due.outputs.urls }}

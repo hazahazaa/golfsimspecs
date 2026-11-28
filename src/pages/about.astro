@@ -1,0 +1,20 @@
+---
+import Page from '../layouts/Page.astro';
+import { SITE } from '../data/site';
+---
+<Page title="About GolfSimSpecs" h1="About GolfSimSpecs" description="Who is behind GolfSimSpecs, why we built a spec-driven guide site for home golf simulators and launch monitors, and how the site is funded." updated="November 29, 2026">
+  <p>GolfSimSpecs publishes buying guides for home golf simulators: launch monitors, projectors, impact screens, hitting mats, enclosures and complete packages. A simulator is an expensive purchase that has to fit a real room, and most product roundups skip the measurements that decide whether it will.</p>
+  <p>We built the site around those numbers. Every guide starts from manufacturer spec sheets, setup manuals and published space requirements, and shows the math behind every estimate: ceiling height for a full swing, distance behind or beside the ball, projector throw, screen size and total cost.</p>
+  <h2>Who we are</h2>
+  <p>GolfSimSpecs is a small independent editorial team. We started it after comparing launch monitor spacing charts, projector throw ratios and screen sizes and finding that most "best of" lists skipped the numbers that decide whether a setup works in a garage, a basement or a spare room. Meet the <a href="/editorial-team/">editorial team</a> and read our <a href="/how-we-research/">research methodology</a>.</p>
+  <h2>What we don't do</h2>
+  <ul>
+    <li>We don't pretend to have run tests we haven't run. Our guides are desk research. If we test a product hands-on in the future, the page will say exactly how and when.</li>
+    <li>We don't accept payment for placement or positive coverage.</li>
+    <li>We don't invent scores, reviews or prices.</li>
+  </ul>
+  <h2>How the site is funded</h2>
+  <p>GolfSimSpecs is reader-supported. Some links to retailers and brands are affiliate links: if you buy through them, we may earn a commission at no extra cost to you. Commissions never decide what we recommend. Details are in our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+  <h2>Get in touch</h2>
+  <p>Corrections, questions and suggestions are welcome at <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. If you spot an error in a spec or a calculation, tell us and we'll fix it and note the change.</p>
+</Page>

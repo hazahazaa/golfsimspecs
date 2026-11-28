@@ -1,0 +1,83 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import Story from '../../components/Story.astro';
+import { HUBS } from '../../data/site';
+import { breadcrumbSchema, abs } from '../../lib/schema';
+import { liveGuides, guideUrl } from '../../lib/content';
+
+const INTROS: Record<string, { title: string; h1: string; description: string; intro: string[]; tools: { name: string; href: string; dek: string; image?: { id: string; alt: string } }[] }> = {
+  'golf-simulators': {
+    title: 'Home Golf Simulator Guides: Room Size, Setups & Costs',
+    h1: 'Golf simulators',
+    description: 'Spec-driven home golf simulator guides: room size and ceiling height, enclosure and package costs, and what each budget buys, with the math shown.',
+    intro: [
+      'A home golf simulator is a room project before it is a gadget. These guides start with the numbers that decide fit: ceiling height for a full driver swing, room width and depth, where the launch monitor and projector go, and what a complete setup costs.',
+    ],
+    tools: [],
+  },
+  'launch-monitors': {
+    title: 'Launch Monitor Guides: Radar vs Camera, Space & Data',
+    h1: 'Launch monitors',
+    description: 'Independent launch monitor guides: radar vs photometric, which ball and club data each measures, the space it needs indoors, and subscription costs.',
+    intro: [
+      'Launch monitor marketing leads with accuracy claims. What decides whether one works in your room is the technology (radar or camera), how far behind or beside the ball it must sit, which data it measures directly, and what the software subscription costs every year.',
+    ],
+    tools: [],
+  },
+  'sim-setup': {
+    title: 'Golf Simulator Projectors, Screens & Mats: The Specs',
+    h1: 'Projectors, screens & mats',
+    description: 'Golf simulator setup guides built on specs: projector throw ratio and lumens, impact screen size, hitting mats, turf and enclosures, for any room.',
+    intro: [
+      'The parts around the launch monitor decide how a simulator looks and feels. These guides cover projector throw ratio and placement, brightness for your room, impact screen size and aspect ratio, and the hitting mat that protects your joints.',
+    ],
+    tools: [],
+  },
+};
+
+export async function getStaticPaths() {
+  return HUBS.map((h) => ({ params: { hub: h.slug }, props: { hub: h } }));
+}
+
+const { hub } = Astro.props;
+const info = INTROS[hub.slug];
+const guides = (await liveGuides()).filter((g) => g.data.hub === hub.slug);
+const path = `/${hub.slug}/`;
+const crumbs = [{ name: hub.name, href: path }];
+const items = [...guides.map((g) => ({ name: g.data.h1, url: abs(guideUrl(g)) })), ...info.tools.map((t) => ({ name: t.name, url: abs(t.href) }))];
+const schema = [
+  breadcrumbSchema(crumbs),
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: hub.name, description: info.description, url: abs(path),
+    mainEntity: { '@type': 'ItemList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: it.url })) } },
+];
+const kindLabel = (k: string) => (k === 'comparison' ? 'Comparison' : k === 'buying-guide' ? 'Buying guide' : 'Guide');
+---
+<Base title={info.title} description={info.description} schema={schema}>
+  <header class={`hub-hero drawn ${hub.accent}`}>
+    <svg class="tracer-arc" viewBox="0 0 600 320" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+      <path d="M40 300 C 160 40, 420 10, 590 90" fill="none" stroke="#c8f04a" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14" />
+      <circle cx="40" cy="300" r="14" fill="#ffffff" />
+    </svg>
+    <div class="wrap">
+      <Crumbs items={crumbs} />
+      <h1>{info.h1}</h1>
+      {info.intro.map((p) => <p>{p}</p>)}
+    </div>
+  </header>
+  <div class={`wrap ${hub.accent}`}>
+    {(guides.length > 0 || info.tools.length > 0) && <section class="section">
+      <div class="section-head"><h2>All {hub.short.toLowerCase()} guides</h2></div>
+      <div class="cards">
+        {info.tools.map((t) => <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker="Calculator" accent={hub.accent} image={t.image} />)}
+        {guides.map((g) => <Story variant="card" href={guideUrl(g)} title={g.data.h1} dek={g.data.description} kicker={kindLabel(g.data.kind)} accent={hub.accent} image={g.data.image} />)}
+      </div>
+    </section>}
+    <section class="section">
+      <div class="section-head"><h2>Coming up</h2><a href="/contact/">Suggest a topic</a></div>
+      <div class="cards">
+        {hub.coming.map((t) => <div class="card empty"><span>In research</span><strong>{t}</strong></div>)}
+      </div>
+    </section>
+  </div>
+</Base>

@@ -1,0 +1,22 @@
+{
+  "name": "golfsimspecs",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "node scripts/seo-check.mjs",
+    "build:check": "astro build && node scripts/seo-check.mjs"
+  },
+  "dependencies": {
+    "@astrojs/rss": "^4.0.19",
+    "@astrojs/sitemap": "^3.2.0",
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/inter-tight": "^5.3.0",
+    "astro": "^5.0.0",
+    "remark-directive": "^3.0.1",
+    "unist-util-visit": "^5.2.0"
+  }
+}

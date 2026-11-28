@@ -1,0 +1,139 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import Disclosure from '../../components/Disclosure.astro';
+import Story from '../../components/Story.astro';
+import { HUBS, EDITORIAL } from '../../data/site';
+import Mark from '../../components/Mark.astro';
+import { articleSchema, breadcrumbSchema, faqSchema } from '../../lib/schema';
+import { liveGuides, guideUrl } from '../../lib/content';
+import { unsplash, srcset, photoPage } from '../../lib/img';
+
+export async function getStaticPaths() {
+  const guides = await liveGuides();
+  return guides.map((entry) => ({ params: { hub: entry.data.hub, slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content, headings } = await render(entry);
+const d = entry.data;
+const hub = HUBS.find((h) => h.slug === d.hub)!;
+const path = `/${d.hub}/${entry.id}/`;
+const crumbs = [{ name: hub.name, href: `/${hub.slug}/` }, { name: d.h1, href: path }];
+const fmt = (date: Date) => date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+const minutes = Math.max(3, Math.round((entry.body ?? '').split(/\s+/).length / 230));
+const all = await liveGuides();
+const related = d.related.map((id) => all.find((g) => g.id === id)).filter(Boolean) as typeof all;
+const toc = headings.filter((h) => h.depth === 2);
+const hero = d.image ? unsplash(d.image.id, 1200, 675) : undefined;
+const hasPicks = (entry.body ?? '').includes('::::picks');
+const showAnswer = d.takeaways.length > 0 && !hasPicks;
+const kindLabel = d.kind === 'comparison' ? 'Comparison' : d.kind === 'buying-guide' ? 'Buying guide' : 'Guide';
+const schema = [
+  articleSchema({ title: d.h1, description: d.description, path, published: d.published, updated: d.updated, section: hub.name, image: hero }),
+  breadcrumbSchema(crumbs),
+  ...(d.faqs.length ? [faqSchema(d.faqs)] : []),
+];
+---
+<Base title={d.title} description={d.description} type="article" schema={schema} published={d.published.toISOString()} modified={d.updated.toISOString()} image={hero}>
+  <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
+  <div class={`wrap ${hub.accent}`}>
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <a class="kicker" href={`/${hub.slug}/`}>{hub.name}</a>
+      <h1>{d.h1}</h1>
+      <p class="dek">{d.description}</p>
+      <div class="meta">
+        <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
+        <span>Updated <time datetime={d.updated.toISOString()}>{fmt(d.updated)}</time></span>
+        <span>{minutes} min read</span>
+        {d.sources.length > 0 && <a class="checked" href="#sources">Checked against {d.sources.length} sources</a>}
+      </div>
+      {toc.length > 2 && (
+        <nav class="jump" aria-label="Jump to section">
+          <span>Jump to</span>
+          {showAnswer && <a href="#short-answer">Short answer</a>}
+          {toc.map((h) => <a href={`#${h.slug}`}>{h.text.replace(/\?$/, '')}</a>)}
+          {d.faqs.length > 0 && <a href="#faq">FAQ</a>}
+        </nav>
+      )}
+    </header>
+    {d.image && (
+      <figure class="hero">
+        <div class="ph"><img src={hero} srcset={srcset(d.image.id, [640, 1200, 1800], 16 / 9)} sizes="(max-width: 1248px) 100vw, 1200px" alt={d.image.alt} width="1200" height="675" fetchpriority="high" /></div>
+        <figcaption>{d.image.alt}. Photo: <a href={photoPage(d.image.id)} rel="nofollow noopener" target="_blank">Unsplash</a></figcaption>
+      </figure>
+    )}
+    <div class="art-grid">
+      <article class="prose">
+        <Disclosure />
+        {showAnswer && (
+          <section class="answer" aria-label="The short answer">
+            <h2 id="short-answer">The short answer</h2>
+            <ul>{d.takeaways.map((t) => <li set:html={t} />)}</ul>
+          </section>
+        )}
+        <Content />
+        {related[0] && (
+          <aside class="inline-related" data-inline-related>
+            <a href={guideUrl(related[0])}>
+              {related[0].data.image && <img src={unsplash(related[0].data.image.id, 240, 240)} alt="" width="120" height="120" loading="lazy" />}
+              <span><em>Related</em><strong>{related[0].data.h1}</strong></span>
+            </a>
+          </aside>
+        )}
+        {d.faqs.length > 0 && (
+          <section class="faq">
+            <h2 id="faq">Frequently asked questions</h2>
+            {d.faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+          </section>
+        )}
+        <AuthorBox />
+        {d.sources.length > 0 && (
+          <section class="sources" id="sources">
+            <h2>Sources</h2>
+            <ol>{d.sources.map((s) => <li><a href={s.url} rel="nofollow noopener" target="_blank">{s.title}</a></li>)}</ol>
+          </section>
+        )}
+      </article>
+      {toc.length > 2 && (
+        <nav class="toc" aria-label="On this page">
+          <h2>In this {kindLabel.toLowerCase()}</h2>
+          <ol>
+            {toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}
+            {d.faqs.length > 0 && <li><a href="#faq">FAQ</a></li>}
+          </ol>
+        </nav>
+      )}
+    </div>
+    {related.length > 0 && (
+      <section class="section more">
+        <div class="section-head"><h2>Keep reading</h2></div>
+        <div class="cards">
+          {related.map((r) => {
+            const rh = HUBS.find((h) => h.slug === r.data.hub)!;
+            return <Story variant="card" href={guideUrl(r)} title={r.data.h1} dek={r.data.description} kicker={rh.name} kickerHref={`/${rh.slug}/`} accent={rh.accent} image={r.data.image} />;
+          })}
+        </div>
+      </section>
+    )}
+  </div>
+  <script is:inline>
+    (function () {
+      var bar = document.getElementById('progress-bar'), art = document.querySelector('.prose');
+      if (bar && art) {
+        var tick = function () {
+          var r = art.getBoundingClientRect(), total = r.height - innerHeight;
+          var p = total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 1;
+          bar.style.transform = 'scaleX(' + p + ')';
+        };
+        addEventListener('scroll', tick, { passive: true }); addEventListener('resize', tick); tick();
+      }
+      var box = document.querySelector('[data-inline-related]');
+      var h2s = document.querySelectorAll('.prose > h2');
+      if (box && h2s.length > 3) h2s[2].parentNode.insertBefore(box, h2s[2]);
+    })();
+  </script>
+</Base>

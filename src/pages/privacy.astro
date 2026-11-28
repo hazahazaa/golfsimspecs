@@ -1,0 +1,27 @@
+---
+import Page from '../layouts/Page.astro';
+import { SITE } from '../data/site';
+---
+<Page title="Privacy Policy" h1="Privacy Policy" description="What data GolfSimSpecs collects, how analytics and affiliate cookies work, and your choices." updated="November 29, 2026">
+  <p>This policy explains what information is collected when you visit golfsimspecs.com and how it's used.</p>
+  <h2>Information we collect</h2>
+  <ul>
+    <li><strong>Server and security logs.</strong> Our hosting and security provider (Cloudflare) processes technical data such as IP address, browser type and pages requested in order to deliver the site and protect it from abuse.</li>
+    <li><strong>Analytics.</strong> We may use Google Analytics and Microsoft Clarity to understand how visitors use the site (pages viewed, time on page, scrolls and clicks, approximate location, device type). These tools use cookies or similar technologies. We use the data in aggregate to improve our guides and don't use it to identify you.</li>
+    <li><strong>Affiliate links.</strong> When you click an affiliate link, the retailer or affiliate network may set a cookie to credit the referral. Their privacy policies apply on their sites.</li>
+    <li><strong>Email.</strong> If you email us, we keep your message and address to reply and to handle corrections.</li>
+  </ul>
+  <p>Our calculators run entirely in your browser; the numbers you enter aren't sent to us.</p>
+  <h2>What we don't do</h2>
+  <p>We don't sell your personal information, and we don't run user accounts or collect payment details.</p>
+  <h2>Your choices</h2>
+  <ul>
+    <li>You can block or delete cookies in your browser settings.</li>
+    <li>You can opt out of Google Analytics with Google's browser add-on (tools.google.com/dlpage/gaoptout).</li>
+    <li>Depending on where you live (for example California under the CCPA/CPRA, or Canada under PIPEDA), you may have rights to access or delete personal information. Email us and we'll respond within 30 days.</li>
+  </ul>
+  <h2>Children</h2>
+  <p>This site isn't directed at children under 13, and we don't knowingly collect their information.</p>
+  <h2>Changes and contact</h2>
+  <p>We'll update this page if our practices change. Questions: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+</Page>

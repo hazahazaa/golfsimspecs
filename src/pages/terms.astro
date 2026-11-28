@@ -1,0 +1,19 @@
+---
+import Page from '../layouts/Page.astro';
+import { SITE } from '../data/site';
+---
+<Page title="Terms of Use" h1="Terms of Use" description="Terms for using GolfSimSpecs guides and calculators: information only, accuracy of specs and prices, third-party links and intellectual property." updated="November 29, 2026">
+  <p>By using golfsimspecs.com you agree to these terms.</p>
+  <h2>Information only</h2>
+  <p>Our content is general information to help you research purchases. It isn't structural, electrical or legal advice. Swinging a club indoors carries real risk: check ceiling height and clearances, follow your product's manual, and have mounts and wiring installed by a qualified professional.</p>
+  <h2>Accuracy</h2>
+  <p>We work hard to keep specs, prices and calculations accurate, but manufacturers change products and prices change constantly. Always confirm details with the manufacturer or retailer before buying. Calculator results are estimates based on the inputs and assumptions shown.</p>
+  <h2>Third-party links</h2>
+  <p>We link to other websites, including retailers through affiliate links. We aren't responsible for their content, products, prices or policies.</p>
+  <h2>Intellectual property</h2>
+  <p>Text, tables, calculators and design on this site belong to {SITE.name}. You may quote short excerpts with a link back to the source page. Please don't republish full guides.</p>
+  <h2>Limitation of liability</h2>
+  <p>To the extent allowed by law, {SITE.name} isn't liable for losses arising from use of the site or reliance on its content.</p>
+  <h2>Contact</h2>
+  <p><a href={`mailto:${SITE.email}`}>{SITE.email}</a></p>
+</Page>

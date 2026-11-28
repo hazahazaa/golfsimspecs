@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { HUBS } from '../data/site';
+---
+<Base title="Page not found" description="This page doesn't exist." noindex>
+  <div class="wrap"><div class="page prose" style="padding:48px 0">
+    <h1>Page not found</h1>
+    <p>The page you're looking for doesn't exist or has moved. Try one of these:</p>
+    <ul>
+      {HUBS.map((h) => <li><a href={`/${h.slug}/`}>{h.name}</a></li>)}
+    </ul>
+  </div></div>
+</Base>

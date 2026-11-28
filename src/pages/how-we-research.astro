@@ -1,0 +1,35 @@
+---
+import Page from '../layouts/Page.astro';
+import { SITE } from '../data/site';
+---
+<Page title="How We Research Our Buying Guides" h1="How We Research" description="Our methodology: which sources we use, how we calculate room size, projector throw and setup cost, how we choose products, and how often we update." updated="November 29, 2026">
+  <p>This page explains exactly how GolfSimSpecs guides are put together, so you can judge how much weight to give them.</p>
+
+  <h2>1. Specs come from primary documents</h2>
+  <p>We pull specifications from manufacturer spec sheets, setup manuals, space requirement charts and warranty documents, not from retailer listings or other review sites. Where two sources disagree (for example, a brand's FAQ and its manual giving different distances behind the ball), we show both and tell you to follow your product's current manual.</p>
+
+  <h2>2. Calculations are shown, with assumptions</h2>
+  <p>Room sizes, distances and costs come from simple, published formulas:</p>
+  <ul>
+    <li><strong>Projector throw:</strong> throw distance = throw ratio × image width.</li>
+    <li><strong>Image height:</strong> width × 9 ÷ 16 for a 16:9 picture, width × 3 ÷ 4 for 4:3.</li>
+    <li><strong>Ceiling height:</strong> the golfer's height plus the club's arc at the top of the swing, with the manufacturer's stated minimum where one exists.</li>
+    <li><strong>Setup cost:</strong> the sum of each component's list price on the date shown, plus any required software subscription per year.</li>
+  </ul>
+  <p>Our calculators let you replace every assumption with your own measurements.</p>
+
+  <h2>3. Accuracy claims are qualified</h2>
+  <p>Launch monitor brands publish their own accuracy figures. We report them as the manufacturer's claim, say which data points are measured and which are calculated, and cite independent comparisons when they exist.</p>
+
+  <h2>4. What we don't claim</h2>
+  <p>As of today, our guides are desk research: specs, manuals, data and published studies. We don't claim hands-on lab testing we haven't done, and we don't invent scores. If we add hands-on testing later, each review will state what we tested, how and for how long.</p>
+
+  <h2>5. How we choose products to recommend</h2>
+  <p>When we publish product recommendations, we rank on fit-deciding specs first (space required, data measured, indoor performance, subscription cost, warranty and support), then price and owner-reported reliability. Whether a brand has an affiliate program plays no part in the ranking. Products without one can and do appear.</p>
+
+  <h2>6. Updates and corrections</h2>
+  <p>We review every guide at least every six months, and sooner when prices, models or data change. The "Updated" date at the top of each page reflects a real content review. Spot a mistake? Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> and we'll correct it.</p>
+
+  <h2>7. Tools we use</h2>
+  <p>We use software, including AI writing and research assistants, to help gather documents, draft and check calculations. A person reviews every page, checks every number against its source and is accountable for what's published.</p>
+</Page>

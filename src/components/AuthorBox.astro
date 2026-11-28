@@ -1,0 +1,11 @@
+---
+import Mark from './Mark.astro';
+import { EDITORIAL } from '../data/site';
+---
+<aside class="author-box" aria-label="About this guide">
+  <span class="avatar"><Mark id="ab" /></span>
+  <div>
+    <strong><a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.team}</a></strong>
+    <p>Every guide is built from manufacturer spec sheets, setup manuals and published space requirements, with each figure checked against the sources listed below. We haven't tested these products hands-on, and we say so. <a href="/how-we-research/">How we research</a></p>
+  </div>
+</aside>

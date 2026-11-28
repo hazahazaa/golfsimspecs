@@ -1,0 +1,138 @@
+---
+import Base from '../layouts/Base.astro';
+import Story from '../components/Story.astro';
+import { SITE, HUBS } from '../data/site';
+import { orgSchema, abs } from '../lib/schema';
+import { liveGuides, guideUrl } from '../lib/content';
+
+const guides = await liveGuides();
+const lead = guides.find((g) => g.data.featured) ?? guides[0];
+const latest = guides.filter((g) => g !== lead).slice(0, 4);
+const hubOf = (slug: string) => HUBS.find((h) => h.slug === slug)!;
+const firstSentence = (t: string) => {
+  const parts = t.split(/(?<=[.!?])\s+(?=[A-Z])/);
+  let out = '';
+  for (const p of parts) { out += (out ? ' ' : '') + p; if (out.length >= 90) break; }
+  return out.trim();
+};
+const answers = guides.filter((g) => g.data.faqs.length).slice(0, 6).map((g) => ({
+  href: guideUrl(g) + '#faq', q: g.data.faqs[0].q, a: firstSentence(g.data.faqs[0].a), hub: hubOf(g.data.hub).short, accent: hubOf(g.data.hub).accent,
+}));
+const schema = [
+  { '@context': 'https://schema.org', ...orgSchema },
+  { '@context': 'https://schema.org', '@type': 'WebSite', '@id': abs('/#website'), name: SITE.name, url: SITE.url, description: SITE.description, publisher: { '@id': abs('/#organization') }, inLanguage: 'en-US' },
+];
+---
+<Base title={`${SITE.name}: Home Golf Simulator & Launch Monitor Guides`} description={SITE.description} schema={schema}>
+  <div class="wrap">
+    <h1 class="sr-only">GolfSimSpecs: home golf simulator and launch monitor guides</h1>
+    {lead ? (
+      <section class="front" aria-label="Top stories">
+        <Story variant="lead" href={guideUrl(lead)} title={lead.data.h1} dek={lead.data.description}
+          kicker={hubOf(lead.data.hub).name} kickerHref={`/${lead.data.hub}/`} accent={hubOf(lead.data.hub).accent}
+          image={lead.data.image} date={lead.data.updated} eager />
+        <div class="latest">
+          <h2>Latest</h2>
+          {latest.map((g) => (
+            <Story variant="row" href={guideUrl(g)} title={g.data.h1} kicker={hubOf(g.data.hub).short} accent={hubOf(g.data.hub).accent} image={g.data.image} />
+          ))}
+        </div>
+      </section>
+    ) : (
+      <section class="intro-front" aria-label="About this site">
+        <svg class="intro-arc" viewBox="0 0 420 360" aria-hidden="true">
+          <rect x="250" y="30" width="160" height="250" rx="4" fill="none" stroke="var(--rule)" stroke-width="3" />
+          <path d="M30 320 C 120 120, 260 70, 395 110" fill="none" stroke="var(--track)" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14" />
+          <circle cx="30" cy="320" r="13" fill="var(--card)" stroke="var(--ink)" stroke-width="3" />
+          <rect x="0" y="342" width="420" height="14" fill="var(--track)" />
+        </svg>
+        <p class="kicker">Home golf simulators, by the numbers</p>
+        <p class="intro-hl">Will a simulator fit your room? We do the math before you buy.</p>
+        <p class="dek">Ceiling height for a full driver swing, space behind or beside the ball for each launch monitor, projector throw, screen size and what a complete setup really costs. Built from manufacturer specs, with every formula shown.</p>
+      </section>
+    )}
+
+    {answers.length > 0 && (
+      <section class="section" aria-labelledby="sec-qa">
+        <div class="section-head"><h2 id="sec-qa">Quick answers</h2><a href="/how-we-research/">How we get the numbers</a></div>
+        <div class="qa">
+          {answers.map((a) => (
+            <a href={a.href} class={a.accent}>
+              <span class="kicker">{a.hub}</span>
+              <strong>{a.q}</strong>
+              <span>{a.a}</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+
+  <section class="band" aria-labelledby="calc-title">
+    <div class="wrap">
+      <div>
+        <h2 id="calc-title">Where does the projector go?</h2>
+        <p>Throw distance is the projector's throw ratio times the width of the image. Enter your screen width and your projector's throw ratio from its spec sheet to see how far from the screen the lens has to sit.</p>
+        <p class="band-note">Formula: distance = throw ratio × image width. Image height assumes a 16:9 picture (width × 9 ÷ 16) or 4:3 (width × 3 ÷ 4).</p>
+      </div>
+      <form class="mini" id="mini" onsubmit="return false" aria-label="Projector throw distance">
+        <div class="fields">
+          <label>Image width (ft)<input id="m-w" type="number" min="3" max="20" step="0.5" value="10" inputmode="decimal" /></label>
+          <label>Throw ratio<input id="m-r" type="number" min="0.2" max="3" step="0.01" value="0.5" inputmode="decimal" /></label>
+          <label>Aspect
+            <select id="m-a">
+              <option value="16:9" selected>16:9</option>
+              <option value="4:3">4:3</option>
+            </select>
+          </label>
+        </div>
+        <div class="out" aria-live="polite"><strong id="m-out">5.0 ft</strong><span>lens to screen, image <b id="m-h">5.6 ft</b> tall</span></div>
+        <div class="scale" aria-hidden="true"></div>
+      </form>
+    </div>
+  </section>
+
+  <div class="wrap">
+    {HUBS.map((h) => {
+      const items = guides.filter((g) => g.data.hub === h.slug && g !== lead).slice(0, 3);
+      const fill = h.coming.slice(0, Math.max(0, 3 - items.length));
+      return (
+        <section class={`section ${h.accent}`} aria-labelledby={`sec-${h.slug}`}>
+          <div class="section-head">
+            <h2 id={`sec-${h.slug}`}>{h.name}</h2>
+            <a href={`/${h.slug}/`}>All {h.short.toLowerCase()} guides</a>
+          </div>
+          <p class="hub-blurb">{h.blurb}</p>
+          <div class="cards">
+            {items.map((g) => (
+              <Story variant="card" href={guideUrl(g)} title={g.data.h1} dek={g.data.description} kicker={g.data.kind === 'comparison' ? 'Comparison' : g.data.kind === 'buying-guide' ? 'Buying guide' : 'Guide'} accent={h.accent} image={g.data.image} />
+            ))}
+            {fill.map((t) => (
+              <div class="card empty"><span>In research</span><strong>{t}</strong></div>
+            ))}
+          </div>
+        </section>
+      );
+    })}
+
+    <section class="trust" aria-label="How we work">
+      <div><h3>Specs from the source</h3><p>Launch monitor spacing, projector throw ratios, screen sizes and enclosure dimensions come from manufacturer manuals and spec sheets, not from other review sites.</p></div>
+      <div><h3>The math, shown</h3><p>Room size, ceiling height and setup cost are worked out in the open, with the assumptions stated, so you can redo them with your own measurements.</p></div>
+      <div><h3>No paid placements</h3><p>Brands can't buy a spot in our guides. If a link earns us a commission, we say so at the top of the page. <a href="/how-we-research/">How we research</a></p></div>
+    </section>
+  </div>
+
+  <script is:inline>
+    (function () {
+      var w = document.getElementById('m-w'), r = document.getElementById('m-r'), a = document.getElementById('m-a');
+      function run() {
+        var width = +w.value || 0, ratio = +r.value || 0;
+        var h = a.value === '4:3' ? width * 3 / 4 : width * 9 / 16;
+        document.getElementById('m-out').textContent = (width * ratio).toFixed(1) + ' ft';
+        document.getElementById('m-h').textContent = h.toFixed(1) + ' ft';
+      }
+      [w, r, a].forEach(function (el) { el.addEventListener('input', run); });
+      run();
+    })();
+  </script>
+</Base>

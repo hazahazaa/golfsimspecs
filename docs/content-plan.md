@@ -1,0 +1,147 @@
+# Content plan (124 topics)
+
+Search volumes are NOT filled in yet: no keyword tool access at launch (Nov 2026). Add Google Keyword Planner US volumes when available and re-order inside each phase. Priority logic for a new domain: phase 1 = long-tail, spec/measurement questions and calculators that a new site can rank for and AI engines cite; phase 2 = "best X" money pages once programs are approved; phase 3 = brand-vs-brand and model pages.
+
+Mark done as `[x] slug (published date)`. One article per day, never more. Tools/data pages (.astro) count separately (1 per week).
+
+## Phase 1: authority guides (write in this order)
+
+### Golf simulators (hub: golf-simulators)
+- [ ] golf-simulator-room-size: minimum width, depth, ceiling height by handedness and launch monitor type
+- [ ] golf-simulator-ceiling-height: ceiling height for a driver swing by golfer height (formula + table)
+- [ ] golf-simulator-cost: what $1k, $5k, $10k, $20k+ buys (component-by-component table)
+- [ ] garage-golf-simulator: garage dimensions, door clearance, heat/cold, car parking
+- [ ] basement-golf-simulator: low ceilings, posts, flooring, egress
+- [ ] golf-simulator-package-vs-diy: price math, what packages include and leave out
+- [ ] golf-simulator-enclosure-vs-net: safety, footprint, cost
+- [ ] golf-simulator-software-guide: GSPro, E6 Connect, Awesome Golf, TGC 2019; costs per year and PC needs
+- [ ] golf-simulator-pc-requirements: GPU/CPU for each software, 4K vs 1080p
+- [ ] golf-simulator-for-small-spaces: what works under 9 ft ceilings and 10 ft widths
+- [ ] golf-simulator-left-and-right-handed: center vs offset hitting position, width needed
+- [ ] golf-simulator-flooring: subfloor, foam, turf thickness
+- [ ] golf-simulator-lighting: lux, glare on screen, camera-based monitor needs
+- [ ] golf-simulator-soundproofing: impact noise, neighbors, apartments
+- [ ] golf-simulator-for-apartments: noise, floor load, lease issues
+- [ ] outdoor-golf-simulator: patio/backyard setups, weather, sun on screen
+- [ ] golf-simulator-electricity-cost: projector + PC + monitor kWh per hour (tool)
+- [ ] golf-simulator-home-value: does it add resale value (evidence-based, cautious)
+- [ ] golf-simulator-insurance-and-safety: ricochet, ceilings, homeowner insurance questions
+- [ ] golf-simulator-vs-driving-range-cost: break-even math vs range buckets and sim bars
+- [ ] golf-simulator-vs-golf-membership: cost per round comparison
+- [ ] portable-golf-simulator: setups you can take down, footprint
+- [ ] golf-simulator-putting: putting on sims, greens, accuracy limits
+- [ ] golf-simulator-for-kids-and-families
+- [ ] golf-simulator-maintenance: screen care, turf replacement, calibration
+- [ ] golf-simulator-financing: 0% offers, what to check (no financial advice)
+
+### Launch monitors (hub: launch-monitors)
+- [ ] radar-vs-photometric-launch-monitor: how Doppler radar and camera units measure, indoor pros/cons
+- [ ] launch-monitor-space-requirements: distance behind or beside the ball by model (table)
+- [ ] launch-monitor-measured-vs-calculated-data: which metrics each unit measures directly
+- [ ] launch-monitor-subscription-costs: yearly fees by brand, what's locked without them
+- [ ] launch-monitor-accuracy-explained: how accuracy claims are made, what tolerances mean
+- [ ] spin-rate-explained: why spin matters indoors, metallic dots / RPT balls
+- [ ] launch-monitor-ball-requirements: marked balls, dots, stickers by model
+- [ ] launch-monitor-indoor-vs-outdoor: radar flight distance needs vs camera units
+- [ ] launch-monitor-under-1000: what you give up below $1,000 (spec table)
+- [ ] launch-monitor-under-2000
+- [ ] launch-monitor-for-beginners: which data matters at each handicap
+- [ ] launch-monitor-for-lefties: setup changes by technology
+- [ ] launch-monitor-club-data: club path, face angle, attack angle: who measures what
+- [ ] launch-monitor-putting-data
+- [ ] launch-monitor-battery-life-and-power
+- [ ] launch-monitor-app-compatibility: which sim software works with which monitor
+- [ ] smash-factor-explained
+- [ ] carry-vs-total-distance: how sims model roll
+- [ ] launch-monitor-tariffs-and-prices-2026: price changes, where data is public
+- [ ] used-launch-monitor-buying-guide: transfer of subscriptions, warranty
+
+### Projectors, screens & mats (hub: sim-setup)
+- [ ] golf-simulator-projector-throw: throw ratio, distance, keystone, ceiling vs floor mount (tool)
+- [ ] short-throw-vs-standard-projector-golf
+- [ ] golf-simulator-projector-lumens: brightness by room light
+- [ ] golf-simulator-projector-resolution: 1080p vs 4K for sims, input lag
+- [ ] golf-simulator-projector-mount: height, offset, ball-strike safety
+- [ ] golf-impact-screen-size-guide: 16:9 vs 4:3 vs 5:4, sizes vs room
+- [ ] impact-screen-materials: layers, noise, bounce-back, durability
+- [ ] golf-hitting-mat-buying-guide: turf types, pile height, joint stress, sizes
+- [ ] hitting-mat-vs-hitting-strip
+- [ ] golf-simulator-turf: putting turf vs fairway turf
+- [ ] golf-net-vs-impact-screen
+- [ ] golf-simulator-side-barriers-and-padding
+- [ ] golf-simulator-tv-vs-projector: using a TV/monitor instead
+- [ ] golf-simulator-cable-management-and-pc-placement
+- [ ] golf-simulator-ball-tray-and-tees
+
+## Tools and data pages (.astro, 1 per week, publish directly)
+- [ ] golf-simulator-room-size-calculator (golf-simulators): room fit check by height, handedness, monitor type
+- [ ] golf-simulator-projector-throw-calculator (sim-setup): throw distance, image size, mount height
+- [ ] ceiling-height-calculator-golf-swing (golf-simulators)
+- [ ] golf-simulator-cost-calculator (golf-simulators): package builder with component prices (dated)
+- [ ] launch-monitor-comparison-table (launch-monitors): sortable specs database, measured vs calculated
+- [ ] launch-monitor-space-chart (launch-monitors): distance behind/beside ball by model
+- [ ] golf-simulator-software-cost-table (golf-simulators): yearly fees by software and monitor
+- [ ] impact-screen-size-calculator (sim-setup)
+- [ ] golf-sim-electricity-cost-calculator (golf-simulators)
+- [ ] golf-simulator-vs-range-break-even (golf-simulators)
+
+## Phase 2: money pages (only after affiliate approval)
+- [ ] best-golf-simulator-for-home
+- [ ] best-golf-simulator-under-5000
+- [ ] best-golf-simulator-under-10000
+- [ ] best-golf-simulator-package
+- [ ] best-garage-golf-simulator
+- [ ] best-launch-monitor-for-home-simulator
+- [ ] best-launch-monitor-under-1000
+- [ ] best-launch-monitor-under-2000
+- [ ] best-radar-launch-monitor
+- [ ] best-photometric-launch-monitor
+- [ ] best-portable-launch-monitor
+- [ ] best-golf-simulator-projector
+- [ ] best-short-throw-projector-for-golf
+- [ ] best-golf-impact-screen
+- [ ] best-golf-hitting-mat
+- [ ] best-golf-simulator-enclosure
+- [ ] best-golf-net-for-home
+- [ ] best-golf-simulator-software
+- [ ] best-putting-green-for-simulator
+- [ ] best-golf-simulator-for-small-spaces
+- [ ] best-golf-simulator-for-beginners
+- [ ] best-golf-simulator-gifts (Q4 only)
+
+## Phase 3: comparisons and model pages (after ~60 pages)
+- [ ] garmin-r10-vs-rapsodo-mlm2pro
+- [ ] skytrak-plus-vs-garmin-r10
+- [ ] skytrak-plus-vs-bushnell-launch-pro
+- [ ] garmin-r50-vs-skytrak-plus
+- [ ] foresight-gc3-vs-bushnell-launch-pro
+- [ ] uneekor-eye-mini-vs-foresight-gc3
+- [ ] trackman-vs-foresight-for-home
+- [ ] rapsodo-mlm2pro-vs-mevo-plus
+- [ ] flightscope-mevo-plus-vs-garmin-r10
+- [ ] square-golf-vs-garmin-r10
+- [ ] gspro-vs-e6-connect
+- [ ] awesome-golf-vs-e6-connect
+- [ ] carls-place-vs-shop-indoor-golf-packages
+- [ ] benq-vs-optoma-short-throw-golf
+- [ ] golf-simulator-package-comparison-table
+- [ ] garmin-r10-indoor-setup
+- [ ] rapsodo-mlm2pro-indoor-setup
+- [ ] skytrak-plus-room-requirements
+- [ ] bushnell-launch-pro-room-requirements
+- [ ] foresight-gc3-room-requirements
+- [ ] uneekor-room-requirements
+- [ ] mevo-plus-indoor-setup
+- [ ] trackman-4-indoor-requirements
+
+Total: 61 phase-1 guides + 10 tools + 22 money pages + 23 comparisons/model pages = 116, plus 8 seasonal/refresh slots below = 124.
+
+## Seasonal and refresh slots
+- [ ] golf-simulator-black-friday-what-to-check (Oct)
+- [ ] golf-simulator-winter-setup (Oct)
+- [ ] golf-simulator-buying-timeline (Sep)
+- [ ] launch-monitor-new-models-2027 (when announced)
+- [ ] golf-simulator-trends-2027 (Jan)
+- [ ] golf-simulator-tax-and-business-use (cautious, no tax advice) (Jan)
+- [ ] commercial-vs-home-golf-simulator (anytime)
+- [ ] golf-simulator-glossary (anytime)

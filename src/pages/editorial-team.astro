@@ -1,0 +1,40 @@
+---
+import Page from '../layouts/Page.astro';
+import { SITE, EDITORIAL } from '../data/site';
+import { abs, orgSchema } from '../lib/schema';
+import { liveGuides, guideUrl } from '../lib/content';
+const guides = await liveGuides();
+const schema = [{
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  name: EDITORIAL.team,
+  url: abs(`/${EDITORIAL.slug}/`),
+  about: { ...orgSchema },
+}];
+---
+<Page title="GolfSimSpecs Editorial Team: Who Writes Our Guides" h1="Our editorial team" description="Who writes and checks GolfSimSpecs guides, the standards every page has to meet before it's published, and how to reach the editors with a correction." schema={schema} updated="November 29, 2026">
+  <p>GolfSimSpecs guides are written and checked by a small independent editorial team. We publish under the team name rather than individual bylines: what you should judge us on is whether every number on the page holds up against its source, and every page lists those sources so you can check.</p>
+
+  <h2>What every guide has to pass before it's published</h2>
+  <ol>
+    <li><strong>Primary sources only.</strong> Launch monitor spacing, field of view, projector throw ratios, screen sizes and warranties come from manufacturer manuals and spec sheets, not from retailer listings or other review sites.</li>
+    <li><strong>Math shown.</strong> Every room-size, throw-distance and cost estimate shows its formula and assumptions, so you can redo it with your own numbers.</li>
+    <li><strong>Figures re-checked.</strong> Before a page goes live, each figure is checked against the source it cites.</li>
+    <li><strong>Honest about testing.</strong> Our guides are desk research today. We don't claim hands-on tests, scores or reviews we haven't done.</li>
+    <li><strong>Reviewed on a schedule.</strong> Every guide is reviewed at least every six months. The "Updated" date only changes when the content was actually reviewed.</li>
+  </ol>
+
+  <h2>How we use tools</h2>
+  <p>We use software, including AI research and writing assistants, to gather documents, draft and run calculations. An editor checks every page and is accountable for what we publish. More detail in <a href="/how-we-research/">how we research</a>.</p>
+
+  <h2>Independence</h2>
+  <p>Brands can't pay for coverage or placement. When we earn a commission from a link, the page says so at the top. See our <a href="/affiliate-disclosure/">affiliate disclosure</a>.</p>
+
+  <h2>Corrections and contact</h2>
+  <p>Found a wrong spec, a broken calculation or an outdated price? Email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. We fix confirmed errors and note the change on the page.</p>
+
+  <h2>Our guides</h2>
+  {guides.length > 0 ? <ul>
+    {guides.map((g) => <li><a href={guideUrl(g)}>{g.data.h1}</a></li>)}
+  </ul> : <p>Our first guides publish from late November 2026, one per day.</p>}
+</Page>
