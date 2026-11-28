@@ -2,7 +2,7 @@
 
 Texts to paste by hand once Lucas says "envoie". Nothing here has been sent.
 
-## localgolfsims.com (contact form: https://localgolfsims.com/contact)
+## localgolfsims.com (contact form: https://localgolfsims.com/contact): SENT 2026-11-28
 Topic: Resource suggestion for your golf simulator guides
 
 Hi Local Golf Sims team,
