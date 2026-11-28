@@ -5,7 +5,9 @@ import Crumbs from '../../components/Crumbs.astro';
 import Story from '../../components/Story.astro';
 import { HUBS } from '../../data/site';
 import { breadcrumbSchema, abs } from '../../lib/schema';
-import { liveGuides, guideUrl } from '../../lib/content';
+import { liveGuides, guideUrl, isLive, cardTitle } from '../../lib/content';
+import { getCollection } from 'astro:content';
+import { unsplash, srcset } from '../../lib/img';
 
 const INTROS: Record<string, { title: string; h1: string; description: string; intro: string[]; tools: { name: string; href: string; dek: string; image?: { id: string; alt: string } }[] }> = {
   'golf-simulators': {
@@ -52,32 +54,37 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'CollectionPage', name: hub.name, description: info.description, url: abs(path),
     mainEntity: { '@type': 'ItemList', itemListElement: items.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.name, url: it.url })) } },
 ];
+const queued = (await getCollection('guides')).filter((g) => g.data.hub === hub.slug && !g.data.draft && !isLive(g)).sort((a, b) => a.data.published.valueOf() - b.data.published.valueOf());
+const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const kindLabel = (k: string) => (k === 'comparison' ? 'Comparison' : k === 'buying-guide' ? 'Buying guide' : 'Guide');
 ---
 <Base title={info.title} description={info.description} schema={schema}>
-  <header class={`hub-hero drawn ${hub.accent}`}>
-    <svg class="tracer-arc" viewBox="0 0 600 320" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-      <path d="M40 300 C 160 40, 420 10, 590 90" fill="none" stroke="#c8f04a" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14" />
-      <circle cx="40" cy="300" r="14" fill="#ffffff" />
-    </svg>
+  <header class="hub-hero">
+    {hub.image && (
+      <div class="ph" aria-hidden="true">
+        <img src={unsplash(hub.image.id, 1600, 700)} srcset={srcset(hub.image.id, [800, 1600, 2200], 1600 / 700)} sizes="100vw" width="1600" height="700" alt="" loading="eager" fetchpriority="high" decoding="async" />
+      </div>
+    )}
     <div class="wrap">
       <Crumbs items={crumbs} />
       <h1>{info.h1}</h1>
       {info.intro.map((p) => <p>{p}</p>)}
     </div>
   </header>
-  <div class={`wrap ${hub.accent}`}>
+  <div class="wrap">
     {(guides.length > 0 || info.tools.length > 0) && <section class="section">
       <div class="section-head"><h2>All {hub.short.toLowerCase()} guides</h2></div>
       <div class="cards">
         {info.tools.map((t) => <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker="Calculator" accent={hub.accent} image={t.image} />)}
-        {guides.map((g) => <Story variant="card" href={guideUrl(g)} title={g.data.h1} dek={g.data.description} kicker={kindLabel(g.data.kind)} accent={hub.accent} image={g.data.image} />)}
+        {guides.map((g) => <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} dek={g.data.description} kicker={kindLabel(g.data.kind)} accent={hub.accent} image={g.data.image} />)}
       </div>
     </section>}
     <section class="section">
-      <div class="section-head"><h2>Coming up</h2><a href="/contact/">Suggest a topic</a></div>
+      <div class="section-head"><h2>Coming up</h2><a href="/contact/">Suggest a topic <span aria-hidden="true">→</span></a></div>
       <div class="cards">
-        {hub.coming.map((t) => <div class="card empty"><span>In research</span><strong>{t}</strong></div>)}
+        {queued.length > 0
+          ? queued.map((g) => <Story variant="card" title={cardTitle(g)} dek={g.data.description} kicker="Upcoming guide" badge={`Coming ${fmt(g.data.published)}`} accent={hub.accent} image={g.data.image} />)
+          : hub.coming.map((t) => <div class="card empty"><span>In research</span><strong>{t}</strong></div>)}
       </div>
     </section>
   </div>

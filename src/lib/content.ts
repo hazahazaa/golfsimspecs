@@ -13,3 +13,6 @@ export async function liveGuides() {
 }
 
 export const guideUrl = (g: Guide) => `/${g.data.hub}/${g.id}/`;
+
+/** Short headline for cards: the SEO title without the year tag, e.g. "Golf Simulator Room Size: Minimum Dimensions". */
+export const cardTitle = (g: Guide) => g.data.title.replace(/\s*\((?:19|20)\d{2}[^)]*\)/, '').replace(/\s{2,}/g, ' ').trim();

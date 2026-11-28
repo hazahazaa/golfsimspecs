@@ -27,7 +27,7 @@ export const HUBS = [
     blurb: 'Full home simulator setups: room size, enclosures, package costs and what each budget really buys.',
     accent: 'turf',
     coming: ['Golf simulator room size guide', 'How much does a home golf simulator cost?', 'Garage golf simulator: what fits'],
-    image: null as null | { id: string; alt: string },
+    image: { id: '1762955178856-dfd83bdbed45', alt: 'Living room with a golf course on a wall screen and a putting mat on the floor' } as null | { id: string; alt: string },
   },
   {
     slug: 'launch-monitors',
@@ -36,7 +36,7 @@ export const HUBS = [
     blurb: 'Radar vs camera, the data each one measures, the space it needs behind or beside the ball, and subscription costs.',
     accent: 'tracer',
     coming: ['Radar vs photometric launch monitors', 'Launch monitor space requirements', 'Launch monitor subscription costs'],
-    image: null as null | { id: string; alt: string },
+    image: { id: '1562204320-31975a5e09ce', alt: 'Close-up of a golf ball on a wooden tee in the grass' } as null | { id: string; alt: string },
   },
   {
     slug: 'sim-setup',
@@ -45,7 +45,7 @@ export const HUBS = [
     blurb: 'Projector throw ratio and brightness, impact screen sizes, hitting mats and turf, nets and enclosures.',
     accent: 'screen',
     coming: ['Golf simulator projector throw calculator', 'Impact screen size guide', 'Golf hitting mat buying guide'],
-    image: null as null | { id: string; alt: string },
+    image: { id: '1762951633228-46014b766e8b', alt: 'Two golf hitting mats with balls on a wooden floor' } as null | { id: string; alt: string },
   },
 ] as const;
 

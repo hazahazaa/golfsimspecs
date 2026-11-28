@@ -3,7 +3,8 @@ import Base from '../layouts/Base.astro';
 import Story from '../components/Story.astro';
 import { SITE, HUBS } from '../data/site';
 import { orgSchema, abs } from '../lib/schema';
-import { liveGuides, guideUrl, isLive } from '../lib/content';
+import { liveGuides, guideUrl, isLive, cardTitle } from '../lib/content';
+import { unsplash, srcset } from '../lib/img';
 import { getCollection } from 'astro:content';
 import { TOOLS } from '../data/tools';
 
@@ -22,6 +23,9 @@ const firstSentence = (t: string) => {
 const answers = guides.filter((g) => g.data.faqs.length).slice(0, 6).map((g) => ({
   href: guideUrl(g) + '#faq', q: g.data.faqs[0].q, a: firstSentence(g.data.faqs[0].a), hub: hubOf(g.data.hub).short, accent: hubOf(g.data.hub).accent,
 }));
+const HERO = { id: '1762952078331-a680492cffe3', alt: 'Home golf room with a course on the wall screen and green putting mats on a wooden floor' };
+const TOOL_IMG = { id: '1763003275218-6f2c2d0e741a', alt: 'Person putting on an indoor practice green' };
+const calcUrl = '/golf-simulators/golf-simulator-room-size-calculator/';
 const schema = [
   { '@context': 'https://schema.org', ...orgSchema },
   { '@context': 'https://schema.org', '@type': 'WebSite', '@id': abs('/#website'), name: SITE.name, url: SITE.url, description: SITE.description, publisher: { '@id': abs('/#organization') }, inLanguage: 'en-US' },
@@ -38,37 +42,39 @@ const schema = [
         <div class="latest">
           <h2>Latest</h2>
           {latest.map((g) => (
-            <Story variant="row" href={guideUrl(g)} title={g.data.h1} kicker={hubOf(g.data.hub).short} accent={hubOf(g.data.hub).accent} image={g.data.image} />
+            <Story variant="row" href={guideUrl(g)} title={cardTitle(g)} kicker={hubOf(g.data.hub).short} accent={hubOf(g.data.hub).accent} image={g.data.image} />
           ))}
         </div>
       </section>
     ) : (
       <section class="intro-front" aria-label="About this site">
-        <svg class="intro-arc" viewBox="0 0 420 360" aria-hidden="true">
-          <rect x="250" y="30" width="160" height="250" rx="4" fill="none" stroke="var(--rule)" stroke-width="3" />
-          <path d="M30 320 C 120 120, 260 70, 395 110" fill="none" stroke="var(--track)" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 14" />
-          <circle cx="30" cy="320" r="13" fill="var(--card)" stroke="var(--ink)" stroke-width="3" />
-          <rect x="0" y="342" width="420" height="14" fill="var(--track)" />
-        </svg>
-        <p class="kicker">Home golf simulators, by the numbers</p>
-        <p class="intro-hl">Will a simulator fit your room? We do the math before you buy.</p>
-        <p class="dek">Ceiling height for a full driver swing, space behind or beside the ball for each launch monitor, projector throw, screen size and what a complete setup really costs. Built from manufacturer specs, with every formula shown.</p>
-        <p class="intro-cta"><a class="btn-tool" href="/golf-simulators/golf-simulator-room-size-calculator/">Check if your room fits</a><a class="link-more" href="/how-we-research/">How we get the numbers</a></p>
+        <div class="intro-copy">
+          <p class="kicker">Home golf simulators, by the numbers</p>
+          <p class="intro-hl">Will a simulator fit your room? We do the math before you buy.</p>
+          <p class="dek">Ceiling height for a full driver swing, space for each launch monitor, projector throw and what a complete setup really costs. Built from manufacturer specs, with every formula shown.</p>
+          <p class="intro-cta"><a class="btn-tool" href={calcUrl}>Check if your room fits</a><a class="link-more" href="/how-we-research/">How we get the numbers</a></p>
+        </div>
+        <figure class="intro-photo">
+          <img src={unsplash(HERO.id, 1100, 900)} srcset={srcset(HERO.id, [560, 1100, 1600], 1100 / 900)} sizes="(max-width: 980px) 100vw, 540px" width="1100" height="900" alt={HERO.alt} loading="eager" fetchpriority="high" decoding="async" />
+        </figure>
       </section>
     )}
 
-    <section class="tool-promo turf" aria-labelledby="tool-title">
-      <div>
+    <section class="tool-promo" aria-labelledby="tool-title">
+      <a class="tool-photo" href={calcUrl} tabindex="-1" aria-hidden="true">
+        <img src={unsplash(TOOL_IMG.id, 640, 440)} srcset={srcset(TOOL_IMG.id, [320, 640, 960], 640 / 440)} sizes="(max-width: 720px) 100vw, 300px" width="640" height="440" alt={TOOL_IMG.alt} loading="lazy" decoding="async" />
+      </a>
+      <div class="tool-copy">
         <p class="kicker">Free tool</p>
-        <h2 id="tool-title">Golf simulator room size calculator</h2>
-        <p>Enter your ceiling height, room width and depth, your height and handedness. It checks swing clearance and each launch monitor's published space needs, and tells you what fits.</p>
+        <h2 id="tool-title"><a href={calcUrl}>Golf simulator room size calculator</a></h2>
+        <p>Enter your ceiling height, room width and depth, your height and handedness. It checks swing clearance and each launch monitor's published space needs, then tells you what fits.</p>
+        <a class="btn-tool" href={calcUrl}>Open the calculator</a>
       </div>
-      <a class="btn-tool" href="/golf-simulators/golf-simulator-room-size-calculator/">Open the calculator</a>
     </section>
 
     {answers.length > 0 && (
       <section class="section" aria-labelledby="sec-qa">
-        <div class="section-head"><h2 id="sec-qa">Quick answers</h2><a href="/how-we-research/">How we get the numbers</a></div>
+        <div class="section-head"><h2 id="sec-qa">Quick answers</h2><a href="/how-we-research/">How we get the numbers <span aria-hidden="true">→</span></a></div>
         <div class="qa">
           {answers.map((a) => (
             <a href={a.href} class={a.accent}>
@@ -110,14 +116,14 @@ const schema = [
     {HUBS.map((h) => {
       const tools = TOOLS.filter((t) => t.hub === h.slug).slice(0, 1);
       const items = guides.filter((g) => g.data.hub === h.slug && g !== lead).slice(0, 3 - tools.length);
-      const next = queued.filter((g) => g.data.hub === h.slug).map((g) => ({ t: g.data.h1, d: `Coming ${fmt(g.data.published)}` }));
-      const pool = next.length ? next : h.coming.map((t) => ({ t, d: 'In research' }));
+      const next = queued.filter((g) => g.data.hub === h.slug).map((g) => ({ t: cardTitle(g), d: `Coming ${fmt(g.data.published)}`, image: g.data.image, dek: g.data.description }));
+      const pool = next.length ? next : h.coming.map((t) => ({ t, d: 'In research', image: undefined, dek: undefined }));
       const fill = pool.slice(0, Math.max(0, 3 - items.length - tools.length));
       return (
         <section class={`section ${h.accent}`} aria-labelledby={`sec-${h.slug}`}>
           <div class="section-head">
             <h2 id={`sec-${h.slug}`}>{h.name}</h2>
-            <a href={`/${h.slug}/`}>All {h.short.toLowerCase()} guides</a>
+            <a href={`/${h.slug}/`}>All {h.short.toLowerCase()} guides <span aria-hidden="true">→</span></a>
           </div>
           <p class="hub-blurb">{h.blurb}</p>
           <div class="cards">
@@ -125,9 +131,11 @@ const schema = [
               <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker="Calculator" accent={h.accent} image={t.image} />
             ))}
             {items.map((g) => (
-              <Story variant="card" href={guideUrl(g)} title={g.data.h1} dek={g.data.description} kicker={g.data.kind === 'comparison' ? 'Comparison' : g.data.kind === 'buying-guide' ? 'Buying guide' : 'Guide'} accent={h.accent} image={g.data.image} />
+              <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} dek={g.data.description} kicker={g.data.kind === 'comparison' ? 'Comparison' : g.data.kind === 'buying-guide' ? 'Buying guide' : 'Guide'} accent={h.accent} image={g.data.image} />
             ))}
-            {fill.map((t) => (
+            {fill.map((t) => t.image ? (
+              <Story variant="card" title={t.t} dek={t.dek} kicker="Upcoming guide" badge={t.d} accent={h.accent} image={t.image} />
+            ) : (
               <div class="card empty"><span>{t.d}</span><strong>{t.t}</strong></div>
             ))}
           </div>

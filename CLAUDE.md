@@ -72,8 +72,10 @@ Scaled content abuse (many thin near-duplicate pages), keyword stuffing, doorway
 
 ## Design rules
 - Light and dark themes (toggle in the header, saved in localStorage). Use the CSS variables in `src/styles/global.css` (`--paper`, `--card`, `--mist`, `--text`, `--ink`, `--rule`…); never hard-code `#fff` or other colours in pages, or dark mode breaks.
-- Palette: graphite bay (`--surface-dark`, `--basalt`), turf green (`--track`, tone `turf`), ball-tracer red (`--ember`, tone `tracer`), screen blue (`--glacier`, tone `screen`), lime `--lime` for the logo accent on dark only. Mowing-stripe rule (`--thermal`). No navy.
-- Amber (`.btn-cta`) is reserved for affiliate buy buttons only.
+- Look: editorial and photo-led (owner request 2026-11-28: nothing that looks AI-generated). Neutral graphite/paper, **one** muted turf-green accent (`--track`, `--track-ink`) for buttons, links and small highlights. No colour-coded sections, no coloured top bars on cards, no red/blue accents, no decorative SVG doodles (tracer arcs, stripes). The `tone="turf|tracer|screen"` classes still exist but all map to the same accent. Red (`--ember`) only for genuine warnings/cons.
+- Every card shows a photo (Unsplash), rounded 10–16px; upcoming guides show their hero photo with a "Coming <date>" badge. Card headlines use `cardTitle()` (SEO title without the year), not the long h1. Hubs have a photo header (`HUBS[].image` in `src/data/site.ts`). Kickers are small uppercase grey labels without dots.
+- Never reuse the same photo on two cards of one page; avoid photos with visible brand logos (e.g. Topgolf bays).
+- Amber (`.btn-cta`) is reserved for affiliate buy buttons only; `.btn-tool` (green) for tools.
 - Fonts: Archivo Variable (display, wide, 800–900), Inter Tight Variable (text).
 - Logo: graphite tile with white ball + lime tracer arc + turf strip, then GOLFSIM (ink) / SPECS (turf; lime on dark), Archivo 125% width, weight 900, uppercase. Sources `brand/logo-wordmark.svg`, `brand/favicon-tile.svg`. Components: `Logo.astro`, `Mark.astro`. Never a single-letter monogram.
 
