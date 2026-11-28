@@ -5,8 +5,8 @@ description: "Radar units track the ball from 6–9 ft behind you; camera units 
 hub: launch-monitors
 kind: comparison
 image:
-  id: "1763111118127-5107b8f38b1e"
-  alt: "Golf putter with golf balls and tees on green turf"
+  id: "1782936429929-52afffb78e04"
+  alt: "Golf ball sitting on a tee in green grass"
 published: 2026-12-02
 updated: 2026-12-02
 takeaways:

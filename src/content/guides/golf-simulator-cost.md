@@ -5,8 +5,8 @@ description: "Home golf simulator launch monitors listed from $399.99 to $4,999.
 hub: golf-simulators
 kind: buying-guide
 image:
-  id: "1550707227-6140ec0a5044"
-  alt: "Golfer playing golf during the daytime"
+  id: "1690288505715-977d41c653d3"
+  alt: "Golf club and golf ball resting on short grass"
 published: 2026-12-05
 updated: 2026-12-05
 takeaways:

@@ -5,8 +5,8 @@ description: "A garage golf simulator needs about 9 ft high, 10 ft wide and 14â€
 hub: golf-simulators
 kind: guide
 image:
-  id: "1763238273638-3264cf27298a"
-  alt: "Sunlight and shadows on an empty concrete floor indoors"
+  id: "1635108198854-26645ffe6714"
+  alt: "Home garage with tools and storage along the walls"
 published: 2026-12-06
 updated: 2026-12-06
 takeaways:
