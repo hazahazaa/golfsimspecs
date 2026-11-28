@@ -127,7 +127,7 @@ Find your height, then read across. The "typical swing" columns use a 60° shaft
 | 6 ft 4 in | 8 ft 6 in | 9 ft 0 in (2.74 m) | 9 ft 6 in (2.90 m) | 10 ft 0 in (3.05 m) |
 | 6 ft 6 in | 8 ft 7 in | 9 ft 1 in (2.77 m) | 9 ft 7 in (2.92 m) | 10 ft 1 in (3.07 m) |
 
-The pattern lines up with published guidance: most golfers land between 8.5 and 10 ft, and only tall, upright swingers push past 10 ft. Treat the chart as a screening tool. If your room is within 6 in of your row, measure your actual swing.
+The pattern lines up with published guidance: most golfers land between 8.5 and 10 ft, and only tall, upright swingers push past 10 ft. Treat the chart as a screening tool, or enter your exact height in our [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/), which also checks width and depth. If your room is within 6 in of your row, measure your actual swing.
 
 :::warn[Your ceiling is the lowest thing above the tee]
 Measure to the lowest obstacle over the hitting area, not to the drywall: beams, ducts, light fixtures, sprinkler heads, and in a garage the door track and opener. Then do slow full swings with your driver, finish included, before you buy anything. A swing that hits a joist can break a club, damage the ceiling or send a ball back at you.

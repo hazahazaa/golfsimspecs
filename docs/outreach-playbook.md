@@ -18,7 +18,7 @@ Log every prospect and send in `docs/outreach.csv`.
 - Never claim hands-on testing or invent credentials.
 
 ## Linkable assets (update as they go live)
-- /golf-simulators/golf-simulator-room-size-calculator/ (planned)
+- /golf-simulators/golf-simulator-room-size-calculator/ (live 2026-11-28): fit check for ceiling, width and depth by golfer height, handedness and launch monitor
 - /sim-setup/golf-simulator-projector-throw-calculator/ (planned)
 - /launch-monitors/launch-monitor-space-chart/ (planned)
 

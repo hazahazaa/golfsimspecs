@@ -10,9 +10,9 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 - [x] golf-simulator-room-size (2026-11-29): minimum width, depth, ceiling height by handedness and launch monitor type
 - [x] golf-simulator-ceiling-height (2026-12-01): ceiling height for a driver swing by golfer height (formula + table)
 - [x] golf-simulator-cost (2026-12-05): what $1k, $5k, $10k, $20k+ buys (component-by-component table)
-- [ ] garage-golf-simulator: garage dimensions, door clearance, heat/cold, car parking
-- [ ] basement-golf-simulator: low ceilings, posts, flooring, egress
-- [ ] golf-simulator-package-vs-diy: price math, what packages include and leave out
+- [x] garage-golf-simulator (2026-12-06): garage dimensions, door clearance, heat/cold, car parking
+- [x] basement-golf-simulator (2026-12-09): low ceilings, posts, flooring, egress
+- [x] golf-simulator-package-vs-diy (2026-12-12): price math, what packages include and leave out
 - [ ] golf-simulator-enclosure-vs-net: safety, footprint, cost
 - [ ] golf-simulator-software-guide: GSPro, E6 Connect, Awesome Golf, TGC 2019; costs per year and PC needs
 - [ ] golf-simulator-pc-requirements: GPU/CPU for each software, 4K vs 1080p
@@ -37,9 +37,9 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 ### Launch monitors (hub: launch-monitors)
 - [x] radar-vs-photometric-launch-monitor (2026-12-02): how Doppler radar and camera units measure, indoor pros/cons
 - [x] launch-monitor-space-requirements (2026-11-30): distance behind or beside the ball by model (table)
-- [ ] launch-monitor-measured-vs-calculated-data: which metrics each unit measures directly
+- [x] launch-monitor-measured-vs-calculated-data (2026-12-07): which metrics each unit measures directly
 - [x] launch-monitor-subscription-costs (2026-12-03): yearly fees by brand, what's locked without them
-- [ ] launch-monitor-accuracy-explained: how accuracy claims are made, what tolerances mean
+- [x] launch-monitor-accuracy-explained (2026-12-10): how accuracy claims are made, what tolerances mean
 - [ ] spin-rate-explained: why spin matters indoors, metallic dots / RPT balls
 - [ ] launch-monitor-ball-requirements: marked balls, dots, stickers by model
 - [ ] launch-monitor-indoor-vs-outdoor: radar flight distance needs vs camera units
@@ -58,8 +58,8 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 
 ### Projectors, screens & mats (hub: sim-setup)
 - [x] golf-simulator-projector-throw (2026-12-04): throw ratio, distance, keystone, ceiling vs floor mount (tool)
-- [ ] short-throw-vs-standard-projector-golf
-- [ ] golf-simulator-projector-lumens: brightness by room light
+- [x] short-throw-vs-standard-projector-golf (2026-12-08)
+- [x] golf-simulator-projector-lumens (2026-12-11): brightness by room light
 - [ ] golf-simulator-projector-resolution: 1080p vs 4K for sims, input lag
 - [ ] golf-simulator-projector-mount: height, offset, ball-strike safety
 - [ ] golf-impact-screen-size-guide: 16:9 vs 4:3 vs 5:4, sizes vs room
@@ -74,7 +74,7 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 - [ ] golf-simulator-ball-tray-and-tees
 
 ## Tools and data pages (.astro, 1 per week, publish directly)
-- [ ] golf-simulator-room-size-calculator (golf-simulators): room fit check by height, handedness, monitor type
+- [x] golf-simulator-room-size-calculator (2026-11-28) (golf-simulators): room fit check by height, handedness, monitor type
 - [ ] golf-simulator-projector-throw-calculator (sim-setup): throw distance, image size, mount height
 - [ ] ceiling-height-calculator-golf-swing (golf-simulators)
 - [ ] golf-simulator-cost-calculator (golf-simulators): package builder with component prices (dated)

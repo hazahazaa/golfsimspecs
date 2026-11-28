@@ -1,0 +1,279 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import { EDITORIAL } from '../../data/site';
+import Mark from '../../components/Mark.astro';
+import { articleSchema, breadcrumbSchema, faqSchema, abs } from '../../lib/schema';
+import { unsplash } from '../../lib/img';
+import { liveGuides, guideUrl } from '../../lib/content';
+
+const IMG = { id: '1763000918659-5469de3d9d5c', alt: 'Person putting on an indoor green mat' };
+const hero = unsplash(IMG.id, 1200, 675);
+
+const path = '/golf-simulators/golf-simulator-room-size-calculator/';
+const h1 = 'Golf Simulator Room Size Calculator';
+const description =
+  'Check if your room fits a golf simulator: enter ceiling, width and depth, your height, handedness and launch monitor to get minimum and comfortable sizes.';
+const published = new Date('2026-11-28');
+const updated = new Date('2026-11-28');
+const crumbs = [
+  { name: 'Golf Simulators', href: '/golf-simulators/' },
+  { name: h1, href: path },
+];
+
+// Related guides are linked only once they are live, so this page never points at a queued article.
+const RELATED = ['golf-simulator-room-size', 'golf-simulator-ceiling-height', 'launch-monitor-space-requirements', 'garage-golf-simulator', 'basement-golf-simulator'];
+const live = await liveGuides();
+const related = RELATED.map((s) => live.find((g) => g.id === s)).filter(Boolean) as typeof live;
+
+const faqs = [
+  {
+    q: 'What size room do I need for a golf simulator?',
+    a: 'Most published guidance lands near 10 ft wide, 15 ft deep and 9 ft high as a minimum, and about 14 ft wide, 18 to 20 ft deep and 10 ft high for a comfortable room. Radar units that sit behind the ball need more depth, and right- and left-handed golfers sharing the bay need about 14 ft of width.',
+  },
+  {
+    q: 'How does the calculator estimate ceiling height?',
+    a: 'It estimates your highest clubhead point as 82% of your height (shoulder height) plus a 45 in driver times the sine of the shaft angle: 60 degrees for a typical swing, 90 degrees for a steep one. Then it adds your chosen clearance and mat thickness. It is a screening model; a slow driver swing in your room is the real test.',
+  },
+  {
+    q: 'Why does a radar launch monitor need a deeper room?',
+    a: 'Radar units such as the Garmin R10, Rapsodo MLM2PRO, FlightScope Mevo+ and Trackman 4 sit behind the ball, typically 6 to 9 ft back, and need clearance behind them. Camera units sit 1 to 2 ft beside the ball, so they add almost no depth. The calculator adds each model’s published setback to the ball-flight distance and a 1 ft screen gap.',
+  },
+  {
+    q: 'How wide should a golf simulator room be for left- and right-handed golfers?',
+    a: 'About 14 ft, with the tee centered. That gives roughly 7 ft of swing space on each side, the figure Carl’s Place uses. A room used only by right-handers, or only by left-handers, can work from about 10 ft wide with the tee offset toward one wall.',
+  },
+  {
+    q: 'Is this calculator a substitute for a swing test?',
+    a: 'No. It uses published minimums and a simplified swing model, and it cannot see beams, ducts, lights or a garage door track. Before you buy anything, stand where the tee will go and make slow full swings with your driver, finish included, and measure to the lowest obstacle above you.',
+  },
+];
+const schema = [
+  articleSchema({ title: h1, description, path, published, updated, section: 'Golf Simulators', image: hero }),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: h1,
+    url: abs(path),
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  },
+];
+---
+<Base title="Golf Simulator Room Size Calculator: Will It Fit? (2026)" description={description} type="article" schema={schema} published={published.toISOString()} modified={updated.toISOString()} image={hero}>
+  <div class="wrap turf">
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <a class="kicker" href="/golf-simulators/">Calculator</a>
+      <h1>{h1}</h1>
+      <p class="dek">{description}</p>
+      <div class="meta">
+        <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
+        <span>Updated <time datetime={updated.toISOString()}>November 28, 2026</time></span>
+        <a href="/how-we-research/">How we research</a>
+      </div>
+    </header>
+    <article class="prose" style="max-width: 820px; margin-top: 28px">
+      <p><strong>Short answer:</strong> a golf simulator room needs about <strong>10 ft wide, 15 ft deep and 9 ft high</strong> at minimum, and about <strong>14 x 18–20 x 10 ft</strong> to be comfortable. Your exact numbers depend on your height, who plays, and where the launch monitor sits. Enter your room below to see whether it fits, and by how much.</p>
+
+      <form class="calc" id="calc" onsubmit="return false" aria-label="Golf simulator room size calculator">
+        <fieldset>
+          <legend>Your room (measure to the lowest obstacle above the tee)</legend>
+          <div class="fields">
+            <label>Ceiling height (ft)<input type="number" id="cft" min="6" max="20" step="1" value="9" inputmode="numeric" /></label>
+            <label>+ inches<input type="number" id="cin" min="0" max="11" step="1" value="6" inputmode="numeric" /></label>
+            <label>Room width (ft)<input type="number" id="wid" min="5" max="60" step="0.5" value="13" inputmode="decimal" /></label>
+            <label>Room depth (ft)<input type="number" id="dep" min="5" max="80" step="0.5" value="18" inputmode="decimal" /></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>The tallest golfer who will swing a driver</legend>
+          <div class="fields">
+            <label>Height (ft)<input type="number" id="hft" min="4" max="7" step="1" value="5" inputmode="numeric" /></label>
+            <label>+ inches<input type="number" id="hin" min="0" max="11" step="1" value="10" inputmode="numeric" /></label>
+            <label>Swing
+              <select id="swing">
+                <option value="60" selected>Typical (shaft about 60°)</option>
+                <option value="90">Steep / upright (shaft vertical)</option>
+              </select>
+            </label>
+            <label>Clearance above the club
+              <select id="clr">
+                <option value="6">6 in (MyGolfSpy)</option>
+                <option value="12" selected>12 in (safer)</option>
+              </select>
+            </label>
+            <label>Mat or platform thickness (in)<input type="number" id="mat" min="0" max="12" step="0.25" value="1" inputmode="decimal" /></label>
+            <label>Who plays
+              <select id="hand">
+                <option value="one" selected>Right-handed only (or left only)</option>
+                <option value="both">Right- and left-handed</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Launch monitor</legend>
+          <div class="fields">
+            <label>Type or model
+              <select id="lm">
+                <option value="side" selected>Camera beside the ball (SkyTrak, Garmin R50, Foresight GC3, Bushnell Launch Pro)</option>
+                <option value="r10">Garmin Approach R10 (radar behind)</option>
+                <option value="mlm">Rapsodo MLM2PRO (radar behind)</option>
+                <option value="mevo">FlightScope Mevo+ (radar behind)</option>
+                <option value="tm4">Trackman 4 (radar behind)</option>
+                <option value="io">Trackman iO (ceiling-mounted)</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="results" aria-live="polite">
+          <div class="result"><span>Ceiling you need</span><strong id="r-c">–</strong><span id="v-c" class="verdict"></span></div>
+          <div class="result"><span>Width you need</span><strong id="r-w">–</strong><span id="v-w" class="verdict"></span></div>
+          <div class="result"><span>Depth you need</span><strong id="r-d">–</strong><span id="v-d" class="verdict"></span></div>
+        </div>
+        <p class="note" id="r-sum"></p>
+        <p class="note" id="r-lm"></p>
+        <p class="note">Ceiling = 0.82 × height + 45 in × sin(shaft angle), rounded up, + clearance + mat. Width = 10 ft minimum / 12 ft comfortable for one side, 14 / 15 ft centered for both. Depth = 1 ft behind screen + ball flight + space behind the ball (or the radar's setback + 1 ft). Our model from published figures; always do a slow driver swing in the room.</p>
+      </form>
+
+      <h2>How does the calculator decide if your room fits?</h2>
+      <p>It checks three dimensions separately, because each fails for a different reason. Each result shows the minimum (the tightest published figure) and a comfortable target, then compares your room with both.</p>
+      <table>
+        <thead><tr><th>Dimension</th><th>Minimum</th><th>Comfortable</th><th>Based on</th></tr></thead>
+        <tbody>
+          <tr><td>Ceiling</td><td>Your swing estimate + 6 or 12 in</td><td>Same, steep swing</td><td>MyGolfSpy and PlayBetter clearance; our swing model</td></tr>
+          <tr><td>Width, one side</td><td>10 ft (3.05 m)</td><td>12 ft (3.66 m)</td><td>Carl's Place, MyGolfSpy; SkyTrak</td></tr>
+          <tr><td>Width, both hands</td><td>14 ft (4.27 m)</td><td>15 ft (4.57 m)</td><td>Carl's Place 7 + 7 ft; Trackman</td></tr>
+          <tr><td>Depth, beside-ball unit</td><td>15 ft (4.57 m)</td><td>18 ft (5.49 m)</td><td>Carl's Place: 1 + 10 + 4 ft / 1 + 10 + 7 ft</td></tr>
+          <tr><td>Depth, radar behind</td><td>Model-specific</td><td>Model-specific</td><td>Each maker's setback and ball-flight figure</td></tr>
+        </tbody>
+      </table>
+
+      <h2>What does each launch monitor add to the room?</h2>
+      <p>Radar units add their setback behind the ball; camera units add almost nothing. These are the figures the calculator uses, from manufacturer manuals and support pages where they exist.</p>
+      <table>
+        <thead><tr><th>Launch monitor</th><th>Unit position</th><th>Ball to screen (min / comfortable)</th><th>Depth (min / comfortable)</th></tr></thead>
+        <tbody>
+          <tr><td>Camera beside the ball</td><td>1–2 ft beside the ball</td><td>10 / 10 ft</td><td>15 / 18 ft</td></tr>
+          <tr><td>Garmin Approach R10</td><td>6–8 ft behind the tee (Garmin)</td><td>8 / 10 ft</td><td>16 / 20 ft</td></tr>
+          <tr><td>Rapsodo MLM2PRO</td><td>6.5–8.5 ft behind (Rapsodo)</td><td>8 / 10 ft</td><td>16.5 / 20.5 ft</td></tr>
+          <tr><td>FlightScope Mevo+</td><td>7–9 ft behind, 1 ft to rear wall (FlightScope)</td><td>10 / 13 ft</td><td>19 / 24 ft</td></tr>
+          <tr><td>Trackman 4</td><td>6 ft min, 7 ft optimal behind (Trackman)</td><td>10 / 12 ft</td><td>18 / 21 ft</td></tr>
+          <tr><td>Trackman iO</td><td>Ceiling, about 3 ft 3 in–3 ft 5 in in front of the tee</td><td>10 / 10 ft</td><td>15 / 18 ft; ceiling 8 ft 10 in–10 ft 6 in</td></tr>
+        </tbody>
+      </table>
+      <p>Radar depth = 1 ft behind the screen + ball flight + setback + 1 ft behind the unit. FlightScope's own E6 setup sheet lists 18 ft as the Mevo+ minimum, a foot under our figure, and recommends 13 ft of ball flight on its product page, which drives our comfortable figure.</p>
+
+      <h2>How is the ceiling estimate calculated?</h2>
+      <p>No source we checked publishes ceiling height by golfer height, so we built a simple model. Your highest clubhead point is roughly your shoulder height (about 82% of standing height) plus the driver's length (45 in) times the sine of the shaft angle at the top of the swing. Worked example for a 5 ft 10 in golfer with a typical swing: 0.82 × 70 = 57.4 in, plus 45 × 0.866 = 39 in, gives 96.4 in, rounded up to 97 in. Add 12 in of clearance and a 1 in mat: <strong>110 in, or 9 ft 2 in (2.79 m)</strong>.</p>
+      <p>Treat any result within 6 in of your ceiling as a "test first" zone. Measure to the lowest obstacle over the tee, which may be a beam, a duct, a light or a garage door track, not the drywall.</p>
+
+      <h2>What should you do if your room is too small?</h2>
+      <ul>
+        <li><strong>Too low:</strong> move the tee to the tallest strip of ceiling, use a thinner mat, or plan on irons indoors and the driver at the range.</li>
+        <li><strong>Too narrow:</strong> offset the tee toward one wall and let only one side swing, or choose a camera unit you can move to the other side of the ball.</li>
+        <li><strong>Too shallow:</strong> pick a launch monitor that sits beside the ball rather than 6–9 ft behind it.</li>
+      </ul>
+
+      {related.length > 0 && (
+        <>
+          <h2>Related guides</h2>
+          <ul>
+            {related.map((g) => <li><a href={guideUrl(g)}>{g.data.h1}</a></li>)}
+          </ul>
+        </>
+      )}
+
+      <section class="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </section>
+      <AuthorBox />
+      <section class="sources">
+        <h2>Sources</h2>
+        <ol>
+          <li><a href="https://www.carlofet.com/blog/measuring-your-space-for-an-indoor-golf-simulator" rel="nofollow noopener" target="_blank">Carl's Place: Measuring your space for an indoor golf simulator</a></li>
+          <li><a href="https://mygolfspy.com/news-opinion/how-much-space-do-you-need-to-build-a-golf-simulator/" rel="nofollow noopener" target="_blank">MyGolfSpy: How much space do you need to build a golf simulator?</a></li>
+          <li><a href="https://www.skytrakgolf.com/pages/plan-your-space" rel="nofollow noopener" target="_blank">SkyTrak: Plan your space</a></li>
+          <li><a href="https://www.trackman.com/blog/golf/how-much-room-for-a-golf-simulator" rel="nofollow noopener" target="_blank">Trackman: How much room do you need for a golf simulator?</a></li>
+          <li><a href="https://support.trackmangolf.com/hc/en-us/articles/5089892716699-TM4-Simulator-Room-Dimension-Requirements" rel="nofollow noopener" target="_blank">Trackman support: TM4 simulator room dimension requirements</a></li>
+          <li><a href="https://support.trackmangolf.com/hc/en-us/articles/28295197338267" rel="nofollow noopener" target="_blank">Trackman support: iO mounting heights</a></li>
+          <li><a href="https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf" rel="nofollow noopener" target="_blank">Garmin Approach R10 Owner's Manual</a></li>
+          <li><a href="https://cdn.shopify.com/s/files/1/0751/3040/5102/files/Rapsodo_MLM2PRO_User_Manual.pdf" rel="nofollow noopener" target="_blank">Rapsodo MLM2PRO User Manual</a></li>
+          <li><a href="https://flightscope.com/products/mevo-plus" rel="nofollow noopener" target="_blank">FlightScope Mevo+ product page</a></li>
+          <li><a href="https://cdn.shopify.com/s/files/1/0706/4086/1448/files/flightscope-mevo-plus-e6-setup.pdf" rel="nofollow noopener" target="_blank">FlightScope Mevo+ E6 setup sheet (PDF)</a></li>
+          <li><a href="https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576" rel="nofollow noopener" target="_blank">Shop Indoor Golf: Launch monitor placement</a></li>
+          <li><a href="https://www.playbetter.com/blogs/golf-simulator-space/ceiling-height-for-a-garage-golf-simulator-what-you-need-to-know-before-buying" rel="nofollow noopener" target="_blank">PlayBetter: Ceiling height for a garage golf simulator</a></li>
+        </ol>
+      </section>
+    </article>
+  </div>
+  <script is:inline>
+    (function () {
+      // flight / behind in ft. behind = space behind the ball for side units, or setback + 1 ft for radar.
+      var LM = {
+        side: { flight: [10, 10], behind: [4, 7], note: 'Camera units sit about 12–24 in beside the ball, so they add almost no depth. Left-handers may need the unit moved to the other side.' },
+        r10: { flight: [8, 10], behind: [7, 9], note: 'Garmin places the R10 6–8 ft behind the tee and the tee at least 8 ft from the net indoors. Depth includes 1 ft behind the unit.' },
+        mlm: { flight: [8, 10], behind: [7.5, 9.5], note: 'Rapsodo places the MLM2PRO about 6.5–8.5 ft behind the ball, with at least 8 ft of ball flight in net mode. Depth includes 1 ft behind the unit.' },
+        mevo: { flight: [10, 13], behind: [8, 10], note: 'FlightScope asks for 7–9 ft sensor to tee, 1 ft from the unit to the rear wall, and recommends 13 ft of ball flight indoors.' },
+        tm4: { flight: [10, 12], behind: [7, 8], note: 'Trackman lists 6 ft minimum and 7 ft optimal behind the ball, 10 ft minimum and 12 ft optimal to the screen. Depth includes 1 ft behind the unit.' },
+        io: { flight: [10, 10], behind: [4, 7], ceil: [106, 126], note: 'Trackman lists a supported iO mounting ceiling of 270–320 cm (8 ft 10 in–10 ft 6 in).' }
+      };
+      var ids = ['cft', 'cin', 'wid', 'dep', 'hft', 'hin', 'swing', 'clr', 'mat', 'hand', 'lm'];
+      var el = {};
+      ids.forEach(function (id) { el[id] = document.getElementById(id); });
+      function ftin(inches) {
+        var i = Math.ceil(inches), f = Math.floor(i / 12), r = i % 12;
+        return f + ' ft ' + r + ' in';
+      }
+      function m(ft) { return (ft * 0.3048).toFixed(2) + ' m'; }
+      function fmtFt(ft) { return (Math.round(ft * 10) / 10) + ' ft'; }
+      function verdict(node, have, min, comf, unit) {
+        var diff;
+        if (have >= comf) { node.textContent = 'Fits comfortably'; node.className = 'verdict ok'; }
+        else if (have >= min) { node.textContent = 'Fits the minimum'; node.className = 'verdict edge'; }
+        else {
+          diff = min - have;
+          node.textContent = 'Short by ' + (unit === 'in' ? Math.ceil(diff) + ' in' : fmtFt(diff));
+          node.className = 'verdict bad';
+        }
+      }
+      function calc() {
+        var ceil = (+el.cft.value || 0) * 12 + (+el.cin.value || 0);
+        var wid = +el.wid.value || 0, dep = +el.dep.value || 0;
+        var h = (+el.hft.value || 0) * 12 + (+el.hin.value || 0);
+        var ang = +el.swing.value, clr = +el.clr.value, mat = +el.mat.value || 0;
+        var lm = LM[el.lm.value];
+        var high = Math.ceil(0.82 * h + 45 * Math.sin(ang * Math.PI / 180));
+        var highSteep = Math.ceil(0.82 * h + 45);
+        var cMin = high + clr + mat, cComf = Math.max(cMin, highSteep + 12 + mat);
+        var both = el.hand.value === 'both';
+        var wMin = both ? 14 : 10, wComf = both ? 15 : 12;
+        var dMin = 1 + lm.flight[0] + lm.behind[0], dComf = 1 + lm.flight[1] + lm.behind[1];
+        document.getElementById('r-c').textContent = ftin(cMin);
+        document.getElementById('r-w').textContent = wMin + ' ft';
+        document.getElementById('r-d').textContent = fmtFt(dMin);
+        verdict(document.getElementById('v-c'), ceil, cMin, cComf, 'in');
+        verdict(document.getElementById('v-w'), wid, wMin, wComf, 'ft');
+        verdict(document.getElementById('v-d'), dep, dMin, dComf, 'ft');
+        var sum = 'Minimum ' + ftin(cMin) + ' high (' + m(cMin / 12) + '), ' + wMin + ' ft wide (' + m(wMin) + '), ' + fmtFt(dMin) + ' deep (' + m(dMin) + '). Comfortable: ' + ftin(cComf) + ' high, ' + wComf + ' ft wide, ' + fmtFt(dComf) + ' deep. Estimated clubhead high point: ' + ftin(high) + '.';
+        if (ceil > 0 && ceil - cMin >= 0 && ceil - cMin < 6) sum += ' Your ceiling is within 6 in of the estimate: test with slow driver swings before you buy.';
+        document.getElementById('r-sum').textContent = sum;
+        var lmNote = lm.note;
+        if (lm.ceil) {
+          if (ceil < lm.ceil[0] || ceil > lm.ceil[1]) lmNote += ' Your ceiling (' + ftin(ceil) + ') is outside that range.';
+          else lmNote += ' Your ceiling is inside that range.';
+        }
+        document.getElementById('r-lm').textContent = lmNote;
+      }
+      ids.forEach(function (id) { el[id].addEventListener('input', calc); el[id].addEventListener('change', calc); });
+      calc();
+    })();
+  </script>
+</Base>

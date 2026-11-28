@@ -176,7 +176,7 @@ SkyTrak, Carl's Place and MyGolfSpy all recommend the same check: stand where th
 
 ## The verdict
 
-If you have about **14 x 18 x 10 ft** (4.27 x 5.49 x 3.05 m), almost any home launch monitor will fit, including radar units that sit behind you. Between 15 and 17 ft deep, pick a side-mounted camera or hybrid unit. Below 9 ft of ceiling, do the driver test before you spend a dollar, and check each unit's own requirement, since manufacturers sometimes ask for more than retailers list.
+If you have about **14 x 18 x 10 ft** (4.27 x 5.49 x 3.05 m), almost any home launch monitor will fit, including radar units that sit behind you. Between 15 and 17 ft deep, pick a side-mounted camera or hybrid unit. Below 9 ft of ceiling, do the driver test before you spend a dollar, and check each unit's own requirement, since manufacturers sometimes ask for more than retailers list. To check your own numbers in one place, run them through our [golf simulator room size calculator](/golf-simulators/golf-simulator-room-size-calculator/).
 
 :::next[Your next step]
 Compare simulator setups that fit the room you just measured.

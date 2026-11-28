@@ -223,6 +223,11 @@ a { color: inherit; }
 .calc .result span { display: block; font-size: 13px; color: var(--text-3); }
 .calc .result strong { font-family: var(--display); font-stretch: 100%; font-weight: 820; font-size: 2rem; color: var(--ink); }
 .calc .note { font-size: 13px; color: var(--text-3); margin: 14px 0 0; }
+.calc select { font: inherit; font-size: 16px; padding: 9px 10px; border: 1px solid var(--field-line); border-radius: 4px; background: var(--card); color: var(--text); max-width: 100%; }
+.calc .result .verdict { display: block; margin-top: 4px; font-size: 14px; font-weight: 700; color: var(--text-2); }
+.calc .result .verdict.ok { color: var(--track-ink); }
+.calc .result .verdict.edge { color: var(--text); }
+.calc .result .verdict.bad { color: var(--ember-ink); }
 
 /* Simple pages */
 .page { max-width: 760px; padding: 8px 0 24px; }

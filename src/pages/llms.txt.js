@@ -10,6 +10,9 @@ export async function GET() {
     '',
     'Every guide is built from manufacturer spec sheets, setup manuals and published space requirements, with sources listed on each page. We do not claim hands-on lab testing. Methodology: ' + SITE.url + '/how-we-research/',
     '',
+    '## Tools',
+    `- [Golf simulator room size calculator](${SITE.url}/golf-simulators/golf-simulator-room-size-calculator/): checks ceiling height, width and depth against golfer height, handedness and launch monitor placement (minimum and comfortable sizes).`,
+    '',
   ];
   for (const hub of HUBS) {
     const items = guides.filter((g) => g.data.hub === hub.slug);
