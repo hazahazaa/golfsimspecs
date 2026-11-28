@@ -79,3 +79,8 @@ Rules: answer only what the journalist asked, under 150 words, no attachments, n
 Subject: Re: {original subject}
 
 Hi {name}, just bumping this in case it got buried. Thanks either way.
+
+## Prospect notes (added 2026-11-28)
+- First 15 prospects are in `docs/outreach.csv` (status `prospect`, tiers A = personal/independent build blogs most likely to link, B = builders/designers, C = golf sim content sites). Work tier A first.
+- Skip direct competitors (spec/guide sites targeting the same keywords): homeperformancelab.com, indoorgolfsimulatorlab.com, buildagolfsim.com, simbaylab.com. Skip retailers' own blogs (Carl's Place, Shop Indoor Golf, Rain or Shine, Total Golf Simulators): they link to their own tools.
+- Forums (golfsimulatorforum.com, r/Golfsimulator, Golf Monthly forum): no outreach emails. Only answer a genuine room-size question with the numbers, and link the calculator when it directly answers it, within each forum's self-promotion rules.
