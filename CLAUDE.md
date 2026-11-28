@@ -45,6 +45,7 @@ Every article needs an `image`. Pick a relevant free photo on unsplash.com (Unsp
 - **Internal links:** 3–6 contextual links to other live guides/hubs/tools with descriptive anchors. Link new articles from at least one older related article (edit it, bump nothing else).
 - **Structure:** H2s phrased as the questions people search. Tables for any comparison. Short paragraphs (2–4 sentences). Lists for steps/checklists.
 - **Freshness:** year in titles; refresh top pages every 3–6 months (update facts, then `updated:`).
+- **Tools:** every live calculator/data page goes in `src/data/tools.ts` (shows on its hub page and the homepage).
 - **No affiliate links yet.** When programs are approved, links go through `/go/<brand>` (see `public/_redirects`) with `rel="sponsored nofollow"`.
 
 ## Article template (reader-first, built to make people want to buy)

@@ -1,4 +1,5 @@
 ---
+import { TOOLS } from '../../data/tools';
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import Story from '../../components/Story.astro';
@@ -14,9 +15,7 @@ const INTROS: Record<string, { title: string; h1: string; description: string; i
     intro: [
       'A home golf simulator is a room project before it is a gadget. These guides start with the numbers that decide fit: ceiling height for a full driver swing, room width and depth, where the launch monitor and projector go, and what a complete setup costs.',
     ],
-    tools: [
-      { name: 'Golf simulator room size calculator', href: '/golf-simulators/golf-simulator-room-size-calculator/', dek: 'Enter your ceiling, width and depth, your height and launch monitor: see if the room fits, and by how much.', image: { id: '1763000918659-5469de3d9d5c', alt: 'Person putting on an indoor green mat' } },
-    ],
+    tools: [], // tools live in src/data/tools.ts
   },
   'launch-monitors': {
     title: 'Launch Monitor Guides: Radar vs Camera, Space & Data',
@@ -43,7 +42,7 @@ export async function getStaticPaths() {
 }
 
 const { hub } = Astro.props;
-const info = INTROS[hub.slug];
+const info = { ...INTROS[hub.slug], tools: [...INTROS[hub.slug].tools, ...TOOLS.filter((t) => t.hub === hub.slug)] };
 const guides = (await liveGuides()).filter((g) => g.data.hub === hub.slug);
 const path = `/${hub.slug}/`;
 const crumbs = [{ name: hub.name, href: path }];
