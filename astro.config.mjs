@@ -8,7 +8,7 @@ import remarkBlocks from './src/lib/remark-blocks.mjs';
 // Map each guide URL to its "updated" date so the sitemap carries accurate <lastmod>.
 const dir = './src/content/guides';
 const lastmod = {};
-for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
+for (const f of (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((f) => f.endsWith('.md'))) {
   const src = fs.readFileSync(path.join(dir, f), 'utf8');
   const hub = src.match(/^hub:\s*"?([\w-]+)"?/m)?.[1];
   const updated = src.match(/^updated:\s*"?([\d-]+)"?/m)?.[1];

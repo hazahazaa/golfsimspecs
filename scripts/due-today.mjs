@@ -9,7 +9,7 @@ const lines = fs.existsSync(log) ? fs.readFileSync(log, 'utf8').trim().split('\n
 const last = lines.length ? lines[lines.length - 1].slice(0, 10) : new Date(Date.now() - 864e5).toISOString().slice(0, 10);
 
 const due = [];
-for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.md'))) {
+for (const f of (fs.existsSync(dir) ? fs.readdirSync(dir) : []).filter((f) => f.endsWith('.md'))) {
   const src = fs.readFileSync(path.join(dir, f), 'utf8');
   if (/^draft:\s*true/m.test(src)) continue;
   const pub = src.match(/^published:\s*"?([\d-]+)"?/m)?.[1];
