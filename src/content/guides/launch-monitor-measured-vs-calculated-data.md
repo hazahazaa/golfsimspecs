@@ -78,7 +78,7 @@ This is desk research from manufacturer definitions and one peer-reviewed lab st
 
 A **measured** value is read directly by the sensor at or just after impact, such as ball speed from radar or high-speed images. A **calculated** value comes from a formula or flight model that uses measured inputs. Indoors, the ball hits the screen after roughly 10 ft, so everything about the rest of the flight is calculated.
 
-That isn't a flaw. A good flight model fed with accurate launch numbers predicts carry well. The catch is that errors compound: a spin reading that is off by a few hundred rpm moves carry and dispersion, and the screen will show that wrong carry with the same confidence as a right one.
+That isn't a flaw. A good flight model fed with accurate launch numbers predicts carry well. The catch is that errors compound: a spin reading that is off by a few hundred rpm moves carry and dispersion, and the screen will show that wrong carry with the same confidence as a right one. Our [launch monitor accuracy guide](/launch-monitors/launch-monitor-accuracy-explained/) explains how to read the tolerance figures brands publish.
 
 ## Which ball data is measured directly?
 

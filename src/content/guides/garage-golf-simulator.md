@@ -59,7 +59,7 @@ A garage golf simulator is the most common home build for one reason: it is the 
 :::
 
 :::pick[Go full-garage build if…]{tone="tracer" badge="For mixed households"}
-- Right- and left-handers share the bay (**14 ft** centered tee)
+- Right- and left-handers share the bay (**14 ft** centered tee; see [left- and right-handed setups](/golf-simulators/golf-simulator-left-and-right-handed/))
 - You want a radar unit **6–8 ft behind** the ball
 - The car can live in the driveway, at least during sessions
 :::

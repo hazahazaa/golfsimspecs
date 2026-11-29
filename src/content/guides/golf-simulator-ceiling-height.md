@@ -146,7 +146,7 @@ The two-minute test beats any chart, because it measures your real body, club an
 4. Add 6 in (MyGolfSpy) or up to 12 in (PlayBetter). That's your ceiling.
 
 :::tip[Shorten the club, not the swing]
-If you're a few inches short, the driver is the only club that matters. Irons are shorter, so their arc sits lower. Some golfers in tight rooms hit irons and hybrids at full speed and keep the driver for the range.
+If you're a few inches short, the driver is the only club that matters. Irons are shorter, so their arc sits lower. Some golfers in tight rooms hit irons and hybrids at full speed and keep the driver for the range. Our [golf simulator for small spaces guide](/golf-simulators/golf-simulator-for-small-spaces/) shows which setups fit under 9 ft.
 :::
 
 ## Does the launch monitor change the ceiling height?

@@ -127,7 +127,7 @@ Indoors, the main trade-offs are **depth, spin and who measures what**. Camera u
 Prices are listed prices seen in November 2026 during sales and change often. We compared manuals and product pages, not units on a mat; [how we research](/how-we-research/) explains the method. For the exact distances by model, see our [launch monitor space requirements table](/launch-monitors/launch-monitor-space-requirements/), or sort all 23 models by technology and placement in our [launch monitor space chart](/launch-monitors/launch-monitor-space-chart/).
 
 :::warn[Budget for the balls and the plan]
-A cheap radar unit can cost more than you think indoors. FlightScope says accurate Mevo+ spin indoors needs metallic dots or Titleist RCT balls. Rapsodo's manual says measured spin on the MLM2PRO needs Callaway RPT Chrome Soft X balls and a Premium Membership. Price both before comparing sticker prices.
+A cheap radar unit can cost more than you think indoors. FlightScope says accurate Mevo+ spin indoors needs metallic dots or Titleist RCT balls. Rapsodo's manual says measured spin on the MLM2PRO needs Callaway RPT Chrome Soft X balls and a Premium Membership. Price both before comparing sticker prices. For how makers word their accuracy claims, read our [launch monitor accuracy explainer](/launch-monitors/launch-monitor-accuracy-explained/).
 :::
 
 ## What is a hybrid launch monitor?
