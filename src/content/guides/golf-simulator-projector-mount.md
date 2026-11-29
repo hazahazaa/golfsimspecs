@@ -5,8 +5,8 @@ description: "With 100% offset, a ceiling-mounted lens sits level with the image
 hub: sim-setup
 kind: guide
 image:
-  id: "1728771175581-3cb1e21fac92"
-  alt: "Close-up of a projector mounted on a ceiling"
+  id: "1699338776849-45eaeb625293"
+  alt: "Projector hanging from a ceiling mount in a room"
 published: 2026-12-02
 updated: 2026-12-02
 takeaways:

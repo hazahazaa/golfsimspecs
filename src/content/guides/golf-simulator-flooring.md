@@ -5,8 +5,8 @@ description: "Most sim floors stack a moisture barrier, 1/2 to 1.25 in of foam, 
 hub: golf-simulators
 kind: guide
 image:
-  id: "1763043778073-0174fbed4170"
-  alt: "Roll of artificial grass lying on a light floor"
+  id: "1544914379-806667cd9489"
+  alt: "Close-up of dense green artificial turf"
 published: 2026-11-29
 updated: 2026-11-29
 takeaways:
@@ -114,7 +114,7 @@ Worked example: a **2 1/2 in** Softy with turf that sits about **1/4 in** high n
 In a low room, cut the foam out where the mat goes so the mat sits in the subfloor, not on top of it. Carl's Place suggests recessing for a flush surface, and you lose less ceiling height than you would by stacking foam to the mat's full height.
 :::
 
-::photo{id="1763031120717-d8373cbc4cdf" alt="Golf balls on a green carpet putting surface indoors"}
+::photo{id="1502481686408-d428268c24ff" alt="Green turf surface with light and shadow stripes"}
 
 ## How much does golf simulator flooring cost?
 

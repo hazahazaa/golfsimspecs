@@ -112,7 +112,7 @@ Rapsodo's split is the one to notice. Its FAQ says spin shows in net mode with a
 Most units have separate indoor and outdoor modes: net vs range on the MLM2PRO, indoor, short indoor and outdoor on the Mevo+. Garmin also asks R10 owners to set weather to match where they play. Wrong mode or settings can make good shots read short.
 :::
 
-::photo{id="1670254626993-aa642e1d1736" alt="Man playing golf on a course"}
+::photo{id="1624456852235-a674c22e5330" alt="Golfer watching his drive from a tee on an open course"}
 
 ## Do camera launch monitors work outdoors?
 

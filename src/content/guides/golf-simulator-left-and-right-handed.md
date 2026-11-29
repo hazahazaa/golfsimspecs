@@ -123,7 +123,7 @@ Garmin's R10 manual lets the tee sit up to 1 ft either side of the target line, 
 
 Carl's Place ranks behind-the-ball units as the best fit for mixed households, with one caveat: a floor unit behind the golfer can be kicked or bumped by guests unless you protect it. It also says swinging over a side unit instead of moving it might work but sounds slightly dangerous. We agree: move it. Our [launch monitor space requirements](/launch-monitors/launch-monitor-space-requirements/) table lists the distance behind or beside the ball for each model.
 
-::photo{id="1762951160993-de1082c7721e" alt="Person practicing golf indoors on putting and hitting mats"}
+::photo{id="1701428180979-67cf3a5c6ad1" alt="Golfer finishing a swing with a city skyline behind"}
 
 ::::proscons
 :::pros[What we like about behind-the-ball and overhead units]

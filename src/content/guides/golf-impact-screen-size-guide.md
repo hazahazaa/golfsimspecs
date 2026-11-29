@@ -5,8 +5,8 @@ description: "Take 4 in off your ceiling height and 4–6 in off your wall width
 hub: sim-setup
 kind: guide
 image:
-  id: "1762952078331-a680492cffe3"
-  alt: "Indoor putting green in front of a large screen showing golf"
+  id: "1721733258410-35e699661ad6"
+  alt: "Large projected image on a wall in a dark living room"
 published: 2026-11-29
 updated: 2026-11-29
 takeaways:

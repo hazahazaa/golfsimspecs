@@ -5,8 +5,8 @@ description: "GSPro costs $250 a year, Awesome Golf $119.99, E6 Connect Basic $3
 hub: golf-simulators
 kind: comparison
 image:
-  id: "1550707227-6140ec0a5044"
-  alt: "Golfer in mid-swing on a sunny golf course"
+  id: "1591491680738-eae9159fced6"
+  alt: "Golfer teeing off next to a pond on a parkland course"
 published: 2026-11-29
 updated: 2026-11-29
 takeaways:

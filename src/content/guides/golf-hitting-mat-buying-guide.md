@@ -5,8 +5,8 @@ description: "Most simulator mats are 4 x 7 ft or 5 x 5 ft and 1.25–2.5 in thi
 hub: sim-setup
 kind: buying-guide
 image:
-  id: "1762951633228-46014b766e8b"
-  alt: "Two golf hitting mats with balls on a wooden floor"
+  id: "1670254897961-ece7e69b6c9e"
+  alt: "Golfer placing a ball on a driving range hitting mat"
 published: 2026-11-29
 updated: 2026-11-29
 takeaways:
@@ -112,7 +112,7 @@ Treat the specific figures as marketing. Carl's Place's listing says Fiberbuilt'
 
 What you can check on a spec sheet is whether the base lets the club move down into the surface, whether the strip is replaceable, and how heavy the mat is. Weight matters because a mat that slides is both annoying and unsafe. If you already have elbow or wrist pain, talk to your doctor or a physiotherapist before you plan long indoor sessions.
 
-::photo{id="1763031644012-c4b972600c5d" alt="Golf putter and balls resting on artificial turf"}
+::photo{id="1668542471060-bf560d40e796" alt="Gloved hand holding a driver behind a ball on the grass"}
 
 ## How do popular golf hitting mats compare on paper?
 

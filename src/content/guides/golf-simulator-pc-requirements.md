@@ -115,7 +115,7 @@ Foresight lists **AMD processors** and **AMD Radeon, NVIDIA Quadro and Intel int
 
 Match the PC to the projector. BenQ's AH500ST, a golf simulator projector, is listed at **1080p**. Feeding it a 4K signal adds cost without adding detail on the screen. If you're still choosing a projector, the [projector lumens guide](/sim-setup/golf-simulator-projector-lumens/) covers brightness, which usually matters more than resolution in a lit room.
 
-::photo{id="1597872200969-2b65d56bd16b" alt="Black computer tower with blue lighting"}
+::photo{id="1616440347437-b1c73416efc2" alt="Desk setup with a tower PC and two monitors"}
 
 ## Which parts matter most in a golf simulator PC?
 

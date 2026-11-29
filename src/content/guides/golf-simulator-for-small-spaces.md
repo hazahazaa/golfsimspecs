@@ -5,8 +5,8 @@ description: "A golf simulator can fit a room 8.5 ft wide with an 8 ft ceiling, 
 hub: golf-simulators
 kind: guide
 image:
-  id: "1762951359246-04032fbbbf55"
-  alt: "Person practicing a golf swing indoors on a hitting mat"
+  id: "1789581945675-0e45781a755c"
+  alt: "Golfer carrying a bag seen through a practice net"
 published: 2026-11-29
 updated: 2026-11-29
 takeaways:

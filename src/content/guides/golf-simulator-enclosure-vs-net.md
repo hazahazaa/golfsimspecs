@@ -5,8 +5,8 @@ description: "A hitting net lists from about $549 and sits 3.5 ft deep; enclosur
 hub: golf-simulators
 kind: comparison
 image:
-  id: "1781409763484-e7544cdf473a"
-  alt: "Man swinging a golf club in a driving range hitting bay"
+  id: "1566156814675-adc10b8a8dd8"
+  alt: "View through a range net onto a driving range"
 published: 2026-11-29
 updated: 2026-11-29
 takeaways:
