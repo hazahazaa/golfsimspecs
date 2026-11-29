@@ -41,6 +41,7 @@ sources:
   - title: "Shop Indoor Golf: Launch monitor placement (ceiling-mounted monitor positions)"
     url: "https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576"
 related:
+  - golf-impact-screen-size-guide
   - golf-simulator-room-size
   - golf-simulator-ceiling-height
   - launch-monitor-space-requirements

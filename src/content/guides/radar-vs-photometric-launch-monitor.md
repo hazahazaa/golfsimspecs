@@ -61,6 +61,7 @@ sources:
   - title: "Shop Indoor Golf help center: Launch monitor placement (retailer table)"
     url: "https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576"
 related:
+  - spin-rate-explained
   - launch-monitor-space-requirements
   - golf-simulator-room-size
 ---

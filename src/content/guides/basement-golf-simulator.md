@@ -39,6 +39,7 @@ sources:
   - title: "Carl's Place: Measuring your space for an indoor golf simulator"
     url: "https://www.carlofet.com/blog/measuring-your-space-for-an-indoor-golf-simulator"
 related:
+  - golf-simulator-flooring
   - golf-simulator-ceiling-height
   - garage-golf-simulator
   - golf-simulator-room-size

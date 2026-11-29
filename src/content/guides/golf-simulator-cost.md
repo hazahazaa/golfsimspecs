@@ -57,6 +57,7 @@ sources:
   - title: "Shop Indoor Golf – Launch monitor placement"
     url: "https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576"
 related:
+  - golf-simulator-software-guide
   - launch-monitor-subscription-costs
   - golf-simulator-room-size
   - golf-simulator-projector-throw

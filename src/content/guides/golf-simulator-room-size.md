@@ -49,7 +49,8 @@ sources:
     url: "https://mygolfspy.com/news-opinion/how-much-space-do-you-need-to-build-a-golf-simulator/"
   - title: "BenQ – Measure the space for a golf simulator"
     url: "https://benq.com/en-us/business/golf-simulator-projector/resources/measure-the-space.html"
-related: []
+related:
+  - golf-simulator-for-small-spaces
 ---
 
 :::lead

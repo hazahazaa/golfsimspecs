@@ -47,6 +47,7 @@ sources:
   - title: "BenQ – Measure the space for a golf simulator"
     url: "https://benq.com/en-us/business/golf-simulator-projector/resources/measure-the-space.html"
 related:
+  - golf-hitting-mat-buying-guide
   - golf-simulator-room-size
   - launch-monitor-space-requirements
 ---

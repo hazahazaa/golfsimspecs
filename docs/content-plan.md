@@ -13,12 +13,12 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 - [x] garage-golf-simulator (2026-12-06): garage dimensions, door clearance, heat/cold, car parking
 - [x] basement-golf-simulator (2026-12-09): low ceilings, posts, flooring, egress
 - [x] golf-simulator-package-vs-diy (2026-12-12): price math, what packages include and leave out
-- [ ] golf-simulator-enclosure-vs-net: safety, footprint, cost
-- [ ] golf-simulator-software-guide: GSPro, E6 Connect, Awesome Golf, TGC 2019; costs per year and PC needs
-- [ ] golf-simulator-pc-requirements: GPU/CPU for each software, 4K vs 1080p
-- [ ] golf-simulator-for-small-spaces: what works under 9 ft ceilings and 10 ft widths
-- [ ] golf-simulator-left-and-right-handed: center vs offset hitting position, width needed
-- [ ] golf-simulator-flooring: subfloor, foam, turf thickness
+- [x] golf-simulator-enclosure-vs-net (2026-11-29): safety, footprint, cost
+- [x] golf-simulator-software-guide (2026-11-29): GSPro, E6 Connect, Awesome Golf, TGC 2019; costs per year and PC needs
+- [x] golf-simulator-pc-requirements (2026-12-01): GPU/CPU for each software, 4K vs 1080p
+- [x] golf-simulator-for-small-spaces (2026-11-29): what works under 9 ft ceilings and 10 ft widths
+- [x] golf-simulator-left-and-right-handed (2026-11-29): center vs offset hitting position, width needed
+- [x] golf-simulator-flooring (2026-11-29): subfloor, foam, turf thickness
 - [ ] golf-simulator-lighting: lux, glare on screen, camera-based monitor needs
 - [ ] golf-simulator-soundproofing: impact noise, neighbors, apartments
 - [ ] golf-simulator-for-apartments: noise, floor load, lease issues
@@ -40,10 +40,10 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 - [x] launch-monitor-measured-vs-calculated-data (2026-12-07): which metrics each unit measures directly
 - [x] launch-monitor-subscription-costs (2026-12-03): yearly fees by brand, what's locked without them
 - [x] launch-monitor-accuracy-explained (2026-12-10): how accuracy claims are made, what tolerances mean
-- [ ] spin-rate-explained: why spin matters indoors, metallic dots / RPT balls
-- [ ] launch-monitor-ball-requirements: marked balls, dots, stickers by model
-- [ ] launch-monitor-indoor-vs-outdoor: radar flight distance needs vs camera units
-- [ ] launch-monitor-under-1000: what you give up below $1,000 (spec table)
+- [x] spin-rate-explained (2026-11-29): why spin matters indoors, metallic dots / RPT balls
+- [x] launch-monitor-ball-requirements (2026-11-29): marked balls, dots, stickers by model
+- [x] launch-monitor-indoor-vs-outdoor (2026-12-03): radar flight distance needs vs camera units
+- [x] launch-monitor-under-1000 (2026-11-30): what you give up below $1,000 (spec table)
 - [ ] launch-monitor-under-2000
 - [ ] launch-monitor-for-beginners: which data matters at each handicap
 - [ ] launch-monitor-for-lefties: setup changes by technology
@@ -61,10 +61,10 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 - [x] short-throw-vs-standard-projector-golf (2026-12-08)
 - [x] golf-simulator-projector-lumens (2026-12-11): brightness by room light
 - [ ] golf-simulator-projector-resolution: 1080p vs 4K for sims, input lag
-- [ ] golf-simulator-projector-mount: height, offset, ball-strike safety
-- [ ] golf-impact-screen-size-guide: 16:9 vs 4:3 vs 5:4, sizes vs room
+- [x] golf-simulator-projector-mount (2026-12-02): height, offset, ball-strike safety
+- [x] golf-impact-screen-size-guide (2026-11-29): 16:9 vs 4:3 vs 5:4, sizes vs room
 - [ ] impact-screen-materials: layers, noise, bounce-back, durability
-- [ ] golf-hitting-mat-buying-guide: turf types, pile height, joint stress, sizes
+- [x] golf-hitting-mat-buying-guide (2026-11-29): turf types, pile height, joint stress, sizes
 - [ ] hitting-mat-vs-hitting-strip
 - [ ] golf-simulator-turf: putting turf vs fairway turf
 - [ ] golf-net-vs-impact-screen

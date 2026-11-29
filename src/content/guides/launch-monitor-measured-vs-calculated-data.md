@@ -41,6 +41,7 @@ sources:
   - title: "Garmin Approach R10 Owner's Manual"
     url: "https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf"
 related:
+  - launch-monitor-ball-requirements
   - radar-vs-photometric-launch-monitor
   - launch-monitor-subscription-costs
   - launch-monitor-space-requirements
