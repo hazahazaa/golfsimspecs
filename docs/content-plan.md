@@ -78,14 +78,16 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 - [ ] golf-simulator-projector-throw-calculator (sim-setup): throw distance, image size, mount height
 - [ ] ceiling-height-calculator-golf-swing (golf-simulators)
 - [ ] golf-simulator-cost-calculator (golf-simulators): package builder with component prices (dated)
-- [ ] launch-monitor-comparison-table (launch-monitors): sortable specs database, measured vs calculated
+- [ ] launch-monitor-comparison-table (launch-monitors): sortable specs database of 30+ models (price, tech, spin measured/calculated, space, subscription, GSPro support, manufacturer accuracy claim with source); extends the space chart. PRIORITY: build right after the projector throw calculator
+- [ ] which-launch-monitor-quiz (launch-monitors): room + budget + needs -> 3 spec-based matches
 - [x] launch-monitor-space-chart (2026-11-29) (launch-monitors): distance behind/beside ball by model
 - [ ] golf-simulator-software-cost-table (golf-simulators): yearly fees by software and monitor
 - [ ] impact-screen-size-calculator (sim-setup)
 - [ ] golf-sim-electricity-cost-calculator (golf-simulators)
 - [ ] golf-simulator-vs-range-break-even (golf-simulators)
 
-## Phase 2: money pages (only after affiliate approval)
+## Phase 2: money pages (from 2026-12-07, max 1 per week; no buy buttons until links exist)
+Spec-based "best for" picks with "Buy if / Skip if", a spec box per pick and a published spec-fit method on /how-we-research/ (labelled "spec-based, not tested"; never star ratings or Review schema). Start with best-launch-monitor-for-home-simulator, then best-golf-simulator-for-home, then best-short-throw-projector-for-golf.
 - [ ] best-golf-simulator-for-home
 - [ ] best-golf-simulator-under-5000
 - [ ] best-golf-simulator-under-10000
@@ -109,7 +111,8 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 - [ ] best-golf-simulator-for-beginners
 - [ ] best-golf-simulator-gifts (Q4 only)
 
-## Phase 3: comparisons and model pages (after ~60 pages)
+## Phase 3: comparisons and model pages (pulled forward 2026-11-29 after the SEO/GEO benchmark: 3 of the 7 weekly articles come from this list, from the Dec 4 queue)
+Spec profiles only: manufacturer specs, space needs, 3-year cost, measured vs calculated metrics, compatible software, owner reports linked (Reddit/forums), optional credited third-party YouTube embed. Stated as desk research.
 - [ ] garmin-r10-vs-rapsodo-mlm2pro
 - [ ] skytrak-plus-vs-garmin-r10
 - [ ] skytrak-plus-vs-bushnell-launch-pro
