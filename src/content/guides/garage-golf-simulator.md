@@ -1,5 +1,5 @@
 ---
-title: "Garage Golf Simulator: Size, Door Clearance & Heat (2026)"
+title: "Garage Golf Simulator: Size, Doors & Heat (2026)"
 h1: "Garage Golf Simulator: Will It Fit, Clear the Door Track and Survive Winter?"
 description: "A garage golf simulator needs about 9 ft high, 10 ft wide and 14–18 ft deep, measured under the door track, which can hang 1–2 ft below the ceiling."
 hub: golf-simulators

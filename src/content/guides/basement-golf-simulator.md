@@ -1,5 +1,5 @@
 ---
-title: "Basement Golf Simulator: Low Ceilings, Posts & Egress (2026)"
+title: "Basement Golf Simulator: Low Ceilings & Posts (2026)"
 h1: "Basement Golf Simulator: How to Make a Low Ceiling, Posts and a Concrete Floor Work"
 description: "A basement golf simulator needs about 9 ft of clear height for a driver, and ducts often steal 6–18 in. How to measure, plan around posts and floor it."
 hub: golf-simulators
