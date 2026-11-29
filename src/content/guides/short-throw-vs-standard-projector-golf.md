@@ -114,7 +114,7 @@ On the ceiling, **slightly behind or above the hitting area**, which is BenQ's m
 3. **Check launch monitor conflicts.** Overhead units want the same ceiling zone, and BenQ notes overhead monitors need the tee 10–12 ft from the screen.
 4. **Use lens shift before keystone.** The Epson L795SE lists ±50% vertical and ±20% horizontal shift on the retailer's spec table; digital keystone softens the image.
 
-Your ceiling sets the limit on all of this. Our [ceiling height guide](/golf-simulators/golf-simulator-ceiling-height/) estimates how high your club reaches by golfer height.
+Your ceiling sets the limit on all of this. Our [ceiling height guide](/golf-simulators/golf-simulator-ceiling-height/) estimates how high your club reaches by golfer height, and the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) checks ceiling, width and depth together.
 
 :::tip[A zoom lens buys you placement freedom]
 A fixed 0.5 lens has exactly one correct spot for each screen width. A 0.79–1.36 zoom like the L795SE's lets the same projector sit anywhere from about 11 to 19 ft from a 14 ft screen. If your measurements are rough, pay for zoom range.

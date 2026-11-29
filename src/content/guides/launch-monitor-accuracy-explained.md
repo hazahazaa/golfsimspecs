@@ -142,7 +142,7 @@ Setup, far more than the spec sheet. Each maker lists its own failure points:
 4. **Interference.** FlightScope warns that air conditioners, fluorescent lights, fans and screens in front of the Mevo+ can interfere.
 5. **Light.** SkyTrak says direct sunlight on the lens may affect accuracy, and recommends clean, quality balls.
 
-Placement distances by model are in our [launch monitor space requirements](/launch-monitors/launch-monitor-space-requirements/) table.
+Placement distances by model are in our [launch monitor space requirements](/launch-monitors/launch-monitor-space-requirements/) table, and our [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) checks whether your room gives the unit that distance.
 
 :::tip[Run your own five-shot sanity check]
 Hit five smooth 7-irons and look at ball speed and launch angle, not carry. If they bounce around by more than your swing does, the problem is setup: re-measure the unit-to-tee distance, check alignment, swap to the specified ball. Only then compare carry against what you know you hit outdoors.

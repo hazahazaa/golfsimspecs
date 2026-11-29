@@ -87,7 +87,7 @@ Now hold that against the garage you have. Golfers Authority puts a typical sing
 | One bay of a two-car | about 10–12 x 20 ft | Offset tee, car in the other bay | Centered tee for both hands |
 | Full two-car | about 20 x 20 ft | Centered **14 ft** tee, radar unit, car outside | Car inside during play |
 
-The floor sizes are typical figures, not a standard. Measure yours wall to wall, then subtract shelving, the water heater and anything bolted down. For the full depth math by launch monitor, see our [golf simulator room size guide](/golf-simulators/golf-simulator-room-size/).
+The floor sizes are typical figures, not a standard. Measure yours wall to wall, then subtract shelving, the water heater and anything bolted down. For the full depth math by launch monitor, see our [golf simulator room size guide](/golf-simulators/golf-simulator-room-size/), or enter your bay's numbers in the [golf simulator room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) for a fit check.
 
 ## How do you measure garage ceiling height for a golf swing?
 

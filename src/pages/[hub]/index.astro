@@ -75,7 +75,7 @@ const kindLabel = (k: string) => (k === 'comparison' ? 'Comparison' : k === 'buy
     {(guides.length > 0 || info.tools.length > 0) && <section class="section">
       <div class="section-head"><h2>All {hub.short.toLowerCase()} guides</h2></div>
       <div class="cards">
-        {info.tools.map((t) => <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker="Calculator" accent={hub.accent} image={t.image} />)}
+        {info.tools.map((t) => <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker={t.label ?? "Calculator"} accent={hub.accent} image={t.image} />)}
         {guides.map((g) => <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} date={g.data.published} dek={g.data.description} kicker={kindLabel(g.data.kind)} accent={hub.accent} image={g.data.image} />)}
       </div>
     </section>}

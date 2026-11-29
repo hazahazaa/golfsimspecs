@@ -191,7 +191,7 @@ Find the ball rule and the club rule in the manual, not the product page headlin
 
 ## The verdict
 
-If you want to dump a bucket and hit, pick a **camera unit** that reads plain white balls: Uneekor's EYE line, SkyTrak, Foresight GC3 or Bushnell Launch Pro, and budget for club stickers. If you want a **radar unit** for home and the range, plan on dots or RCT balls for the Mevo+ and Mevo Gen2, and RPT balls plus a plan for the MLM2PRO. The room-size side of the same choice is in our [radar vs photometric guide](/launch-monitors/radar-vs-photometric-launch-monitor/).
+If you want to dump a bucket and hit, pick a **camera unit** that reads plain white balls: Uneekor's EYE line, SkyTrak, Foresight GC3 or Bushnell Launch Pro, and budget for club stickers. If you want a **radar unit** for home and the range, plan on dots or RCT balls for the Mevo+ and Mevo Gen2, and RPT balls plus a plan for the MLM2PRO. The room-size side of the same choice is in our [radar vs photometric guide](/launch-monitors/radar-vs-photometric-launch-monitor/), and our [golf simulator room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) tells you whether a radar unit behind the ball fits your room.
 
 :::next[Your next step]
 Check how much room your launch monitor needs behind or beside the ball before you buy.

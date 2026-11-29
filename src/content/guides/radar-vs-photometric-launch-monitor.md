@@ -124,7 +124,7 @@ Indoors, the main trade-offs are **depth, spin and who measures what**. Camera u
 | Interference the maker names | Fans, lights, AC, screens in front of it (Mevo+) | Unit must stay level with the ball (R50, Launch Pro) |
 | Price examples seen Nov 2026 | R10 MSRP $599.99 (2021 launch); Mevo+ $1,099 sale ($2,299 regular) | Launch Pro $2,495; GC3 from $3,999; R50 $4,999.99 |
 
-Prices are listed prices seen in November 2026 during sales and change often. We compared manuals and product pages, not units on a mat; [how we research](/how-we-research/) explains the method. For the exact distances by model, see our [launch monitor space requirements table](/launch-monitors/launch-monitor-space-requirements/).
+Prices are listed prices seen in November 2026 during sales and change often. We compared manuals and product pages, not units on a mat; [how we research](/how-we-research/) explains the method. For the exact distances by model, see our [launch monitor space requirements table](/launch-monitors/launch-monitor-space-requirements/), or sort all 23 models by technology and placement in our [launch monitor space chart](/launch-monitors/launch-monitor-space-chart/).
 
 :::warn[Budget for the balls and the plan]
 A cheap radar unit can cost more than you think indoors. FlightScope says accurate Mevo+ spin indoors needs metallic dots or Titleist RCT balls. Rapsodo's manual says measured spin on the MLM2PRO needs Callaway RPT Chrome Soft X balls and a Premium Membership. Price both before comparing sticker prices.

@@ -83,7 +83,7 @@ Aim for about **9 ft (2.74 m) of true clearance** at the tee for a driver and **
 | 9 ft (2.74 m) | Driver for many golfers | All Seasons |
 | 10 ft (3.05 m) | Full driver swing with margin | Carl's Place, All Seasons |
 
-Your own number comes from your swing, not a table. Our [ceiling height chart](/golf-simulators/golf-simulator-ceiling-height/) estimates the clubhead high point by golfer height. A 5 ft 10 in golfer with a typical swing lands near 9 ft 1 in with 12 in of clearance.
+Your own number comes from your swing, not a table. Our [ceiling height chart](/golf-simulators/golf-simulator-ceiling-height/) estimates the clubhead high point by golfer height. A 5 ft 10 in golfer with a typical swing lands near 9 ft 1 in with 12 in of clearance. To check width and depth at the same time, enter your basement's measurements in our [golf simulator room size calculator](/golf-simulators/golf-simulator-room-size-calculator/).
 
 ## How do ducts, beams and soffits change the math?
 

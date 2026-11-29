@@ -79,7 +79,7 @@ Mark done as `[x] slug (published date)`. One article per day, never more. Tools
 - [ ] ceiling-height-calculator-golf-swing (golf-simulators)
 - [ ] golf-simulator-cost-calculator (golf-simulators): package builder with component prices (dated)
 - [ ] launch-monitor-comparison-table (launch-monitors): sortable specs database, measured vs calculated
-- [ ] launch-monitor-space-chart (launch-monitors): distance behind/beside ball by model
+- [x] launch-monitor-space-chart (2026-11-29) (launch-monitors): distance behind/beside ball by model
 - [ ] golf-simulator-software-cost-table (golf-simulators): yearly fees by software and monitor
 - [ ] impact-screen-size-calculator (sim-setup)
 - [ ] golf-sim-electricity-cost-calculator (golf-simulators)

@@ -116,7 +116,7 @@ Image height = **width × 9 ÷ 16** for 16:9, or **width × 3 ÷ 4** for 4:3. A 
 | 14 ft (4.27 m) | 7 ft 10.5 in (2.40 m) | 10 ft 6 in (3.20 m) | 16:9 only |
 | 16 ft (4.88 m) | 9 ft 0 in (2.74 m) | 12 ft 0 in (3.66 m) | 16:9 only |
 
-Carl's Place uses the same math: a 9 ft tall screen is 16 ft wide in 16:9 and 12 ft wide in 4:3, and it recommends at least 4 in of space above the screen. Remember the ceiling also has to clear your swing; our [golf simulator ceiling height guide](/golf-simulators/golf-simulator-ceiling-height/) covers that check.
+Carl's Place uses the same math: a 9 ft tall screen is 16 ft wide in 16:9 and 12 ft wide in 4:3, and it recommends at least 4 in of space above the screen. Remember the ceiling also has to clear your swing; our [golf simulator ceiling height guide](/golf-simulators/golf-simulator-ceiling-height/) covers that check, and the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) runs it for your height.
 
 The LK936ST and TK700STi are native 16:9 (3840 × 2160). Throw a 16:9 image onto a 4:3 screen and you either letterbox it, with an unlit band top and bottom, or zoom it until it spills past the sides. BenQ lists a Screen Fill feature on the AH500ST for 1:1, 4:3, 16:10 and 16:9 screens, which is one way around the mismatch. Pick the screen ratio to match the projector, not the other way around.
 
@@ -182,7 +182,7 @@ Choose **short throw (about 0.8–1.1)** if you can ceiling-mount 8–14 ft from
 
 ## The verdict
 
-Start with the screen width your ceiling allows, then the safe mount spot, then the throw ratio. For a 12–14 ft wide 16:9 image hung from the ceiling, a **0.81–0.89 short throw** like the LK936ST lands near the tee and needs a careful swing check. For shallow rooms or low ceilings, a **0.499 ultra short throw** on the floor fits in about 6–7 ft, as long as you guard it. A 0.9–1.08 lens like the TK700STi suits longer rooms where it can sit well behind the golfer without casting a shadow. Specs here come from BenQ's published pages (desk research, see [how we research](/how-we-research/)); confirm them on the current spec sheet before you order.
+Start with the screen width your ceiling allows, then the safe mount spot, then the throw ratio. For a 12–14 ft wide 16:9 image hung from the ceiling, a **0.81–0.89 short throw** like the LK936ST lands near the tee and needs a careful swing check. For shallow rooms or low ceilings, a **0.499 ultra short throw** on the floor fits in about 6–7 ft, as long as you guard it. A 0.9–1.08 lens like the TK700STi suits longer rooms where it can sit well behind the golfer without casting a shadow. Specs here come from BenQ's published pages (desk research, see [how we research](/how-we-research/)); confirm them on the current spec sheet before you order. To see where the projector sits in the full budget, read our [golf simulator cost guide](/golf-simulators/golf-simulator-cost/).
 
 :::next[Your next step]
 Lock down your room dimensions before you pick a lens.

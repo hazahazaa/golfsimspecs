@@ -97,13 +97,13 @@ Outdoors, a radar can watch the real ball fly and land, so a spin error gets cau
 
 Camera (photometric) units take rapid images of the ball in the first inches after impact and track how surface points move between frames. Trackman describes this for its iO: high-resolution images catch the ball's dimples across many pixels, and a **1,800 fps** camera follows how each point turns.
 
-That method needs no flight at all, which is why camera units suit short rooms. It does need the cameras to see texture. Uneekor says its EYE line works with any standard white ball because the cameras read dimples, while its QED model needs marked balls. SkyTrak's ST MAX guide asks for a clean white ball and suggests turning a marking, such as the logo, toward the lens for better spin. Garmin's R50 manual gives the same tip for matte balls.
+That method needs no flight at all, which is why camera units suit short rooms: our [launch monitor space chart](/launch-monitors/launch-monitor-space-chart/) shows most of them sit 12 to 24 in beside the ball. It does need the cameras to see texture. Uneekor says its EYE line works with any standard white ball because the cameras read dimples, while its QED model needs marked balls. SkyTrak's ST MAX guide asks for a clean white ball and suggests turning a marking, such as the logo, toward the lens for better spin. Garmin's R50 manual gives the same tip for matte balls.
 
 Lighting is the other condition. GOLF.com notes camera systems shrug off weather but depend on good light, and Garmin warns that low sun facing the R50 can cause misreads.
 
 ## How do radar launch monitors get spin?
 
-A Doppler radar reads the ball as it flies, by the shift in the signal bouncing back. Spin shows up as a small, repeating change in that reflection as the ball turns, and the radar needs enough flight to pick it out. Trackman says its radar needs at least **3 to 4 m (about 10 to 13 ft)** of flight indoors.
+A Doppler radar reads the ball as it flies, by the shift in the signal bouncing back. Spin shows up as a small, repeating change in that reflection as the ball turns, and the radar needs enough flight to pick it out. Trackman says its radar needs at least **3 to 4 m (about 10 to 13 ft)** of flight indoors. To see whether your room allows that plus the unit's setback behind the ball, use our [golf simulator room size calculator](/golf-simulators/golf-simulator-room-size-calculator/).
 
 When the signal is weak, a unit may fill the gap. A 2017 Loughborough study notes that Trackman supplies a calculated spin value when it is not confident in its reading, and that a metallic dot on the ball improves spin tracking. That's the whole logic behind dots and RCT balls: give the radar a stronger, repeating reflection over a short flight.
 

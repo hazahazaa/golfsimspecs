@@ -164,7 +164,7 @@ Look for the word "measured" next to each metric, and for which metrics need an 
 - **Unlocks**: which club metrics need a paid plan or upgrade?
 - **Flight model inputs**: can you set altitude, temperature and ball type?
 - **Alignment**: how does the unit set the target line, and is it repeatable?
-- **Placement**: does your room give the unit the distance it needs ([space requirements by model](/launch-monitors/launch-monitor-space-requirements/))?
+- **Placement**: does your room give the unit the distance it needs ([space requirements by model](/launch-monitors/launch-monitor-space-requirements/))? Run it through the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) to check.
 :::
 
 ## The verdict

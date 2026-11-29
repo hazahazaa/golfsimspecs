@@ -12,6 +12,7 @@ export async function GET() {
     '',
     '## Tools',
     `- [Golf simulator room size calculator](${SITE.url}/golf-simulators/golf-simulator-room-size-calculator/): checks ceiling height, width and depth against golfer height, handedness and launch monitor placement (minimum and comfortable sizes).`,
+    `- [Launch monitor space chart](${SITE.url}/launch-monitors/launch-monitor-space-chart/): sortable data table of 23 home launch monitors with placement (behind, beside or overhead), distance from the ball, minimum ball flight, room size, ceiling, ball requirements and outdoor use, one source per row (CC BY 4.0).`,
     '',
   ];
   for (const hub of HUBS) {

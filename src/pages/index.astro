@@ -128,7 +128,7 @@ const schema = [
           <p class="hub-blurb">{h.blurb}</p>
           <div class="cards">
             {tools.map((t) => (
-              <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker="Calculator" accent={h.accent} image={t.image} />
+              <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker={t.label ?? "Calculator"} accent={h.accent} image={t.image} />
             ))}
             {items.map((g) => (
               <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} date={g.data.published} dek={g.data.description} kicker={g.data.kind === 'comparison' ? 'Comparison' : g.data.kind === 'buying-guide' ? 'Buying guide' : 'Guide'} accent={h.accent} image={g.data.image} />

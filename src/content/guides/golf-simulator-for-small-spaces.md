@@ -87,7 +87,7 @@ This guide is desk research: we compared published space requirements from SkyTr
 
 ## What is the smallest room for a golf simulator?
 
-The published floor is about **8 ft high and 8.3–8.5 ft wide** (2.44 x 2.54–2.59 m), with roughly 12–17 ft of depth. At that size, plan on irons and wedges, not a full driver swing. Comfortable rooms start near 9–10 ft high and 10–14 ft wide.
+The published floor is about **8 ft high and 8.3–8.5 ft wide** (2.44 x 2.54–2.59 m), with roughly 12–17 ft of depth. At that size, plan on irons and wedges, not a full driver swing. Comfortable rooms start near 9–10 ft high and 10–14 ft wide; our [golf simulator room size guide](/golf-simulators/golf-simulator-room-size/) shows how those numbers add up.
 
 | Source | Smallest space given | What it's for |
 |---|---|---|

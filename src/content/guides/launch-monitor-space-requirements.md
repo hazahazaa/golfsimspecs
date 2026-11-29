@@ -102,7 +102,7 @@ Radar launch monitors need **6 to 9.5 ft behind the ball**. Camera units need **
 | Trackman iO | Overhead unit | Ceiling, in front | 3 ft 3 in–3 ft 5 in | 10 ft+ | Retailer; Trackman blog |
 | Uneekor EYE XO / XO2 | Overhead unit | Ceiling, in front | 3.5 ft | Not listed | Shop Indoor Golf (retailer) |
 
-Where the maker and a retailer disagree, we show the maker. FlightScope says 7–9 ft for the Mevo+, while Shop Indoor Golf lists a single 8 ft. Bushnell's own page adds one placement detail: set the unit on the same level surface as the ball, and raise it 1 to 1.5 in above the ball if it misreads.
+For all 23 models we cover, with ball rules and outdoor use in one sortable table, see our [launch monitor space chart](/launch-monitors/launch-monitor-space-chart/). Where the maker and a retailer disagree, we show the maker. FlightScope says 7–9 ft for the Mevo+, while Shop Indoor Golf lists a single 8 ft. Bushnell's own page adds one placement detail: set the unit on the same level surface as the ball, and raise it 1 to 1.5 in above the ball if it misreads.
 
 ## Radar behind the ball or camera beside it: what changes in your room?
 

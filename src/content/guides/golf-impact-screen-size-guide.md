@@ -118,7 +118,7 @@ We ran the two subtractions above against the overall sizes in Carl's Place's sc
 Two results surprise people. A **10 ft wall can't fit Carl's Place's smallest 4:3** screen with 6 in of trim, because that screen is a full 120 in wide overall; you are into square 1:1 territory. And on **10 ft ceilings**, the squarer ratio often wins on area, because a taller screen uses height that a 16:9 can't.
 
 :::tip[Measure the narrowest point]
-Measure wall width at floor level, at 4 ft and at the ceiling. Basements and garages often lose width to a soffit, a duct or a door frame. The smallest of the three is your real width, and it's the number that goes in the chart.
+Measure wall width at floor level, at 4 ft and at the ceiling. Basements and garages often lose width to a soffit, a duct or a door frame. The smallest of the three is your real width, and it's the number that goes in the chart. Put the same measurements in our [golf simulator room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) to check that the room also fits your swing and launch monitor.
 :::
 
 ::photo{id="1688678004647-945d5aaf91c1" alt="Large projected screen in a dark room with people watching"}

@@ -193,7 +193,7 @@ Pick by **how long you'll keep the unit and what you'll play**. If you mainly hi
 
 ## The verdict
 
-For the lowest long-term cost, **pick a unit whose core data is free**, like the Mevo+, and add software later. For the lowest entry price, the MLM2PRO with a multi-year Premium plan lands near **$930 over three years** at November 2026 sale prices. Before you choose, confirm the unit fits your room with our [space requirements table](/launch-monitors/launch-monitor-space-requirements/) and the right technology in our [radar vs photometric guide](/launch-monitors/radar-vs-photometric-launch-monitor/). These are desk-research figures from brand pages; [how we research](/how-we-research/) explains the method.
+For the lowest long-term cost, **pick a unit whose core data is free**, like the Mevo+, and add software later. For the lowest entry price, the MLM2PRO with a multi-year Premium plan lands near **$930 over three years** at November 2026 sale prices. Before you choose, confirm the unit fits your room with our [space requirements table](/launch-monitors/launch-monitor-space-requirements/) or the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/), and the right technology in our [radar vs photometric guide](/launch-monitors/radar-vs-photometric-launch-monitor/). These are desk-research figures from brand pages; [how we research](/how-we-research/) explains the method.
 
 :::next[Your next step]
 Make sure your shortlisted unit fits your room before you price its plan.

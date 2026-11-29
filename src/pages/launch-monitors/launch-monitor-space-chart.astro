@@ -1,0 +1,367 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import { EDITORIAL } from '../../data/site';
+import Mark from '../../components/Mark.astro';
+import { articleSchema, breadcrumbSchema, faqSchema, abs, authorSchema } from '../../lib/schema';
+import { liveGuides, guideUrl } from '../../lib/content';
+
+const path = '/launch-monitors/launch-monitor-space-chart/';
+const h1 = 'Launch Monitor Space Chart: Placement, Ball Flight and Room Size for 23 Models';
+const title = 'Launch Monitor Space Chart: 23 Models Compared (2026)';
+const description =
+  'Radar launch monitors sit 6–10 ft behind the ball; camera units sit 12–24 in beside it. Placement, ball flight, room, ball and outdoor rules for 23 models.';
+const published = new Date('2026-11-29');
+const updated = new Date('2026-11-29');
+const crumbs = [
+  { name: 'Launch Monitors', href: '/launch-monitors/' },
+  { name: 'Launch monitor space chart', href: path },
+];
+
+// Related guides are linked only once they are live, so this page never points at a queued article.
+const RELATED = ['launch-monitor-space-requirements', 'radar-vs-photometric-launch-monitor', 'launch-monitor-ball-requirements', 'launch-monitor-indoor-vs-outdoor', 'golf-simulator-room-size'];
+const live = await liveGuides();
+const related = RELATED.map((s) => live.find((g) => g.id === s)).filter(Boolean) as typeof live;
+
+type Tech = 'radar' | 'camera' | 'hybrid' | 'unconfirmed';
+type Place = 'behind' | 'beside' | 'overhead' | 'unknown';
+type Ball = 'any' | 'special' | 'unknown';
+type Out = 'yes' | 'no' | 'unknown';
+interface Src { label: string; url: string; retailer?: boolean }
+interface Row {
+  model: string;
+  tech: Tech;
+  techNote: string;
+  place: Place;
+  dist: string; // unit to ball
+  distSort: number | null; // ft, nearest edge of the published range
+  flight: string;
+  flightSort: number | null; // ft
+  room: string; // H x W x D
+  ceiling: string;
+  ceilSort: number | null; // inches, lowest published figure
+  ball: Ball;
+  ballNote: string;
+  out: Out;
+  outNote: string;
+  src: Src[];
+}
+
+const NP = 'not published';
+const SIG = 'https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576';
+const sig: Src = { label: 'Shop Indoor Golf placement table', url: SIG, retailer: true };
+
+// Data compiled November 2026 from the sources in each row (desk research, no hands-on testing).
+const ROWS: Row[] = [
+  { model: 'Garmin Approach R10', tech: 'radar', techNote: 'Radar', place: 'behind', dist: '6–8 ft (1.8–2.4 m) behind the tee', distSort: 6, flight: '8 ft (2.4 m) min, tee to net', flightSort: 8, room: '10 × 15 × 18 ft (retailer)', ceiling: '10 ft (3.05 m) in retailer room; Garmin: "adequate"', ceilSort: 120, ball: 'any', ballNote: 'No ball rule; Titleist RCT supported', out: 'yes', outNote: 'Yes, same placement at the range', src: [{ label: 'Garmin R10 manual', url: 'https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf' }, sig] },
+  { model: 'Rapsodo MLM2PRO', tech: 'hybrid', techNote: 'Radar + 2 cameras', place: 'behind', dist: '6.5–8.5 ft (2.0–2.6 m) behind the ball', distSort: 6.5, flight: '8 ft (2.4 m) min in net mode', flightSort: 8, room: '10 × 15 × 18 ft (retailer)', ceiling: '10 ft (3.05 m) in retailer room', ceilSort: 120, ball: 'special', ballNote: 'Callaway or Titleist RPT ball to show spin (plus Premium plan)', out: 'yes', outNote: 'Yes, range mode needs about 30 yd; spin not shown there', src: [{ label: 'Rapsodo MLM2PRO manual', url: 'https://cdn.shopify.com/s/files/1/0751/3040/5102/files/Rapsodo_MLM2PRO_User_Manual.pdf' }, { label: 'Rapsodo FAQ', url: 'https://www.rapsodo.com/faq' }, sig] },
+  { model: 'Rapsodo MLM2XPRO', tech: 'hybrid', techNote: 'Doppler radar + 2 cameras (retailer)', place: 'unknown', dist: NP, distSort: null, flight: NP, flightSort: null, room: NP, ceiling: NP, ceilSort: null, ball: 'unknown', ballNote: '12 RPT balls in the box; rule not published', out: 'yes', outNote: 'Yes, retailer review used it indoors and out', src: [{ label: 'PlayBetter MLM2XPRO review', url: 'https://www.playbetter.com/blogs/golf-simulator-reviews/rapsodo-mlm2xpro-review', retailer: true }] },
+  { model: 'FlightScope Mevo+', tech: 'radar', techNote: 'Radar (Fusion Tracking)', place: 'behind', dist: '7–9 ft (2.1–2.7 m) sensor to tee; 1 ft (0.3 m) to rear wall', distSort: 7, flight: '13 ft (4.0 m) recommended', flightSort: 13, room: '10 × 13 × 18 ft (3.1 × 4 × 5.5 m) min (maker); 9 × 13 × 19 ft (retailer)', ceiling: '10 ft (3.1 m) min on E6 setup sheet', ceilSort: 120, ball: 'special', ballNote: 'Metallic dots or Titleist RCT for accurate indoor spin', out: 'yes', outNote: 'Yes, outdoor setup listed; dots are indoor only', src: [{ label: 'FlightScope Mevo+ page', url: 'https://flightscope.com/products/mevo-plus' }, { label: 'Mevo+ E6 setup sheet', url: 'https://cdn.shopify.com/s/files/1/0706/4086/1448/files/flightscope-mevo-plus-e6-setup.pdf' }] },
+  { model: 'FlightScope Mevo Gen2', tech: 'radar', techNote: 'Radar', place: 'behind', dist: '7–9 ft (2.1–2.7 m) behind', distSort: 7, flight: '8 ft (2.4 m) min, limited-flight setup', flightSort: 8, room: NP, ceiling: NP, ceilSort: null, ball: 'special', ballNote: 'Aluminum stickers or RCT balls in limited-flight setups', out: 'yes', outNote: 'Yes, outdoor setup with full flight', src: [{ label: 'FlightScope Mevo Gen2 page', url: 'https://flightscope.com/products/mevo-gen2' }] },
+  { model: 'Trackman 4', tech: 'radar', techNote: 'Dual radar', place: 'behind', dist: '7 ft (2.1 m) optimal; 6 ft min, 9 ft 6 in max', distSort: 6, flight: '10 ft (3.0 m) min, 12 ft (3.65 m) optimal', flightSort: 10, room: '15 ft+ wide; 18 ft (5.5 m)+ screen to unit (Trackman blog)', ceiling: '9 ft (2.75 m) min, 11 ft (3.35 m) optimal', ceilSort: 108, ball: 'any', ballNote: 'No marked balls (retailer); RCT designed with Trackman', out: 'yes', outNote: 'Yes, tracks full flight outdoors', src: [{ label: 'Trackman support: TM4 room', url: 'https://support.trackmangolf.com/hc/en-us/articles/5089892716699-TM4-Simulator-Room-Dimension-Requirements' }, { label: 'Trackman blog: room size', url: 'https://www.trackman.com/blog/golf/how-much-room-for-a-golf-simulator' }] },
+  { model: 'Trackman iO', tech: 'unconfirmed', techNote: 'Overhead unit (sensor type not stated on pages we read)', place: 'overhead', dist: '3 ft 3 in–3 ft 5 in (about 1.0 m) in front of the tee (retailer)', distSort: 3.25, flight: '10 ft (3.0 m)+ (Trackman blog)', flightSort: 10, room: '9 ft 4 in × 14 × 18 ft (retailer); 15 ft+ wide (Trackman)', ceiling: '8 ft 10 in–10 ft 6 in (270–320 cm) supported', ceilSort: 106, ball: 'unknown', ballNote: NP, out: 'no', outNote: 'No, ceiling-mounted', src: [{ label: 'Trackman support: iO mounting heights', url: 'https://support.trackmangolf.com/hc/en-us/articles/28295197338267' }, sig] },
+  { model: 'Full Swing KIT', tech: 'radar', techNote: 'Radar', place: 'behind', dist: '10 ft (3.0 m) behind (retailer)', distSort: 10, flight: NP, flightSort: null, room: '9 × 13 × 21 ft (retailer)', ceiling: '9 ft (2.74 m) in retailer room', ceilSort: 108, ball: 'unknown', ballNote: NP, out: 'unknown', outNote: NP, src: [sig] },
+  { model: 'Swing Caddie SC4 Pro', tech: 'radar', techNote: '3 Doppler radars', place: 'behind', dist: 'Behind; distance not on maker compare page', distSort: null, flight: NP, flightSort: null, room: NP, ceiling: NP, ceilSort: null, ball: 'unknown', ballNote: NP, out: 'unknown', outNote: NP, src: [{ label: 'Voice Caddie compare page', url: 'https://voicecaddie.com/pages/compare-launch-monitors' }] },
+  { model: 'Garmin Approach R50', tech: 'camera', techNote: '3 high-speed cameras', place: 'beside', dist: 'About 1.5 ft (0.5 m) beside the tee, facing it', distSort: 1.5, flight: NP, flightSort: null, room: '9 × 13 × 16 ft (retailer)', ceiling: '9 ft (2.74 m) in retailer room; Garmin: "adequate"', ceilSort: 108, ball: 'any', ballNote: 'Any ball, logo toward the unit; club sticker for club data', out: 'yes', outNote: 'Yes; low sun facing the unit can cause misreads', src: [{ label: 'Garmin R50 manual', url: 'https://www.kinetic.com.ph/cdn/shop/files/Approach_R50_OM_EN-US.pdf' }, sig] },
+  { model: 'SkyTrak ST MAX', tech: 'hybrid', techNote: 'Camera + Doppler radar', place: 'beside', dist: 'About 12 in (0.3 m) beside the tee (retailer)', distSort: 1, flight: 'No figure; 10 × 10 ft clear area min (SkyTrak)', flightSort: null, room: '9 × 14 × 18 ft rec.; 12 × 12 ft, 9 ft ceiling min (retailer)', ceiling: '9 ft (2.74 m) (retailer)', ceilSort: 108, ball: 'any', ballNote: 'Clean white ball, marking toward the lens', out: 'yes', outNote: 'Yes; keep it dry, up to 5 hr battery', src: [{ label: 'SkyTrak ST MAX user guide', url: 'https://resources.skytrakgolf.com/hubfs/ST%20MAX%20USER%20GUIDE.pdf?hsLang=en' }, { label: 'Shop Indoor Golf ST MAX page', url: 'https://shopindoorgolf.com/products/skytrak-plus', retailer: true }] },
+  { model: 'SkyTrak+ (discontinued)', tech: 'hybrid', techNote: 'Camera + dual Doppler radar', place: 'beside', dist: 'About 12 in (0.3 m) beside the tee (retailer)', distSort: 1, flight: NP, flightSort: null, room: '9 × 14 × 18 ft (retailer)', ceiling: '9 ft (2.74 m) in retailer room', ceilSort: 108, ball: 'any', ballNote: 'No marked balls (retailer)', out: 'unknown', outNote: NP, src: [{ label: 'SkyTrak+ product page', url: 'https://skytrakgolf.com/products/skytrak-plus-launch-monitor?country=US' }, sig] },
+  { model: 'Uneekor EYE MINI', tech: 'camera', techNote: '2 infrared cameras', place: 'beside', dist: '15.75 in (0.4 m) beside (retailer)', distSort: 1.31, flight: NP, flightSort: null, room: '9 × 14 × 18 ft (retailer)', ceiling: '9 ft (2.74 m) in retailer room', ceilSort: 108, ball: 'any', ballNote: 'Any standard white ball', out: 'unknown', outNote: NP, src: [{ label: 'Uneekor EYE MINI page', url: 'https://uneekor.com/en-us/products/eye-mini-standalone' }, sig] },
+  { model: 'Uneekor QED', tech: 'camera', techNote: 'Cameras', place: 'behind', dist: '3.5 ft (1.07 m) from the tee; retailer lists "behind"', distSort: 3.5, flight: NP, flightSort: null, room: '9 × 13 × 16 ft (retailer)', ceiling: '9 ft (2.74 m) in retailer room', ceilSort: 108, ball: 'special', ballNote: 'Marked balls required', out: 'unknown', outNote: NP, src: [{ label: 'Uneekor help: unmarked balls', url: 'https://uneekor.com/en-hr/help-center/general-product-information/does-the-launch-monitor-work-with-unmarked-golf-balls' }, sig] },
+  { model: 'Uneekor EYE XO / XO2', tech: 'camera', techNote: 'Overhead cameras', place: 'overhead', dist: '3.5 ft (1.07 m) in front of the tee (retailer)', distSort: 3.5, flight: NP, flightSort: null, room: '9 × 13 × 16 ft (retailer)', ceiling: '9–10 ft for Uneekor overhead units (retailer)', ceilSort: 108, ball: 'any', ballNote: 'Any white ball; club stickers for full club data (XO2)', out: 'no', outNote: 'No, ceiling-mounted', src: [{ label: 'Uneekor help: unmarked balls', url: 'https://uneekor.com/en-hr/help-center/general-product-information/does-the-launch-monitor-work-with-unmarked-golf-balls' }, sig] },
+  { model: 'Foresight GC3', tech: 'camera', techNote: '3 cameras', place: 'beside', dist: '2 ft (0.6 m) beside (retailer)', distSort: 2, flight: NP, flightSort: null, room: '9 × 10 × 12 ft (retailer; too short for a driver)', ceiling: '9 ft (2.74 m) in retailer room', ceilSort: 108, ball: 'any', ballNote: 'No special ball (retailer); club markers for club data', out: 'yes', outNote: 'Yes, indoor and outdoor use listed', src: [{ label: 'Foresight GC3 page', url: 'https://www.foresightsports.com/products/gc3s' }, sig] },
+  { model: 'Foresight GCQuad / QuadMAX', tech: 'camera', techNote: 'Cameras', place: 'beside', dist: '22 in (0.56 m) beside (retailer)', distSort: 1.83, flight: NP, flightSort: null, room: '10 × 15 × 18 ft (retailer)', ceiling: '10 ft (3.05 m) in retailer room', ceilSort: 120, ball: 'unknown', ballNote: NP, out: 'unknown', outNote: NP, src: [sig] },
+  { model: 'Foresight GCHawk / Falcon', tech: 'camera', techNote: 'Overhead cameras', place: 'overhead', dist: '4 ft (1.2 m) in front of the tee (retailer)', distSort: 4, flight: NP, flightSort: null, room: '9 ft 6 in × width not listed × 10 ft (retailer)', ceiling: '9 ft 6 in–10 ft 6 in for Falcon (retailer)', ceilSort: 114, ball: 'unknown', ballNote: NP, out: 'no', outNote: 'No, ceiling-mounted', src: [sig, { label: 'Indoor Golf Outlet: ceiling height', url: 'https://indoorgolfoutlet.com/blogs/main/ceiling-height-for-golf-simulator-dimensions', retailer: true }] },
+  { model: 'Bushnell Launch Pro', tech: 'camera', techNote: '3 cameras + infrared', place: 'beside', dist: '2 ft (0.6 m) beside (retailer); same level as the ball', distSort: 2, flight: NP, flightSort: null, room: NP, ceiling: NP, ceilSort: null, ball: 'any', ballNote: 'Premium balls recommended; club markers for club data', out: 'yes', outNote: 'Yes, indoors and outdoors; 5–7 hr battery', src: [{ label: 'Bushnell Launch Pro page', url: 'https://www.bushnellgolf.com/launch-monitors/launch-pro' }, sig] },
+  { model: 'Square Golf', tech: 'camera', techNote: 'Camera', place: 'beside', dist: '16.53 in (0.42 m) beside (retailer)', distSort: 1.38, flight: NP, flightSort: null, room: NP, ceiling: NP, ceilSort: null, ball: 'special', ballNote: 'Dotted balls for spin, 3 in the box (retailers differ)', out: 'no', outNote: 'No, indoor only (retailer)', src: [{ label: 'Rain or Shine Golf: Square Golf', url: 'https://rainorshinegolf.com/products/square-golf-launch-monitor', retailer: true }, sig] },
+  { model: 'Square Golf Omni', tech: 'camera', techNote: '4 cameras (retailer)', place: 'unknown', dist: NP, distSort: null, flight: NP, flightSort: null, room: NP, ceiling: NP, ceilSort: null, ball: 'any', ballNote: 'No marked balls (retailer)', out: 'yes', outNote: 'Yes, grass and direct sunlight (retailer)', src: [{ label: 'Shop Indoor Golf: Square Golf Omni', url: 'https://shopindoorgolf.com/products/square-omni-launch-monitor', retailer: true }] },
+  { model: 'ProTee VX', tech: 'unconfirmed', techNote: 'Overhead unit (sensor type not checked)', place: 'overhead', dist: '3.5 ft (1.07 m) in front of the tee (retailer)', distSort: 3.5, flight: NP, flightSort: null, room: '9 × 13 × 16 ft (retailer)', ceiling: '8 ft 8 in–10 ft (retailer)', ceilSort: 104, ball: 'unknown', ballNote: NP, out: 'no', outNote: 'No, ceiling-mounted', src: [sig, { label: 'Indoor Golf Outlet: ceiling height', url: 'https://indoorgolfoutlet.com/blogs/main/ceiling-height-for-golf-simulator-dimensions', retailer: true }] },
+  { model: 'TruGolf APOGEE', tech: 'unconfirmed', techNote: 'Overhead unit (sensor type not checked)', place: 'overhead', dist: '21–25 in (0.53–0.64 m) in front of the tee (retailer)', distSort: 1.75, flight: NP, flightSort: null, room: '9 × 14 × 18 ft (retailer)', ceiling: '9 ft (2.74 m) in retailer room', ceilSort: 108, ball: 'unknown', ballNote: NP, out: 'no', outNote: 'No, ceiling-mounted', src: [sig] },
+];
+
+const count = ROWS.length;
+const nBehind = ROWS.filter((r) => r.place === 'behind' && r.tech !== 'camera').length;
+const nBeside = ROWS.filter((r) => r.place === 'beside').length;
+const nOverhead = ROWS.filter((r) => r.place === 'overhead').length;
+const nSpecial = ROWS.filter((r) => r.ball === 'special').length;
+
+const TECH_LABEL: Record<Tech, string> = { radar: 'Radar', camera: 'Camera', hybrid: 'Hybrid', unconfirmed: 'Not confirmed' };
+const PLACE_LABEL: Record<Place, string> = { behind: 'Behind', beside: 'Beside', overhead: 'Overhead', unknown: 'Not published' };
+const BALL_LABEL: Record<Ball, string> = { any: 'Any ball', special: 'Marked / RCT / RPT', unknown: 'Not published' };
+const OUT_LABEL: Record<Out, string> = { yes: 'Yes', no: 'No', unknown: 'Not published' };
+
+const faqs = [
+  {
+    q: 'How far behind the ball does a radar launch monitor go?',
+    a: 'Between 6 and 10 ft for the models in this chart. Garmin puts the R10 6 to 8 ft behind the tee, Rapsodo puts the MLM2PRO 6.5 to 8.5 ft back, FlightScope asks 7 to 9 ft for the Mevo+ and Mevo Gen2, Trackman gives 6 ft minimum and 7 ft optimal for the Trackman 4, and a retailer lists 10 ft for the Full Swing KIT.',
+  },
+  {
+    q: 'Which launch monitors need the least room depth?',
+    a: 'Camera units that sit beside the ball and overhead units. They sit about 12 to 24 in beside the tee, or hang from the ceiling 21 in to 4 ft in front of it, so nothing needs floor space behind you. You still need about 10 ft of ball flight to the screen and room behind the ball for your swing.',
+  },
+  {
+    q: 'How much ball flight does a launch monitor need indoors?',
+    a: 'Makers that publish a figure ask for 8 to 13 ft. Garmin wants the R10 tee at least 8 ft from the net, Rapsodo asks 8 ft in net mode, Trackman lists 10 ft minimum and 12 ft optimal, and FlightScope recommends 13 ft for the Mevo+. Most camera makers publish no minimum, but 10 ft is the common safety figure.',
+  },
+  {
+    q: 'Can I use this data on my own site?',
+    a: 'Yes. The chart is published under a Creative Commons Attribution 4.0 license. Quote it, chart it or adapt it, and credit GolfSimSpecs with a link to this page. Check the source column for each row first, since makers update manuals and retailers update their tables.',
+  },
+  {
+    q: 'Why do some cells say "not published"?',
+    a: 'Because we could not find the figure on the maker page, manual or retailer table we read. We do not estimate missing specs. Ball flight minimums are the most common gap: most camera makers publish none. If you have a manual that lists a figure, tell us and we will add it with the source.',
+  },
+];
+
+const schema = [
+  articleSchema({ title: h1, description, path, published, updated, section: 'Launch Monitors' }),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'Launch monitor space requirements by model',
+    description: `Placement (behind, beside or overhead), distance from the ball, minimum ball flight, room size, ceiling, ball requirements and outdoor use for ${count} home launch monitors, compiled from manufacturer manuals, support pages and retailer tables in November 2026.`,
+    url: abs(path),
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+    isAccessibleForFree: true,
+    creator: authorSchema,
+    datePublished: published.toISOString().slice(0, 10),
+    dateModified: updated.toISOString().slice(0, 10),
+    temporalCoverage: '2026-11',
+    keywords: ['launch monitor', 'golf simulator', 'room size', 'radar', 'photometric', 'ball flight'],
+    variableMeasured: ['Technology', 'Placement', 'Unit-to-ball distance (ft)', 'Minimum ball flight (ft)', 'Room size H × W × D (ft)', 'Ceiling height', 'Ball requirement', 'Outdoor use'],
+  },
+];
+---
+<Base title={title} description={description} type="article" schema={schema} published={published.toISOString()} modified={updated.toISOString()}>
+  <div class="wrap turf">
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <a class="kicker" href="/launch-monitors/">Data</a>
+      <h1>{h1}</h1>
+      <p class="dek">{description}</p>
+      <div class="meta">
+        <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
+        <span>Updated <time datetime={updated.toISOString()}>November 29, 2026</time></span>
+        <a href="/how-we-research/">How we research</a>
+      </div>
+    </header>
+    <article class="prose" style="max-width: 1080px; margin-top: 28px">
+      <p><strong>Short answer:</strong> radar launch monitors sit <strong>6–10 ft (1.8–3.0 m) behind the ball</strong>; camera units sit <strong>about 12–24 in (0.3–0.6 m) beside it</strong>; overhead units hang <strong>21 in to 4 ft in front of the tee</strong>. Makers that publish a ball-flight minimum ask for <strong>8–13 ft (2.4–4.0 m)</strong> to the net or screen. This chart lists all {count} models we cover, with the source for every row.</p>
+
+      <h2>Key takeaways</h2>
+      <ul>
+        <li><strong>{nBehind} units sit behind the ball</strong> (radar and radar-led hybrids). Add their setback to every other depth number: a radar room needs about 2–8 ft more depth than a side-camera room.</li>
+        <li><strong>{nBeside} units sit beside the ball</strong>, 12 in (SkyTrak) to 2 ft (Foresight GC3, Bushnell Launch Pro). They fit rooms near 15–17 ft deep but must move sides for left-handers.</li>
+        <li><strong>{nOverhead} units mount overhead</strong>, so they set a ceiling range rather than a floor footprint: Trackman supports 8 ft 10 in to 10 ft 6 in for the iO.</li>
+        <li><strong>{nSpecial} models need special balls or markings</strong> for full data: Mevo+ and Mevo Gen2 (dots or RCT), MLM2PRO (RPT), Uneekor QED (marked) and Square Golf (dotted for spin).</li>
+      </ul>
+
+      <div class="lm-tools" id="lm-tools" hidden>
+        <label>Technology
+          <select id="f-tech">
+            <option value="">All</option>
+            <option value="radar">Radar</option>
+            <option value="camera">Camera</option>
+            <option value="hybrid">Hybrid</option>
+            <option value="unconfirmed">Not confirmed</option>
+          </select>
+        </label>
+        <label>Placement
+          <select id="f-place">
+            <option value="">All</option>
+            <option value="behind">Behind the ball</option>
+            <option value="beside">Beside the ball</option>
+            <option value="overhead">Overhead</option>
+          </select>
+        </label>
+        <label>Balls
+          <select id="f-ball">
+            <option value="">All</option>
+            <option value="any">Any ball</option>
+            <option value="special">Marked / RCT / RPT</option>
+          </select>
+        </label>
+        <label>Outdoors
+          <select id="f-out">
+            <option value="">All</option>
+            <option value="yes">Works outdoors</option>
+            <option value="no">Indoor only</option>
+          </select>
+        </label>
+        <label>Search<input type="search" id="f-q" placeholder="Model or brand" /></label>
+        <p class="lm-count" id="lm-count" aria-live="polite"></p>
+      </div>
+
+      <div class="lm-wrap">
+        <table class="lm-table" id="lm-table">
+          <caption>Launch monitor space chart: {count} models, data compiled November 2026. Room sizes are height × width × depth. "(retailer)" marks figures from a store, not the maker.</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-key="model">Model</th>
+              <th scope="col" data-key="tech">Technology</th>
+              <th scope="col" data-key="place">Placement</th>
+              <th scope="col" data-key="dist" data-num>Unit to ball</th>
+              <th scope="col" data-key="flight" data-num>Min ball flight</th>
+              <th scope="col">Room (H × W × D)</th>
+              <th scope="col" data-key="ceil" data-num>Ceiling</th>
+              <th scope="col" data-key="ball">Balls</th>
+              <th scope="col" data-key="out">Outdoors</th>
+              <th scope="col">Source</th>
+            </tr>
+          </thead>
+          <tbody>
+            {ROWS.map((r) => (
+              <tr data-tech={r.tech} data-place={r.place} data-ball={r.ball} data-out={r.out} data-model={r.model} data-dist={r.distSort ?? ''} data-flight={r.flightSort ?? ''} data-ceil={r.ceilSort ?? ''}>
+                <th scope="row">{r.model}</th>
+                <td><span class="lm-tag">{TECH_LABEL[r.tech]}</span><span class="lm-sub">{r.techNote}</span></td>
+                <td>{PLACE_LABEL[r.place]}</td>
+                <td class={r.dist === NP ? 'np' : ''}>{r.dist}</td>
+                <td class={r.flight === NP ? 'np' : ''}>{r.flight}</td>
+                <td class={r.room === NP ? 'np' : ''}>{r.room}</td>
+                <td class={r.ceiling === NP ? 'np' : ''}>{r.ceiling}</td>
+                <td><span class="lm-tag">{BALL_LABEL[r.ball]}</span>{r.ballNote !== NP && <span class="lm-sub">{r.ballNote}</span>}</td>
+                <td><span class="lm-tag">{OUT_LABEL[r.out]}</span>{r.outNote !== NP && <span class="lm-sub">{r.outNote}</span>}</td>
+                <td class="lm-src">{r.src.map((s) => <a href={s.url} rel="nofollow noopener" target="_blank">{s.label}{s.retailer ? ' (retailer)' : ''}</a>)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="lm-note">Tap a column header to sort; the table scrolls sideways on phones. "Unit to ball" sorts by the nearest edge of each published range. Room sizes marked "(retailer)" come from Shop Indoor Golf's placement table unless stated; where a maker publishes its own figure, we show the maker first.</p>
+
+      <h2>How should you read this chart?</h2>
+      <p>Start with the <strong>Placement</strong> column, because it decides your room depth. For a unit behind the ball, depth is roughly <strong>1 ft behind the screen + ball flight + unit-to-ball distance + about 1 ft behind the unit</strong>. For a Garmin R10 at its minimums: 1 + 8 + 6 + 1 = <strong>16 ft (4.88 m)</strong>. For a side camera unit, swap the setback for your swing space: Carl's Place uses 1 + 10 + 4 = <strong>15 ft (4.57 m)</strong> as a floor.</p>
+      <p>The room column is a planning figure, not a guarantee. Most rows come from a retailer table, and where a maker disagrees we list the maker first: FlightScope's own E6 sheet asks for a 10 ft ceiling for the Mevo+, a foot more than the retailer. To turn these numbers into a yes or no for your room, use our <a href="/golf-simulators/golf-simulator-room-size-calculator/">golf simulator room size calculator</a>, and for the reasoning behind each model's figure, read the full <a href="/launch-monitors/launch-monitor-space-requirements/">launch monitor space requirements guide</a>.</p>
+      <p>Before you buy, take slow driver swings where the tee will go and check the ceiling, lights and side walls. A unit that fits the floor plan is no use if your backswing clips a joist.</p>
+
+      <h2>How we built this chart</h2>
+      <p><strong>Method:</strong> desk research, data compiled November 2026. We read each maker's manual, support page or product page first, then retailer placement tables (mainly Shop Indoor Golf) for figures makers don't publish. Every row links the pages it uses, and figures from a store are flagged "(retailer)". We did not test units ourselves and we don't estimate missing specs: a blank stays "not published". Technology labels follow the maker's description; where a page we read doesn't state the sensor type, we say "not confirmed". The full method is on <a href="/how-we-research/">how we research</a>.</p>
+      <p class="lm-cite"><strong>Free to cite:</strong> this chart is published under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener" target="_blank">Creative Commons Attribution 4.0 (CC BY 4.0)</a> license. Use, chart or adapt it with credit and a link: “Source: GolfSimSpecs, Launch monitor space chart, {abs(path)}”. Spotted a newer figure? Email us and we'll update the row with its source.</p>
+
+      {related.length > 0 && (
+        <>
+          <h2>Related guides</h2>
+          <ul>
+            {related.map((g) => <li><a href={guideUrl(g)}>{g.data.h1}</a></li>)}
+            <li><a href="/golf-simulators/golf-simulator-room-size-calculator/">Golf simulator room size calculator</a></li>
+          </ul>
+        </>
+      )}
+
+      <section class="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </section>
+      <AuthorBox />
+      <section class="sources">
+        <h2>Sources</h2>
+        <ol>
+          <li><a href="https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf" rel="nofollow noopener" target="_blank">Garmin Approach R10 Owner's Manual</a></li>
+          <li><a href="https://www.kinetic.com.ph/cdn/shop/files/Approach_R50_OM_EN-US.pdf" rel="nofollow noopener" target="_blank">Garmin Approach R50 Owner's Manual</a></li>
+          <li><a href="https://cdn.shopify.com/s/files/1/0751/3040/5102/files/Rapsodo_MLM2PRO_User_Manual.pdf" rel="nofollow noopener" target="_blank">Rapsodo MLM2PRO User Manual</a></li>
+          <li><a href="https://www.rapsodo.com/faq" rel="nofollow noopener" target="_blank">Rapsodo FAQ</a></li>
+          <li><a href="https://flightscope.com/products/mevo-plus" rel="nofollow noopener" target="_blank">FlightScope Mevo+ product page</a></li>
+          <li><a href="https://cdn.shopify.com/s/files/1/0706/4086/1448/files/flightscope-mevo-plus-e6-setup.pdf" rel="nofollow noopener" target="_blank">FlightScope Mevo+ E6 setup sheet (PDF)</a></li>
+          <li><a href="https://flightscope.com/products/mevo-gen2" rel="nofollow noopener" target="_blank">FlightScope Mevo Gen2 product page</a></li>
+          <li><a href="https://support.trackmangolf.com/hc/en-us/articles/5089892716699-TM4-Simulator-Room-Dimension-Requirements" rel="nofollow noopener" target="_blank">Trackman support: TM4 simulator room dimension requirements</a></li>
+          <li><a href="https://support.trackmangolf.com/hc/en-us/articles/28295197338267" rel="nofollow noopener" target="_blank">Trackman support: iO mounting heights</a></li>
+          <li><a href="https://www.trackman.com/blog/golf/how-much-room-for-a-golf-simulator" rel="nofollow noopener" target="_blank">Trackman blog: How much room do you need for a golf simulator?</a></li>
+          <li><a href="https://resources.skytrakgolf.com/hubfs/ST%20MAX%20USER%20GUIDE.pdf?hsLang=en" rel="nofollow noopener" target="_blank">SkyTrak ST MAX User Guide</a></li>
+          <li><a href="https://skytrakgolf.com/products/skytrak-plus-launch-monitor?country=US" rel="nofollow noopener" target="_blank">SkyTrak+ product page</a></li>
+          <li><a href="https://uneekor.com/en-us/products/eye-mini-standalone" rel="nofollow noopener" target="_blank">Uneekor EYE MINI product page</a></li>
+          <li><a href="https://uneekor.com/en-hr/help-center/general-product-information/does-the-launch-monitor-work-with-unmarked-golf-balls" rel="nofollow noopener" target="_blank">Uneekor help center: unmarked golf balls</a></li>
+          <li><a href="https://www.foresightsports.com/products/gc3s" rel="nofollow noopener" target="_blank">Foresight Sports GC3 product page</a></li>
+          <li><a href="https://www.bushnellgolf.com/launch-monitors/launch-pro" rel="nofollow noopener" target="_blank">Bushnell Launch Pro product page</a></li>
+          <li><a href="https://voicecaddie.com/pages/compare-launch-monitors" rel="nofollow noopener" target="_blank">Voice Caddie: Compare launch monitors</a></li>
+          <li><a href={SIG} rel="nofollow noopener" target="_blank">Shop Indoor Golf help center: Launch monitor placement (retailer)</a></li>
+          <li><a href="https://shopindoorgolf.com/products/skytrak-plus" rel="nofollow noopener" target="_blank">Shop Indoor Golf: SkyTrak ST MAX (retailer)</a></li>
+          <li><a href="https://shopindoorgolf.com/products/square-omni-launch-monitor" rel="nofollow noopener" target="_blank">Shop Indoor Golf: Square Golf Omni (retailer)</a></li>
+          <li><a href="https://rainorshinegolf.com/products/square-golf-launch-monitor" rel="nofollow noopener" target="_blank">Rain or Shine Golf: Square Golf (retailer)</a></li>
+          <li><a href="https://www.playbetter.com/blogs/golf-simulator-reviews/rapsodo-mlm2xpro-review" rel="nofollow noopener" target="_blank">PlayBetter: Rapsodo MLM2XPRO review (retailer)</a></li>
+          <li><a href="https://indoorgolfoutlet.com/blogs/main/ceiling-height-for-golf-simulator-dimensions" rel="nofollow noopener" target="_blank">Indoor Golf Outlet: Ceiling height for a golf simulator (retailer)</a></li>
+          <li><a href="https://www.carlofet.com/blog/measuring-your-space-for-an-indoor-golf-simulator" rel="nofollow noopener" target="_blank">Carl's Place: Measuring your space for an indoor golf simulator (retailer)</a></li>
+        </ol>
+      </section>
+    </article>
+  </div>
+  <style>
+    .lm-tools { font-family: var(--ui); background: var(--mist); border-radius: 14px; padding: 18px 20px; margin: 24px 0 14px; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; align-items: end; }
+    .lm-tools[hidden] { display: none; }
+    .lm-tools label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; color: var(--text-2); }
+    .lm-tools select, .lm-tools input { font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--field-line); border-radius: 4px; background: var(--card); color: var(--text); max-width: 100%; }
+    .lm-count { grid-column: 1 / -1; margin: 0; font-size: 14px; color: var(--text-3); }
+    .lm-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 0 0 8px; border: 1px solid var(--rule); border-radius: 10px; max-width: 100%; }
+    .prose .lm-wrap table.lm-table { display: table; margin: 0; min-width: 1100px; font-size: 0.88rem; }
+    .lm-table caption { caption-side: top; text-align: left; padding: 10px 12px; font-size: 13px; color: var(--text-3); }
+    .lm-table th, .lm-table td { vertical-align: top; padding: 9px 10px; }
+    .lm-table tbody th { font-weight: 700; color: var(--ink); white-space: nowrap; }
+    .lm-table thead th[data-key] { cursor: pointer; user-select: none; white-space: nowrap; }
+    .lm-table thead th[data-key]::after { content: ' ↕'; color: var(--text-3); font-weight: 400; }
+    .lm-table thead th[aria-sort='ascending']::after { content: ' ↑'; color: var(--track-ink); }
+    .lm-table thead th[aria-sort='descending']::after { content: ' ↓'; color: var(--track-ink); }
+    .lm-table tbody tr:nth-child(even) { background: var(--zebra); }
+    .lm-tag { display: block; font-weight: 600; color: var(--text); }
+    .lm-sub { display: block; font-size: 12.5px; color: var(--text-3); margin-top: 2px; }
+    .lm-table td.np { color: var(--text-3); font-style: italic; }
+    .lm-src a { display: block; font-size: 12.5px; margin-bottom: 4px; }
+    .lm-note { font-family: var(--ui); font-size: 13px; color: var(--text-3); }
+    .lm-cite { background: var(--mist); border-radius: 10px; padding: 14px 16px; }
+  </style>
+  <script is:inline>
+    (function () {
+      var table = document.getElementById('lm-table');
+      var tools = document.getElementById('lm-tools');
+      if (!table || !tools) return;
+      tools.hidden = false;
+      var tbody = table.tBodies[0];
+      var rows = Array.prototype.slice.call(tbody.rows);
+      var f = { tech: document.getElementById('f-tech'), place: document.getElementById('f-place'), ball: document.getElementById('f-ball'), out: document.getElementById('f-out'), q: document.getElementById('f-q') };
+      var countEl = document.getElementById('lm-count');
+      function filter() {
+        var q = (f.q.value || '').toLowerCase().trim(), shown = 0;
+        rows.forEach(function (r) {
+          var ok = (!f.tech.value || r.dataset.tech === f.tech.value) &&
+            (!f.place.value || r.dataset.place === f.place.value) &&
+            (!f.ball.value || r.dataset.ball === f.ball.value) &&
+            (!f.out.value || r.dataset.out === f.out.value) &&
+            (!q || r.dataset.model.toLowerCase().indexOf(q) !== -1);
+          r.hidden = !ok;
+          if (ok) shown++;
+        });
+        countEl.textContent = 'Showing ' + shown + ' of ' + rows.length + ' models';
+      }
+      Object.keys(f).forEach(function (k) { f[k].addEventListener('input', filter); f[k].addEventListener('change', filter); });
+      var heads = Array.prototype.slice.call(table.tHead.rows[0].cells);
+      heads.forEach(function (th) {
+        var key = th.dataset.key;
+        if (!key) return;
+        th.tabIndex = 0;
+        th.setAttribute('role', 'button');
+        function sort() {
+          var dir = th.getAttribute('aria-sort') === 'ascending' ? 'descending' : 'ascending';
+          heads.forEach(function (h) { h.removeAttribute('aria-sort'); });
+          th.setAttribute('aria-sort', dir);
+          var num = th.hasAttribute('data-num');
+          var sign = dir === 'ascending' ? 1 : -1;
+          rows.sort(function (a, b) {
+            var x = a.dataset[key] || '', y = b.dataset[key] || '';
+            if (num) {
+              // Rows without a published figure always go last.
+              if (x === '' && y === '') return 0;
+              if (x === '') return 1;
+              if (y === '') return -1;
+              return (parseFloat(x) - parseFloat(y)) * sign;
+            }
+            return x.localeCompare(y) * sign;
+          });
+          rows.forEach(function (r) { tbody.appendChild(r); });
+        }
+        th.addEventListener('click', sort);
+        th.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); sort(); } });
+      });
+      filter();
+    })();
+  </script>
+</Base>

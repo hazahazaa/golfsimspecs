@@ -149,7 +149,7 @@ If the sheet test shows moisture, or the slab ever floods, fix that first. Carl'
 
 ## Does flooring change your ceiling clearance?
 
-**Yes, inch for inch.** A 1 in foam layer and a 1 1/4 in mat lift your swing by **2 1/4 in**, and a 2 1/2 in mat on its own costs you 2 1/2 in. GolferHive suggests a mat of **1.5 in or less** in low rooms. Measure your driver swing at your real floor height before you build; our [ceiling height guide](/golf-simulators/golf-simulator-ceiling-height/) has the formula.
+**Yes, inch for inch.** A 1 in foam layer and a 1 1/4 in mat lift your swing by **2 1/4 in**, and a 2 1/2 in mat on its own costs you 2 1/2 in. GolferHive suggests a mat of **1.5 in or less** in low rooms. Measure your driver swing at your real floor height before you build; our [ceiling height guide](/golf-simulators/golf-simulator-ceiling-height/) has the formula, and the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) lets you enter your mat thickness to see what's left.
 
 ::::proscons
 :::pros[What we like about foam tiles]
