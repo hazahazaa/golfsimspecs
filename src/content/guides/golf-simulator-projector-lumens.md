@@ -7,8 +7,8 @@ kind: guide
 image:
   id: "1721733259332-6cf31a73bb0d"
   alt: "Friends watching a big projected screen outdoors in the evening"
-published: 2026-12-11
-updated: 2026-12-11
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "BenQ's rule of thumb: <strong>3,000 lumens</strong> minimum with a short throw lens for a screen about <strong>8–9 ft tall</strong> in a light-controlled room."
   - "Go <strong>4,000–6,000 lumens</strong> (BenQ suggests laser) for screens <strong>9 ft or taller</strong> or rooms with windows, an open garage door or bright hitting lights."

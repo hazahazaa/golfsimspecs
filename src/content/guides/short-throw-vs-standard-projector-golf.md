@@ -7,8 +7,8 @@ kind: comparison
 image:
   id: "1788145687063-7a37303015de"
   alt: "Outdoor projector screen with chairs in a backyard at night"
-published: 2026-12-08
-updated: 2026-12-08
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "<strong>Short throw (about 0.5–1.1)</strong> is the golf default. BenQ calls 0.69–0.89 the sweet spot and puts a 0.8 lens <strong>11.2 ft</strong> from a 14 ft wide image."
   - "<strong>Standard throw</strong> lenses push the projector back toward or behind the golfer. BenQ's example has a classroom unit needing <strong>23.5–38 ft</strong> for the same enclosure."

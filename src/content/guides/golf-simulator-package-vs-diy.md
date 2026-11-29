@@ -7,8 +7,8 @@ kind: comparison
 image:
   id: "1532508583690-538a1436f423"
   alt: "Golfer swinging a club outdoors"
-published: 2026-12-12
-updated: 2026-12-12
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "Packages we checked listed at <strong>$5,069.94 to $8,282.90</strong> in November 2026. <strong>None included a gaming PC</strong>, and one added <strong>$750</strong> flat shipping."
   - "A DIY route starts with an enclosure kit like Carl's Place's at <strong>$999.95</strong> (screen and fittings, <strong>pipes sold separately</strong>), plus a launch monitor, projector, mat and PC."

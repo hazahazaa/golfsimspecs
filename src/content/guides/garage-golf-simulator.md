@@ -7,8 +7,8 @@ kind: guide
 image:
   id: "1635108198854-26645ffe6714"
   alt: "Home garage with tools and storage along the walls"
-published: 2026-12-06
-updated: 2026-12-06
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "Plan on at least <strong>9 ft high x 10 ft wide x 14 ft deep</strong> (BenQ's garage minimum), and closer to <strong>10 x 14 x 18 ft</strong> if two-handed players or a radar unit share the bay."
   - "Measure height to the <strong>lowest point of the door track</strong>, not the drywall. BenQ says tracks often sit <strong>1–2 ft below the ceiling</strong>."

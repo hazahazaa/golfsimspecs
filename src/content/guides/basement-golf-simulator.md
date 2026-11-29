@@ -7,8 +7,8 @@ kind: guide
 image:
   id: "1782353921981-bb73a53a7482"
   alt: "Unfinished basement with exposed joists, support posts and stairs"
-published: 2026-12-09
-updated: 2026-12-09
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "You need about <strong>9 ft of true clearance</strong> at the tee for a driver and <strong>10 ft</strong> to swing freely, per a basement builder. Carl's Place puts the minimum at <strong>8–9 ft</strong> with limited swings."
   - "Ducts, beams and soffits often cut usable height by <strong>6–18 in</strong> in a finished basement. Measure to the lowest obstacle, not the drywall."

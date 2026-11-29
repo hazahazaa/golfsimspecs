@@ -7,8 +7,8 @@ kind: comparison
 image:
   id: "1505794718076-13e166c01a33"
   alt: "Silhouette of a golfer swinging under a sunset sky"
-published: 2026-12-02
-updated: 2026-12-02
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "<strong>Radar</strong> (Garmin R10, FlightScope Mevo+, Trackman 4) sits <strong>6–9.5 ft behind the ball</strong> and follows the ball as it flies."
   - "<strong>Photometric</strong> (camera) units (Garmin R50, Foresight GC3, Bushnell Launch Pro, Uneekor EYE MINI) sit <strong>1–2 ft beside the ball</strong> and image it at impact."

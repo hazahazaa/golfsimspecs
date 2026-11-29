@@ -7,8 +7,8 @@ kind: buying-guide
 image:
   id: "1690288505715-977d41c653d3"
   alt: "Golf club and golf ball resting on short grass"
-published: 2026-12-05
-updated: 2026-12-05
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "Launch monitors, the core of any simulator, listed from <strong>$399.99</strong> (Rapsodo MLM2PRO on sale) to <strong>$4,999.99</strong> (Garmin R50) in November 2026. Prices change often."
   - "Subscriptions add <strong>$0 to about $600 a year</strong>. Over three years they can cost more than a budget launch monitor."

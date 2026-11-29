@@ -7,8 +7,8 @@ kind: guide
 image:
   id: "1627307887011-8a5029b6adcb"
   alt: "Golf club head resting on green grass"
-published: 2026-12-10
-updated: 2026-12-10
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "Accuracy claims are usually <strong>tolerances against a reference</strong>, often another launch monitor, not against a lab standard. Ask: plus or minus what, compared with what, on how many shots?"
   - "In a 2017 peer-reviewed lab study, <strong>ball data beat club data</strong>: over 80% of ball speed reads fell within ±1 mph of a motion-capture benchmark, but only <strong>54%</strong> (Trackman) and <strong>29%</strong> (Foresight) of club speed reads did."

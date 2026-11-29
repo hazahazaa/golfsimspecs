@@ -7,8 +7,8 @@ kind: guide
 image:
   id: "1535132011086-b8818f016104"
   alt: "Golfer in a yellow shirt following through after a drive"
-published: 2026-12-07
-updated: 2026-12-07
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "Five <strong>ball launch numbers</strong> are the measured core: ball speed, launch angle, launch direction, total spin and spin axis. Foresight defines the launch condition with exactly these."
   - "<strong>Carry, apex, descent and total are calculated</strong> from those five, indoors and often outdoors too. Foresight says its flight results come from an algorithm; Trackman labels total as a calculated resting position."

@@ -7,8 +7,8 @@ kind: guide
 image:
   id: "1624456844739-f4949b946645"
   alt: "Golfer finishing a swing on a hilltop tee"
-published: 2026-11-30
-updated: 2026-11-30
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "<strong>Radar units sit behind you:</strong> Garmin R10 6–8 ft, Rapsodo MLM2PRO 6.5–8.5 ft, FlightScope Mevo+ 7–9 ft, Trackman 4 about 7 ft behind the ball."
   - "<strong>Camera units sit beside the ball:</strong> about 12 in (SkyTrak), 1.5 ft (Garmin R50) or 2 ft (Foresight GC3, Bushnell Launch Pro), so nothing but your own swing has to fit behind the ball."

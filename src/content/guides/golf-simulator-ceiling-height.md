@@ -7,8 +7,8 @@ kind: guide
 image:
   id: "1704863619342-9cf73eca5fe8"
   alt: "Golf ball and club resting on a putting green"
-published: 2026-12-01
-updated: 2026-12-01
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "Most golfers need <strong>9–10 ft</strong> (2.74–3.05 m) of ceiling for a full driver swing. Under 8 ft is not recommended."
   - "Your real number is <strong>your highest clubhead point + 6–12 in</strong> of clearance. Measure it with a slow driver swing."

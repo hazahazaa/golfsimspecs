@@ -7,8 +7,8 @@ kind: guide
 image:
   id: "1768502171609-a51a20ea027a"
   alt: "Projector mounted on a ceiling bracket, lens lit"
-published: 2026-12-04
-updated: 2026-12-04
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "The formula: <strong>throw distance = throw ratio × image width</strong>. Measure from the lens to the screen."
   - "For a <strong>12 ft (3.66 m)</strong> wide image: BenQ LK936ST (0.81–0.89) needs <strong>9.7–10.7 ft</strong>, TK700STi (0.9–1.08) needs <strong>10.8–13.0 ft</strong>, AH500ST (0.499) needs about <strong>6 ft</strong>."

@@ -7,8 +7,8 @@ kind: comparison
 image:
   id: "1591491672853-2210e08a15f5"
   alt: "Smiling golfer sitting in a golf cart next to her bag"
-published: 2026-12-03
-updated: 2026-12-03
+published: 2026-11-29
+updated: 2026-11-29
 takeaways:
   - "Yearly fees seen in November 2026: <strong>$0</strong> for FlightScope Mevo+ data, about <strong>$100</strong> for Garmin Golf (third-party figure), <strong>$199.99</strong> for Rapsodo Premium, <strong>$99.99–$599.99</strong> for SkyTrak, <strong>$199–$599</strong> for Bushnell Launch Pro."
   - "Without a plan you usually lose <strong>course play</strong> and often <strong>spin or club data</strong>: Rapsodo locks measured spin and club path, Bushnell locks club data."
