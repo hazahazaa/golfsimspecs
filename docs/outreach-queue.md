@@ -24,7 +24,7 @@ Enjoyed your basement golf sim series (10 ft walls, about 9'8" to the joists, SI
 
 ---
 
-## Drafts of 2026-11-29 (Chrome offline: NOT sent, send from Triumph next run, 3-6 min apart)
+## Drafts of 2026-11-29: SENT 2026-11-29 13:15-13:27 UTC from Triumph
 
 ### 1. repurposeatlas.com, to hello@repurposeatlas.com
 Subject: Data: how much ball flight each home launch monitor needs
