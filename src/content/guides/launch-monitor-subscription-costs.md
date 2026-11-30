@@ -144,6 +144,8 @@ Assumptions: listed unit prices seen in November 2026 (several are sale prices),
 | Bushnell Launch Pro + Gold | $2,495 | 3 × $499 to $599 = $1,497 to $1,797 | **$3,992 to $4,292** |
 | Garmin R50 + Garmin Golf | $4,999.99 (suggested retail) | 3 × $99.99 = $299.97 | **$5,299.96** |
 
+For every model side by side, including units with no fee, see our sortable [launch monitor price comparison](/launch-monitors/launch-monitor-price-comparison/).
+
 The formula is simple: **3-year cost = unit price + (yearly fee × 3) + any add-ons**. At regular prices the gaps change: the MLM2PRO's regular price is $699.99 and the Mevo+'s is $2,299, which moves the Mevo+ total to $2,299 and the MLM2PRO lifetime setup to $1,299.98. Garmin's R10 has also sold closer to $500 than its launch MSRP, according to a 2026 retailer article.
 
 :::tip[Price the software you'll really use]

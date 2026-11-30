@@ -39,7 +39,7 @@ sources:
   - title: "Rapsodo: Golf subscriptions (Premium prices)"
     url: "https://rapsodo.com/pages/golf-subscriptions"
   - title: "PlayBetter: Rapsodo MLM2XPRO (price, radar plus dual cameras, indoor and outdoor)"
-    url: "https://www.playbetter.com/products/rapsodo-mlm2xpro-golf-launch-monitor-simulator?ghref=11646%3A307330"
+    url: "https://www.playbetter.com/products/rapsodo-mlm2xpro-golf-launch-monitor-simulator"
   - title: "MyGolfSpy: The new Rapsodo MLM2X Pro (RPT balls, Core and Studios plans)"
     url: "https://mygolfspy.com/news-opinion/the-new-rapsodo-mlm2x-pro-launch-monitor-isnt-perfect-but-at-899-it-doesnt-have-to-be/"
   - title: "Voice Caddie: Compare launch monitors (SC4 Pro, SC300i, SC200 Plus prices, spin and E6 support)"
