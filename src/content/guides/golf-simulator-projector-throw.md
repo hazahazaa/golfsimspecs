@@ -74,7 +74,7 @@ You know your screen size. Now you need to know where the projector goes, and wh
 
 ## How do you calculate golf simulator projector throw distance?
 
-Use **throw distance = throw ratio × image width**. A ratio of 0.85 on a 12 ft (3.66 m) wide image puts the lens about 10.2 ft (3.11 m) from the screen. Flip it to check a spot you already have: **image width = throw distance ÷ throw ratio**.
+Use **throw distance = throw ratio × image width**. A ratio of 0.85 on a 12 ft (3.66 m) wide image puts the lens about 10.2 ft (3.11 m) from the screen. Flip it to check a spot you already have: **image width = throw distance ÷ throw ratio**. Our [projector throw calculator](/sim-setup/golf-simulator-projector-throw-calculator/) does both for any ratio and shows where the lens lands relative to your tee.
 
 Three things to keep straight:
 

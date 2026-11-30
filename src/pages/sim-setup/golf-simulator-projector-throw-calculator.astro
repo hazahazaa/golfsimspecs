@@ -1,0 +1,194 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import { EDITORIAL } from '../../data/site';
+import Mark from '../../components/Mark.astro';
+import { articleSchema, breadcrumbSchema, faqSchema, abs } from '../../lib/schema';
+import { unsplash } from '../../lib/img';
+import { liveGuides, guideUrl } from '../../lib/content';
+
+const IMG = { id: '1515603403036-f3d35f75ca52', alt: 'Person standing beside a ceiling-mounted projector and a pull-down screen' };
+const hero = unsplash(IMG.id, 1200, 675);
+
+const path = '/sim-setup/golf-simulator-projector-throw-calculator/';
+const h1 = 'Golf Simulator Projector Throw Calculator';
+const description =
+  'Enter your image width, aspect ratio and projector throw ratio: get the lens distance, image height and where the projector lands relative to your tee.';
+const published = new Date('2026-11-30');
+const updated = new Date('2026-11-30');
+const crumbs = [
+  { name: 'Sim Setup', href: '/sim-setup/' },
+  { name: 'Projector throw calculator', href: path },
+];
+
+const RELATED = ['golf-simulator-projector-throw', 'short-throw-vs-standard-projector-golf', 'golf-simulator-projector-lumens', 'golf-impact-screen-size-guide', 'golf-simulator-projector-mount'];
+const live = await liveGuides();
+const related = RELATED.map((s) => live.find((g) => g.id === s)).filter(Boolean) as typeof live;
+
+const faqs = [
+  {
+    q: 'How far should a projector be from a golf simulator screen?',
+    a: 'Multiply the throw ratio by the image width. A 0.85 ratio on a 12 ft (3.66 m) wide image puts the lens about 10.2 ft from the screen. With the tee typically 10 ft from the screen, that lens sits almost above the golfer, which is why many sims use short throw ratios near 0.5 to 0.9 and check swing clearance first.',
+  },
+  {
+    q: 'What throw ratio do I need for a golf simulator?',
+    a: 'Divide the distance you can mount the lens from the screen by the image width. If the lens must stay at least 2 ft in front of a tee that is 10 ft from the screen, you have 8 ft; for a 12 ft image that needs a ratio of 8 / 12 = 0.67 or lower, which means a short throw or ultra short throw lens.',
+  },
+  {
+    q: 'How tall is a 16:9 image on a 12 ft wide golf screen?',
+    a: 'Height = width × 9 / 16, so a 12 ft wide 16:9 image is 6 ft 9 in tall (2.06 m). The same width in 4:3 is 9 ft tall and in 5:4 is 9 ft 7 in, which is why 4:3 and 5:4 screens need tall ceilings once the image passes about 11 to 12 ft wide.',
+  },
+  {
+    q: 'Is the throw distance measured from the lens or the projector body?',
+    a: 'From the lens to the screen surface. BenQ and other makers publish throw ratios against the lens position, so add the depth of the case behind the lens when you check that the projector body clears your swing and the ceiling mount.',
+  },
+];
+const schema = [
+  articleSchema({ title: h1, description, path, published, updated, section: 'Sim Setup', image: hero }),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: h1,
+    url: abs(path),
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  },
+];
+---
+<Base title="Golf Simulator Projector Throw Calculator (2026)" description={description} type="article" schema={schema} published={published.toISOString()} modified={updated.toISOString()} image={hero}>
+  <div class="wrap screen">
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <a class="kicker" href="/sim-setup/">Calculator</a>
+      <h1>{h1}</h1>
+      <p class="dek">{description}</p>
+      <div class="meta">
+        <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
+        <span>Updated <time datetime={updated.toISOString()}>November 30, 2026</time></span>
+        <a href="/how-we-research/">How we research</a>
+      </div>
+    </header>
+    <article class="prose" style="max-width: 820px; margin-top: 28px">
+      <p><strong>Short answer:</strong> lens distance = <strong>throw ratio × image width</strong>. A 0.85 ratio on a 12 ft (3.66 m) image puts the lens about 10.2 ft from the screen, close to where most golfers stand. Enter your screen and projector below to see the distance, the image height and whether the projector ends up over your swing.</p>
+
+      <form class="calc" id="calc" onsubmit="return false" aria-label="Golf simulator projector throw calculator">
+        <fieldset>
+          <legend>Your screen and room</legend>
+          <div class="fields">
+            <label>Image width (ft)<input type="number" id="w" min="4" max="30" step="0.25" value="12" inputmode="decimal" /></label>
+            <label>Aspect ratio
+              <select id="ar">
+                <option value="0.5625" selected>16:9</option>
+                <option value="0.75">4:3</option>
+                <option value="0.8">5:4</option>
+              </select>
+            </label>
+            <label>Tee to screen (ft)<input type="number" id="tee" min="6" max="30" step="0.5" value="10" inputmode="decimal" /></label>
+            <label>Ceiling height (ft)<input type="number" id="ceil" min="7" max="20" step="0.5" value="10" inputmode="decimal" /></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Projector lens</legend>
+          <div class="fields">
+            <label>Model or ratio
+              <select id="pj">
+                <option value="0.81,0.89" selected>BenQ LK936ST (0.81–0.89)</option>
+                <option value="0.9,1.08">BenQ TK700STi (0.9–1.08)</option>
+                <option value="0.499,0.499">BenQ AH500ST (0.499, floor)</option>
+                <option value="custom">Custom ratio</option>
+              </select>
+            </label>
+            <label>Custom ratio, low<input type="number" id="r0" min="0.2" max="3" step="0.01" value="0.5" inputmode="decimal" /></label>
+            <label>Custom ratio, high<input type="number" id="r1" min="0.2" max="3" step="0.01" value="0.5" inputmode="decimal" /></label>
+          </div>
+        </fieldset>
+        <div class="results" aria-live="polite">
+          <div class="result"><span>Lens to screen</span><strong id="r-d">–</strong><span id="v-d" class="verdict"></span></div>
+          <div class="result"><span>Image height</span><strong id="r-h">–</strong><span id="v-h" class="verdict"></span></div>
+          <div class="result"><span>Ratio that keeps the lens 2 ft in front of the tee</span><strong id="r-max">–</strong></div>
+        </div>
+        <p class="note" id="r-sum"></p>
+        <p class="note">Formulas: lens distance = throw ratio × image width; image height = width × 9/16, 3/4 or 4/5; ratio for a target distance = distance ÷ width. The "2 ft in front of the tee" rule is our conservative screen, not a manufacturer figure: always do a slow driver swing under the planned mount. Ratios from BenQ spec pages.</p>
+      </form>
+
+      <h2>Throw distance for common screen widths</h2>
+      <table>
+        <thead><tr><th>Image width</th><th>LK936ST (0.81–0.89)</th><th>TK700STi (0.9–1.08)</th><th>AH500ST (0.499)</th></tr></thead>
+        <tbody>
+          <tr><td>10 ft (3.05 m)</td><td>8.1–8.9 ft</td><td>9.0–10.8 ft</td><td>5.0 ft</td></tr>
+          <tr><td>12 ft (3.66 m)</td><td>9.7–10.7 ft</td><td>10.8–13.0 ft</td><td>6.0 ft</td></tr>
+          <tr><td>14 ft (4.27 m)</td><td>11.3–12.5 ft</td><td>12.6–15.1 ft</td><td>7.0 ft</td></tr>
+          <tr><td>16 ft (4.88 m)</td><td>13.0–14.2 ft</td><td>14.4–17.3 ft</td><td>8.0 ft</td></tr>
+        </tbody>
+      </table>
+      <p>Use the image width, not the screen's outer frame, and measure from the lens. Zoom lenses give a range: mount anywhere inside it and zoom to fit. The AH500ST is an ultra short throw unit that sits on the floor in front of the golfer, so plan a guard for it.</p>
+
+      <h2>How to read the result</h2>
+      <ul>
+        <li><strong>Lens behind or over the tee:</strong> the projector body and mount are in your swing zone and your body can cast a shadow on the image. Pick a lower ratio or a bigger tee-to-screen distance.</li>
+        <li><strong>Lens 2 ft or more in front of the tee:</strong> usually clear of the backswing, but still test with your longest club.</li>
+        <li><strong>Image taller than ceiling minus about 1 ft:</strong> the screen won't fit with its frame; choose 16:9 or a narrower image.</li>
+      </ul>
+
+      {related.length > 0 && (
+        <>
+          <h2>Related guides</h2>
+          <ul>
+            {related.map((g) => <li><a href={guideUrl(g)}>{g.data.h1}</a></li>)}
+          </ul>
+        </>
+      )}
+
+      <section class="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </section>
+      <AuthorBox />
+      <section class="sources">
+        <h2>Sources</h2>
+        <ol>
+          <li><a href="https://www.benq.com/en-us/projector/golf/lk936st/spec.html" rel="nofollow noopener" target="_blank">BenQ LK936ST specifications (throw ratio 0.81–0.89)</a></li>
+          <li><a href="https://www.benq.com/en-us/business/golf-simulator-projector/tk700sti/specifications.html" rel="nofollow noopener" target="_blank">BenQ TK700STi specifications (throw ratio 0.9–1.08)</a></li>
+          <li><a href="https://www.benq.com/en-us/business/golf-simulator-projector/ah500st.html" rel="nofollow noopener" target="_blank">BenQ AH500ST (throw ratio 0.499, floor mounting)</a></li>
+          <li><a href="https://www.carlofet.com/blog/how-to-select-the-best-golf-screen-size" rel="nofollow noopener" target="_blank">Carl's Place: How to select the best golf screen size</a></li>
+        </ol>
+      </section>
+    </article>
+  </div>
+  <script is:inline>
+    (function () {
+      var ids = ['w', 'ar', 'tee', 'ceil', 'pj', 'r0', 'r1'];
+      var el = {};
+      ids.forEach(function (id) { el[id] = document.getElementById(id); });
+      function ftin(ft) { var i = Math.round(ft * 12), f = Math.floor(i / 12); return f + ' ft ' + (i % 12) + ' in'; }
+      function f1(x) { return (Math.round(x * 10) / 10).toFixed(1); }
+      function calc() {
+        var w = +el.w.value || 0, ar = +el.ar.value, tee = +el.tee.value || 0, ceil = +el.ceil.value || 0;
+        var r;
+        if (el.pj.value === 'custom') { r = [+el.r0.value || 0, +el.r1.value || 0]; if (r[1] < r[0]) r = [r[1], r[0]]; }
+        else r = el.pj.value.split(',').map(Number);
+        var d0 = r[0] * w, d1 = r[1] * w, h = w * ar;
+        document.getElementById('r-d').textContent = d0 === d1 ? f1(d0) + ' ft' : f1(d0) + '–' + f1(d1) + ' ft';
+        document.getElementById('r-h').textContent = ftin(h);
+        var vd = document.getElementById('v-d');
+        var gap = tee - d0;
+        if (gap >= 2) { vd.textContent = f1(gap) + ' ft in front of the tee'; vd.className = 'verdict ok'; }
+        else if (gap >= 0) { vd.textContent = 'Close to the tee: swing test'; vd.className = 'verdict edge'; }
+        else { vd.textContent = 'Behind the tee, over your swing'; vd.className = 'verdict bad'; }
+        var vh = document.getElementById('v-h');
+        if (h <= ceil - 1) { vh.textContent = 'Fits your ceiling'; vh.className = 'verdict ok'; }
+        else if (h <= ceil) { vh.textContent = 'Tight with a frame'; vh.className = 'verdict edge'; }
+        else { vh.textContent = 'Taller than the ceiling'; vh.className = 'verdict bad'; }
+        var max = w ? Math.max(0, tee - 2) / w : 0;
+        document.getElementById('r-max').textContent = max > 0 ? '≤ ' + max.toFixed(2) : '–';
+        document.getElementById('r-sum').textContent = 'Image ' + f1(w) + ' × ' + f1(h) + ' ft (' + (w * 0.3048).toFixed(2) + ' × ' + (h * 0.3048).toFixed(2) + ' m). Lens ' + f1(d0) + (d0 === d1 ? '' : '–' + f1(d1)) + ' ft (' + (d0 * 0.3048).toFixed(2) + (d0 === d1 ? '' : '–' + (d1 * 0.3048).toFixed(2)) + ' m) from the screen, with the tee at ' + f1(tee) + ' ft.';
+      }
+      ids.forEach(function (id) { el[id].addEventListener('input', calc); el[id].addEventListener('change', calc); });
+      calc();
+    })();
+  </script>
+</Base>
