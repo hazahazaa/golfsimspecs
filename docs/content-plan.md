@@ -4,6 +4,25 @@ Search volumes are NOT filled in yet: no keyword tool access at launch (Nov 2026
 
 Mark done as `[x] slug (published date)`. One article per day, never more. Tools/data pages (.astro) count separately (1 per week).
 
+## Selling pages calendar (owner decision 2026-11-30, overrides the order below)
+Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current queue **every third day is a selling page** (best X, brand A vs B, alternatives), so about 1 selling page per 2 guides. Weekly writer: put these slugs on these dates, fill the other days from the phases below. Each selling page: verdict at the top (picks + takeaways), comparison table (price seen with date, key specs, who it suits), FAQ, `/go/<brand>` buttons only for approved programs (see docs/affiliate-programs.md; no button while pending), desk research only, never "tested", no scores. Only publish if it beats the current top 3 (fuller table, 5-year cost, price per unit, what the spec sheet leaves out). Link each one from 2-3 older live guides of the same hub once it is live. Full plan: /mnt/project-files/seo-5-leviers/plan-etape2-2026-11-30.md (project folder).
+
+| Date | Slug | Target query | Advertiser |
+|---|---|---|---|
+| 12-06 | [ ] best-launch-monitor-for-home-simulator | best launch monitor for home simulator | SkyTrak (pending), Uneekor, Bushnell (to apply) |
+| 12-09 | [ ] best-golf-simulator-package | best golf simulator package | Shop Indoor Golf, Rain or Shine (to apply) |
+| 12-12 | [ ] skytrak-plus-vs-garmin-r10 | skytrak vs garmin r10 | SkyTrak (pending) |
+| 12-15 | [ ] best-golf-simulator-for-home | best home golf simulator | golf retailers |
+| 12-18 | [ ] best-golf-hitting-mat | best golf hitting mat | golf retailers |
+| 12-21 | [ ] garmin-r10-alternatives | garmin r10 alternatives | Mileseey, SkyTrak (pending) |
+| 12-24 | [ ] best-golf-simulator-projector | best projector for golf simulator | golf retailers |
+| 12-27 | [ ] skytrak-plus-vs-bushnell-launch-pro | skytrak vs bushnell launch pro | SkyTrak, Bushnell |
+| 12-30 | [ ] best-golf-impact-screen | best golf impact screen | golf retailers |
+| 01-02 | [ ] best-golf-simulator-enclosure | best golf simulator enclosure | golf retailers |
+| 01-05 | [ ] uneekor-eye-mini-vs-foresight-gc3 | uneekor eye mini vs gc3 | Uneekor |
+| 01-08 | [ ] best-golf-simulator-under-10000 | best golf simulator under $10,000 | golf retailers |
+| 01-11 | [ ] trackman-alternatives | trackman alternatives | Uneekor, Bushnell, SkyTrak |
+
 ## Phase 1: authority guides (write in this order)
 
 ### Golf simulators (hub: golf-simulators)
