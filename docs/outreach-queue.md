@@ -77,3 +77,49 @@ Worked table and sources: https://golfsimspecs.com/sim-setup/golf-simulator-proj
 
 GolfSimSpecs Editors
 golfsimspecs.com
+
+---
+
+## Drafts of 2026-11-30: NOT SENT (Chrome offline during the run). Send from Triumph at the next run, max one per site per day.
+
+### 1. thesmarthomehookup.com, to smarthomehookup@gmail.com
+Subject: Garage door track clearance for your fold-up golf simulator
+
+Hi Hook Up team,
+
+Your fold-into-the-ceiling garage simulator (8.5 ft ceiling, about 12 ft wide, 16 ft wall to screen with a Mevo+) answers the question most garage owners get stuck on: keeping the cars. The other thing that catches them is the door track and opener: BenQ notes tracks often sit 1 to 2 ft below the ceiling, right where the club goes.
+
+We wrote a garage guide that measures height under the track, plus a free calculator that checks ceiling, width and depth against each launch monitor's published space needs:
+https://golfsimspecs.com/golf-simulators/garage-golf-simulator/
+
+If it is useful for viewers asking about their own garage, feel free to link it. No worries if not.
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 2. projectorreviews.com, to philip@projectorreviews.com
+Subject: Throw distance math for your golf simulator guide
+
+Hi Phil,
+
+Your guide to building a projector-based golf simulator (3,000+ lumens, short throw, 1080p or better) matches what readers ask us most. The follow-up question is usually where the projector goes: throw distance is throw ratio times image width, so a 0.8 lens fills a 14 ft wide screen from about 11.2 ft, in front of the golfer, while a standard lens needs 20+ ft and ends up behind them.
+
+Worked table and sources: https://golfsimspecs.com/sim-setup/short-throw-vs-standard-projector-golf/ (free to cite with a link).
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 3. amateurgolf.com (contact form: https://www.amateurgolf.com/support), reply-to editors@golfsimspecs.com
+Topic: Resource suggestion for your home golf simulator guide
+
+Hi AmateurGolf.com team,
+
+I read your guide to installing a home golf simulator (9 ft+ ceiling, average room about 12 by 15 by 10 ft). Readers who get that far usually ask whether their own room is big enough before they buy anything.
+
+We built a free calculator that checks ceiling height, room width and depth against the golfer's height, handedness and each launch monitor's published space requirements, with the sources listed:
+https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
+
+If it helps your readers, it could sit next to the room size section. No worries if not.
+
+GolfSimSpecs Editors
+golfsimspecs.com
