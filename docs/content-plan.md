@@ -96,7 +96,7 @@ Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current
 - [x] golf-simulator-room-size-calculator (2026-11-28) (golf-simulators): room fit check by height, handedness, monitor type
 - [x] golf-simulator-projector-throw-calculator (2026-11-30) (sim-setup): throw distance, image size, mount height
 - [ ] ceiling-height-calculator-golf-swing (golf-simulators)
-- [ ] golf-simulator-cost-calculator (golf-simulators): package builder with component prices (dated)
+- [x] golf-simulator-cost-calculator (2026-11-30) (golf-simulators): package builder with component prices (dated)
 - [ ] launch-monitor-comparison-table (launch-monitors): sortable specs database of 30+ models (price, tech, spin measured/calculated, space, subscription, GSPro support, manufacturer accuracy claim with source); extends the space chart. PRIORITY: build right after the projector throw calculator
 - [ ] which-launch-monitor-quiz (launch-monitors): room + budget + needs -> 3 spec-based matches
 - [x] launch-monitor-space-chart (2026-11-29) (launch-monitors): distance behind/beside ball by model

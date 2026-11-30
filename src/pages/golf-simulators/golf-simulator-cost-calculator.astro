@@ -1,0 +1,232 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import { EDITORIAL } from '../../data/site';
+import Mark from '../../components/Mark.astro';
+import { articleSchema, breadcrumbSchema, faqSchema, abs } from '../../lib/schema';
+import { unsplash } from '../../lib/img';
+import { liveGuides, guideUrl } from '../../lib/content';
+
+const IMG = { id: '1675106643681-da7ad12e926f', alt: 'Set of golf clubs in a carry bag' };
+const hero = unsplash(IMG.id, 1200, 675);
+
+const path = '/golf-simulators/golf-simulator-cost-calculator/';
+const h1 = 'Golf Simulator Cost Calculator';
+const description =
+  'Pick a launch monitor, screen or net, projector, mat, PC and software: see your upfront cost, yearly fees and 3-year total, from prices listed in November 2026.';
+const published = new Date('2026-11-30');
+const updated = new Date('2026-11-30');
+const crumbs = [
+  { name: 'Golf Simulators', href: '/golf-simulators/' },
+  { name: 'Golf simulator cost calculator', href: path },
+];
+
+const RELATED = ['golf-simulator-cost', 'golf-simulator-package-vs-diy', 'launch-monitor-subscription-costs', 'golf-simulator-enclosure-vs-net', 'golf-simulator-software-guide'];
+const live = await liveGuides();
+const related = RELATED.map((s) => live.find((g) => g.id === s)).filter(Boolean) as typeof live;
+
+// Prices seen November 2026; sources listed below and in the golf simulator cost guide.
+const LM = [
+  { v: 'mlm', label: 'Rapsodo MLM2PRO, $399.99 (sale)', price: 399.99, yearly: 199.99, plan: 'Premium $199.99/yr' },
+  { v: 'r10', label: 'Garmin Approach R10, $499.99 (retailer)', price: 499.99, yearly: 99.99, plan: 'Garmin Golf ~$99.99/yr' },
+  { v: 'mevo', label: 'FlightScope Mevo+, $1,099 (sale)', price: 1099, yearly: 0, plan: 'no data plan' },
+  { v: 'sky', label: 'SkyTrak ST MAX, $1,695 (retailer sale)', price: 1695, yearly: 99.99, plan: 'Essential $99.99/yr' },
+  { v: 'blp', label: 'Bushnell Launch Pro, $2,495', price: 2495, yearly: 199, plan: 'Silver $199/yr' },
+  { v: 'gc3', label: 'Foresight GC3, from $3,999', price: 3999, yearly: 0, plan: 'first year included; renewal not published' },
+  { v: 'r50', label: 'Garmin Approach R50, $4,999.99 (suggested retail)', price: 4999.99, yearly: 99.99, plan: 'Garmin Golf ~$99.99/yr' },
+];
+const SCREEN = [
+  { v: '0', label: 'None', price: 0 },
+  { v: '549', label: 'The Net Return Mini net, 5 ft wide, $549', price: 549 },
+  { v: '1095', label: 'The Net Return Pro 10 net, 10 ft wide, $1,095', price: 1095 },
+  { v: '1200', label: "Carl's Place DIY enclosure kit, $999.95 + ~$200 pipe", price: 1200 },
+  { v: '1495', label: 'SkyTrak studio enclosure, $1,495 (sale)', price: 1495 },
+  { v: '3410', label: "Carl's Place Pro, 10.5 ft wide, $3,409.95", price: 3409.95 },
+  { v: '5105', label: "Carl's Place Pro, 15.5 ft wide, $5,104.95", price: 5104.95 },
+];
+const PROJ = [
+  { v: '0', label: 'None (tablet or TV)', price: 0 },
+  { v: '1499', label: 'BenQ AH30ST, 1080p, $1,499', price: 1499 },
+  { v: '6104', label: 'Epson L795SE, 7,000 lm, $6,104 (retailer)', price: 6104 },
+];
+const MAT = [
+  { v: '397', label: 'SIGPRO 3D mat, 5 × 5 ft, $396.99', price: 396.99 },
+  { v: '1399', label: 'Fiberbuilt Player Preferred, 4 × 8 ft, $1,399', price: 1399 },
+];
+const PC = [
+  { v: '0', label: 'None (iPad or your own PC)', price: 0 },
+  { v: '1999', label: 'RTX 5070 gaming laptop, $1,999 (sale)', price: 1999 },
+  { v: '3200', label: 'RTX 5080 4K desktop, $3,199.99', price: 3199.99 },
+];
+const SOFT = [
+  { v: '0', label: 'Brand app only', yearly: 0, once: 0 },
+  { v: 'gspro', label: 'GSPro, $250/yr (Windows)', yearly: 250, once: 0 },
+  { v: 'e6', label: 'E6 Connect Basic, $300/yr', yearly: 300, once: 0 },
+  { v: 'awy', label: 'Awesome Golf, $119.99/yr', yearly: 119.99, once: 0 },
+  { v: 'awl', label: 'Awesome Golf lifetime, $299.99', yearly: 0, once: 299.99 },
+];
+const DATA = { LM, SCREEN, PROJ, MAT, PC, SOFT };
+
+const faqs = [
+  {
+    q: 'How much does a home golf simulator cost in 2026?',
+    a: 'From about $1,350 for a radar launch monitor, a 5 × 5 ft mat and a small net using your own tablet, to about $5,000 for a garage build with an enclosure and short-throw projector, and $11,000 or more for a dedicated room with a camera unit, a Pro enclosure and a gaming PC. Yearly software adds $0 to $850.',
+  },
+  {
+    q: 'What is the most expensive part of a golf simulator?',
+    a: 'Usually the launch monitor: listed prices run from $399.99 for a Rapsodo MLM2PRO on sale to $4,999.99 for a Garmin Approach R50, before subscriptions. In premium builds a 7,000-lumen projector at about $6,100 or a 15.5 ft enclosure at about $5,100 can cost as much as the monitor.',
+  },
+  {
+    q: 'Do golf simulators have monthly fees?',
+    a: 'Many do, billed yearly. Rapsodo Premium is $199.99 a year, SkyTrak plans run $99.99 to $599.99, Bushnell Launch Pro Silver is $199 and Garmin Golf about $99.99. Third-party software adds more: GSPro is $250 a year and E6 Connect Basic $300. FlightScope Mevo+ needs no plan for its data.',
+  },
+  {
+    q: 'Are these prices current?',
+    a: 'They are prices we saw on maker and retailer pages in November 2026, including temporary sales. Golf tech prices move often, especially around Black Friday and new model launches, so treat the totals as a budget estimate and check the current price before you buy. Shipping, tax and installation are not included.',
+  },
+];
+const schema = [
+  articleSchema({ title: h1, description, path, published, updated, section: 'Golf Simulators', image: hero }),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: h1,
+    url: abs(path),
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  },
+];
+---
+<Base title="Golf Simulator Cost Calculator: Build Your Budget (2026)" description={description} type="article" schema={schema} published={published.toISOString()} modified={updated.toISOString()} image={hero}>
+  <div class="wrap turf">
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <a class="kicker" href="/golf-simulators/">Calculator</a>
+      <h1>{h1}</h1>
+      <p class="dek">{description}</p>
+      <div class="meta">
+        <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
+        <span>Updated <time datetime={updated.toISOString()}>November 30, 2026</time></span>
+        <a href="/how-we-research/">How we research</a>
+      </div>
+    </header>
+    <article class="prose" style="max-width: 820px; margin-top: 28px">
+      <p><strong>Short answer:</strong> a home golf simulator costs about <strong>$1,350</strong> for a starter net setup, about <strong>$5,000</strong> for a garage build with a projector and around <strong>$11,000 to $11,500</strong> for a dedicated room, plus $0 to $850 a year in software. Build your own combination below; every price is one we saw listed in November 2026.</p>
+
+      <form class="calc" id="calc" onsubmit="return false" aria-label="Golf simulator cost calculator">
+        <fieldset>
+          <legend>Start from a build</legend>
+          <div class="presets" role="group">
+            <button type="button" data-preset="starter" aria-pressed="true">Starter net</button>
+            <button type="button" data-preset="garage" aria-pressed="false">Garage with projector</button>
+            <button type="button" data-preset="room" aria-pressed="false">Dedicated room</button>
+          </div>
+        </fieldset>
+        <div class="fields">
+          <label>Launch monitor<select id="lm">{LM.map((o) => <option value={o.v}>{o.label}</option>)}</select></label>
+          <label>Net or enclosure<select id="scr">{SCREEN.map((o) => <option value={o.v}>{o.label}</option>)}</select></label>
+          <label>Projector<select id="prj">{PROJ.map((o) => <option value={o.v}>{o.label}</option>)}</select></label>
+          <label>Hitting mat<select id="mat">{MAT.map((o) => <option value={o.v}>{o.label}</option>)}</select></label>
+          <label>PC<select id="pc">{PC.map((o) => <option value={o.v}>{o.label}</option>)}</select></label>
+          <label>Sim software<select id="sw">{SOFT.map((o) => <option value={o.v}>{o.label}</option>)}</select></label>
+          <label>Foam floor and outlet ($)<input type="number" id="ext" min="0" max="10000" step="1" value="0" inputmode="numeric" /></label>
+          <label>Years to budget<input type="number" id="yrs" min="1" max="10" step="1" value="3" inputmode="numeric" /></label>
+        </div>
+        <div class="results" aria-live="polite">
+          <div class="result"><span>Upfront</span><strong id="r-up">–</strong></div>
+          <div class="result"><span>Per year after</span><strong id="r-yr">–</strong></div>
+          <div class="result"><span>Total over the years</span><strong id="r-tot">–</strong></div>
+        </div>
+        <p class="note" id="r-sum" aria-live="polite"></p>
+        <p class="note">Total = upfront + (brand plan + yearly software) × years. Prices seen on maker and retailer pages in November 2026, including sales; shipping, sales tax, projector mount and installation not included. Foam floor for 180 sq ft ran $416–$880 and a new outlet about $100–$450.</p>
+      </form>
+
+      <h2>What the three builds include</h2>
+      <table>
+        <thead><tr><th>Build</th><th>Components</th><th>Upfront</th><th>3-year total</th></tr></thead>
+        <tbody>
+          <tr><td>Starter net</td><td>MLM2PRO, Net Return Mini, SIGPRO mat, your tablet, Rapsodo Premium</td><td>$1,346</td><td>$1,946</td></tr>
+          <tr><td>Garage with projector</td><td>Garmin R10, Carl's DIY enclosure, BenQ AH30ST, SIGPRO mat, Awesome Golf lifetime, $300 outlet</td><td>$4,196</td><td>$4,496</td></tr>
+          <tr><td>Dedicated room</td><td>Bushnell Launch Pro, Carl's Pro 10.5 ft, BenQ AH30ST, Fiberbuilt mat, RTX 5070 laptop, GSPro, $716 floor and outlet</td><td>$11,518</td><td>$12,865</td></tr>
+        </tbody>
+      </table>
+      <p>These builds use the calculator's options, so they differ slightly from the itemized builds in our <a href="/golf-simulators/golf-simulator-cost/">golf simulator cost guide</a>. Check the room first with the <a href="/golf-simulators/golf-simulator-room-size-calculator/">room size calculator</a>; a launch monitor that sits 6 to 9 ft behind the ball changes the depth you need.</p>
+
+      {related.length > 0 && (
+        <>
+          <h2>Related guides</h2>
+          <ul>
+            {related.map((g) => <li><a href={guideUrl(g)}>{g.data.h1}</a></li>)}
+          </ul>
+        </>
+      )}
+
+      <section class="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </section>
+      <AuthorBox />
+      <section class="sources">
+        <h2>Sources</h2>
+        <ol>
+          <li><a href="https://rapsodo.com/pages/golf-subscriptions" rel="nofollow noopener" target="_blank">Rapsodo: Golf subscriptions (Premium prices)</a></li>
+          <li><a href="https://www.academy.com/p/garmin-approach-r10-portable-golf-launch-monitor" rel="nofollow noopener" target="_blank">Academy Sports + Outdoors: Garmin Approach R10 listing</a></li>
+          <li><a href="https://flightscope.com/products/mevo-plus" rel="nofollow noopener" target="_blank">FlightScope: Mevo+ product page</a></li>
+          <li><a href="https://shopindoorgolf.com/products/skytrak-plus" rel="nofollow noopener" target="_blank">Shop Indoor Golf: SkyTrak ST MAX</a></li>
+          <li><a href="https://www.skytrakgolf.com/membership" rel="nofollow noopener" target="_blank">SkyTrak: Membership plans</a></li>
+          <li><a href="https://www.bushnellgolf.com/launch-monitors/launch-pro" rel="nofollow noopener" target="_blank">Bushnell Golf: Launch Pro</a></li>
+          <li><a href="https://www.foresightsports.com/products/gc3s" rel="nofollow noopener" target="_blank">Foresight Sports: GC3</a></li>
+          <li><a href="https://www.garmin.com/en-US/newsroom/?p=5329" rel="nofollow noopener" target="_blank">Garmin: Approach R50 announcement</a></li>
+          <li><a href="https://shopindoorgolf.com/products/the-net-return-pro-series-golf-net" rel="nofollow noopener" target="_blank">Shop Indoor Golf: The Net Return Pro Series</a></li>
+          <li><a href="https://shop.carlofet.com/diy-golf-simulator-enclosure-kit-with-impact-screen" rel="nofollow noopener" target="_blank">Carl's Place: DIY enclosure kit</a></li>
+          <li><a href="https://rainorshinegolf.com/products/carls-place-pro-diy-golf-enclosure-kit" rel="nofollow noopener" target="_blank">Rain or Shine Golf: Carl's Place Pro enclosure (sizes and prices)</a></li>
+          <li><a href="https://www.skytrakgolf.com/products/skytrak-golf-simulator-enclosure" rel="nofollow noopener" target="_blank">SkyTrak: Golf simulator enclosure</a></li>
+          <li><a href="https://www.benq.com/en-us/knowledge-center/knowledge/what-is-the-best-place-to-mount-a-golf-simulator-projector.html" rel="nofollow noopener" target="_blank">BenQ: AH30ST listed price</a></li>
+          <li><a href="https://shopindoorgolf.com/products/epson-powerlite-l795se-4k-golf-simulator-projector" rel="nofollow noopener" target="_blank">Shop Indoor Golf: Epson L795SE</a></li>
+          <li><a href="https://shopindoorgolf.com/collections/golf-mats?page=1" rel="nofollow noopener" target="_blank">Shop Indoor Golf: Golf mats (SIGPRO)</a></li>
+          <li><a href="https://gsprogolf.com/" rel="nofollow noopener" target="_blank">GSPro: official site</a></li>
+          <li><a href="https://flightscope.com/product/e6-connect-basic-subscription" rel="nofollow noopener" target="_blank">FlightScope: E6 Connect Basic subscription</a></li>
+          <li><a href="https://www.awesome-golf.com/en/docs/reference/licenses/pricing" rel="nofollow noopener" target="_blank">Awesome Golf: pricing</a></li>
+        </ol>
+      </section>
+    </article>
+  </div>
+  <script is:inline define:vars={{ DATA }}>
+    (function () {
+      var presets = {
+        starter: { lm: 'mlm', scr: '549', prj: '0', mat: '397', pc: '0', sw: '0', ext: 0 },
+        garage: { lm: 'r10', scr: '1200', prj: '1499', mat: '397', pc: '0', sw: 'awl', ext: 300 },
+        room: { lm: 'blp', scr: '3410', prj: '1499', mat: '1399', pc: '1999', sw: 'gspro', ext: 716 }
+      };
+      var ids = ['lm', 'scr', 'prj', 'mat', 'pc', 'sw', 'ext', 'yrs'];
+      var el = {};
+      ids.forEach(function (id) { el[id] = document.getElementById(id); });
+      function find(list, v) { for (var i = 0; i < list.length; i++) if (list[i].v === v) return list[i]; return list[0]; }
+      function money(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+      function calc() {
+        var lm = find(DATA.LM, el.lm.value), sw = find(DATA.SOFT, el.sw.value);
+        var up = lm.price + find(DATA.SCREEN, el.scr.value).price + find(DATA.PROJ, el.prj.value).price + find(DATA.MAT, el.mat.value).price + find(DATA.PC, el.pc.value).price + sw.once + (+el.ext.value || 0);
+        var yr = lm.yearly + sw.yearly, n = +el.yrs.value || 0;
+        document.getElementById('r-up').textContent = money(up);
+        document.getElementById('r-yr').textContent = money(yr);
+        document.getElementById('r-tot').textContent = money(up + yr * n);
+        document.getElementById('r-sum').textContent = 'Launch monitor plan: ' + lm.plan + '. ' + (sw.yearly ? 'Sim software: $' + sw.yearly + '/yr. ' : '') + 'Total over ' + n + (n === 1 ? ' year' : ' years') + ' = ' + money(up) + ' + ' + money(yr) + ' × ' + n + '.';
+      }
+      ids.forEach(function (id) { el[id].addEventListener('input', calc); el[id].addEventListener('change', calc); });
+      document.querySelectorAll('[data-preset]').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var p = presets[b.getAttribute('data-preset')];
+          Object.keys(p).forEach(function (k) { el[k].value = p[k]; });
+          document.querySelectorAll('[data-preset]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+          calc();
+        });
+      });
+      Object.keys(presets.starter).forEach(function (k) { el[k].value = presets.starter[k]; });
+      calc();
+    })();
+  </script>
+</Base>

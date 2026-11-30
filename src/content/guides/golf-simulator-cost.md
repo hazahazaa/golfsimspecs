@@ -67,7 +67,7 @@ sources:
   - title: "FlightScope: E6 Connect Basic subscription (price, iPad support)"
     url: "https://flightscope.com/product/e6-connect-basic-subscription"
   - title: "Shop Indoor Golf: The Net Return Pro Series V2 (sizes and prices)"
-    url: "https://shopindoorgolf.com/products/the-net-return-pro-series-golf-net?aff=12"
+    url: "https://shopindoorgolf.com/products/the-net-return-pro-series-golf-net"
   - title: "Carl's Place: DIY golf enclosure kit with impact screen"
     url: "https://shop.carlofet.com/diy-golf-simulator-enclosure-kit-with-impact-screen"
   - title: "Carl's Place: DIY golf simulator enclosures (pipe cost per section)"
@@ -154,7 +154,7 @@ Desk research only, no hands-on testing. We drew on 39 manufacturer, retailer, m
 | Dedicated room, about $10,000+ | Camera unit, Pro enclosure, projector, mat, gaming PC, outlet | **$11,003.93** | $849 (Bushnell Gold + GSPro) | **$13,633.84** |
 | Premium, $20,000+ | Camera unit, 15.5 ft enclosure, 7,000-lumen projector, 4K PC, rubber-base mat, floor | **$21,257.93** | Renewal not published | Not calculable |
 
-The 3-year totals include electricity where the build has a projector or PC. Each build is broken down line by line below, with the room it needs. Before you price anything, check that your room fits with our [golf simulator room size calculator](/golf-simulators/golf-simulator-room-size-calculator/).
+The 3-year totals include electricity where the build has a projector or PC. Each build is broken down line by line below, with the room it needs. To mix and match components yourself, use our [golf simulator cost calculator](/golf-simulators/golf-simulator-cost-calculator/). Before you price anything, check that your room fits with our [golf simulator room size calculator](/golf-simulators/golf-simulator-room-size-calculator/).
 
 ## How much does each golf simulator component cost?
 

@@ -27,7 +27,7 @@ faqs:
     a: "Usually shorter. Carl's Place, which sells both, says nets tend to wear down quicker than an impact screen built to take thousands of shots. Ball speed ratings are similar on paper: The Net Return lists 225 mph for its netting and SkyTrak lists 250 mph for its studio screen. Use clean balls on either one."
 sources:
   - title: "Shop Indoor Golf – The Net Return Pro Series V2 golf net (sizes, weights, prices)"
-    url: "https://shopindoorgolf.com/products/the-net-return-pro-series-golf-net?aff=12"
+    url: "https://shopindoorgolf.com/products/the-net-return-pro-series-golf-net"
   - title: "PlayBetter – Net Return Pro Series V2 golf hitting net"
     url: "https://www.playbetter.com/products/net-return-pro-series-v2-golf-hitting-net"
   - title: "SkyTrak – Golf simulator enclosure"

@@ -49,7 +49,7 @@ sources:
   - title: "Shop Indoor Golf – Launch monitor placement"
     url: "https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576"
   - title: "Shop Indoor Golf – The Net Return golf nets (sizes and prices)"
-    url: "https://shopindoorgolf.com/products/the-net-return-pro-series-golf-net?aff=12"
+    url: "https://shopindoorgolf.com/products/the-net-return-pro-series-golf-net"
   - title: "Garmin Approach R10 Owner's Manual (placement and net distance)"
     url: "https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf"
 related:
