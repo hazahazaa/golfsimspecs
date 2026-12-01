@@ -80,7 +80,7 @@ golfsimspecs.com
 
 ---
 
-## Drafts of 2026-11-30: NOT SENT (Chrome offline during the run). Send from Triumph at the next run, max one per site per day.
+## Drafts of 2026-11-30: SENT 2026-12-01 16:34-16:43 UTC (Mac Chrome, Triumph)
 
 ### 1. thesmarthomehookup.com, to smarthomehookup@gmail.com
 Subject: Garage door track clearance for your fold-up golf simulator
@@ -126,7 +126,7 @@ golfsimspecs.com
 
 ---
 
-## Drafts of 2026-12-01: NOT SENT (no Chrome in the cloud run). The 2026-11-30 drafts above are still pending too.
+## Drafts of 2026-12-01: #1 and #2 SENT 2026-12-01 16:47-16:52 UTC (forms); #3 NCG still to send (next day with cap room)
 
 ### 1. golfersauthority.com (contact form: https://golfersauthority.com/contact/), reply-to editors@golfsimspecs.com
 Topic: Itemized cost tool for your golf simulator setup guide
