@@ -123,3 +123,49 @@ If it helps your readers, it could sit next to the room size section. No worries
 
 GolfSimSpecs Editors
 golfsimspecs.com
+
+---
+
+## Drafts of 2026-12-01: NOT SENT (no Chrome in the cloud run). The 2026-11-30 drafts above are still pending too.
+
+### 1. golfersauthority.com (contact form: https://golfersauthority.com/contact/), reply-to editors@golfsimspecs.com
+Topic: Itemized cost tool for your golf simulator setup guide
+
+Hi Paul,
+
+Your setup guide makes the point most budget builders miss: buying the parts separately keeps a full simulator around $1,000 to $2,500 (EMT frame under $200, a PRGR at $229 or an R10 at $600). Readers who follow it usually want to price their own mix.
+
+We built a free calculator where they pick each part (launch monitor, screen or enclosure, mat, projector, PC, software) and see the total plus yearly subscription costs, with list prices and sources:
+https://golfsimspecs.com/golf-simulators/golf-simulator-cost-calculator/
+
+If it helps, it could sit next to your budget section. No worries if not.
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 2. golfstead.com (contact form: https://golfstead.com/contact-golfstead), reply-to editors@golfsimspecs.com
+Topic: Launch monitor subscription costs over 3 years
+
+Hi Paul,
+
+Your home launch monitor roundup covers the hardware and space needs well (8 ft behind the ball and 8 ft of flight for the Mevo Gen2). The cost buyers often miss is the subscription, which can add hundreds of dollars over a few years.
+
+We keep a free, sortable table of 14 launch monitors with price, subscription and 3-year total, each with its source:
+https://golfsimspecs.com/launch-monitors/launch-monitor-price-comparison/
+
+Free to cite with a link if it is useful for readers comparing models.
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 3. nationalclubgolfer.com, to p.miller@nationalclubgolfer.com (low priority, UK audience)
+Subject: Data: how much room each home launch monitor needs
+
+Hi Paul,
+
+Your piece on home simulators getting more affordable (a full setup for under £2,500) answers the price question. The next one readers ask is whether it fits their room. We compiled the published space requirements for 23 launch monitors into one chart: Garmin asks at least 8 ft (2.4 m) from tee to net for the R10, and Trackman lists 10 ft (3 m) minimum for the Trackman 4.
+
+Chart and sources: https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/ (free to cite with a link).
+
+GolfSimSpecs Editors
+golfsimspecs.com
