@@ -24,7 +24,7 @@ const Tag = variant === 'lead' ? 'h2' : 'h3';
     <Link href={href} class="ph" tabindex={href ? -1 : undefined} aria-hidden="true">
       <img
         src={unsplash(image.id, dims.w, Math.round(dims.w / dims.r))}
-        srcset={variant === 'row' ? undefined : srcset(image.id, [dims.w / 2, dims.w, Math.min(dims.w * 1.5, 1800)].map(Math.round), dims.r)}
+        srcset={variant === 'row' ? undefined : srcset(image.id, [dims.w / 2, dims.w * 0.7, dims.w, Math.min(dims.w * 1.5, 1800)].map(Math.round), dims.r)}
         sizes={dims.sizes}
         alt={image.alt}
         width={dims.w}
