@@ -2,6 +2,9 @@ name: Scheduled publish
 on:
   schedule:
     - cron: '23 14 * * *' # every day 14:23 UTC (22:23 Bali), offset from RecoverySpecs (13:07)
+    # Backups: GitHub often delays or skips scheduled runs; due-today.mjs only publishes what is not yet in .publish/log.txt, so extra runs are no-ops.
+    - cron: '23 17 * * *'
+    - cron: '23 20 * * *'
   workflow_dispatch:
 permissions:
   contents: write

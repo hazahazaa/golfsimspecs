@@ -5,7 +5,7 @@ Static Astro site deployed on Cloudflare Pages from `main` (https://golfsimspecs
 ## How publishing works
 - Articles live in `src/content/guides/<slug>.md`. URL = `/<hub>/<slug>/`. Hubs: `golf-simulators` (setups, room size, packages, costs), `launch-monitors` (radar vs camera, data, space, subscriptions), `sim-setup` (projectors, screens, mats, nets, enclosures).
 - An article goes live automatically once `published` (YYYY-MM-DD, UTC) is today or earlier. Future-dated articles are queued: they are excluded from pages, sitemap, RSS and llms.txt until their date.
-- `.github/workflows/scheduled-publish.yml` runs daily at 14:23 UTC (22:23 Bali; offset from RecoverySpecs at 13:07 UTC). If an article becomes due, it commits a marker to `.publish/log.txt` (which triggers a Cloudflare build) and pings IndexNow.
+- `.github/workflows/scheduled-publish.yml` runs daily at 14:23 UTC (22:23 Bali; offset from RecoverySpecs at 13:07 UTC), plus backup runs 3 h and 6 h later (GitHub delays or skips scheduled runs; extra runs are no-ops). If an article becomes due, it commits a marker to `.publish/log.txt` (which triggers a Cloudflare build) and pings IndexNow.
 - Every manual push to `main` also triggers a build and a full-sitemap IndexNow ping (`indexnow.yml`).
 - Cadence (owner decision 2026-11-29): the site launched with a base of ~23 guides on 2026-11-29; since then one new article per day (queued a week ahead by the weekly scheduled task). Around month 3 (Feb–Mar 2027), once organic traffic starts, move to 2 per day, never more. Don't backdate. Data/tool pages (.astro) can go live directly.
 
