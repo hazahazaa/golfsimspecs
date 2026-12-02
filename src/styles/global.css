@@ -431,3 +431,24 @@ a.kicker:hover { color: var(--ink); }
 @media (max-width: 720px) { .tool-promo { grid-template-columns: minmax(0, 1fr); } .tool-photo { min-height: 0; aspect-ratio: 16 / 9; } .tool-copy { padding: 22px 20px; } }
 
 .card-meta { margin: 10px 0 0; font-size: 13px; color: var(--text-3); }
+
+/* Add this tool to your website */
+.gw-share { margin: 2.6em 0 1.8em; border-top: 2px solid var(--ink); padding-top: 16px; }
+.gw-share h2 { margin-top: 0; }
+.gw-share > p { font-family: var(--ui); font-size: 15px; color: var(--text-2); }
+.gw-share pre { margin: 12px 0 0; max-height: 190px; overflow: auto; background: var(--mist); border-radius: 10px; padding: 14px 16px; font-size: 12.5px; line-height: 1.5; white-space: pre-wrap; word-break: break-all; color: var(--text); }
+.gw-share-btns { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 14px !important; }
+.gw-share-btns button { border: 0; cursor: pointer; }
+.gw-share-btns a { color: var(--track-ink); font-weight: 650; }
+
+/* Widget view (/widget/...) */
+body[data-widget-mode] { margin: 0; padding: 12px 14px; background: var(--paper); opacity: 0; }
+body[data-widget-mode][data-widget-ready] { opacity: 1; transition: opacity 0.15s; }
+body[data-widget-mode] main { padding: 0; }
+.gw-flat { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+.gw-title { font-family: var(--display); font-weight: 850; font-size: 1.1rem; color: var(--ink); margin: 0 0 12px; }
+.gw-pane { max-height: 540px; overflow: auto; }
+.gw-pane thead th { position: sticky; top: 0; background: var(--paper); }
+.gw-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 14px; margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--rule); font-family: var(--ui); font-size: 13px; color: var(--text-3); }
+.gw-foot a { color: var(--track-ink); text-decoration: none; }
+body[data-widget-mode] main [hidden] { display: none !important; }

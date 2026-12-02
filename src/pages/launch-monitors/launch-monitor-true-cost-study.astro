@@ -1,0 +1,225 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import ShareWidget from '../../components/ShareWidget.astro';
+import { EDITORIAL } from '../../data/site';
+import Mark from '../../components/Mark.astro';
+import { articleSchema, breadcrumbSchema, faqSchema, abs } from '../../lib/schema';
+import { unsplash } from '../../lib/img';
+
+const IMG = { id: '1670254494696-909c4e429575', alt: 'Person mid-swing with a golf club on a grass course' };
+const hero = unsplash(IMG.id, 1200, 675);
+
+const path = '/launch-monitors/launch-monitor-true-cost-study/';
+const title = 'Launch Monitor True Cost Study: Price vs 3 Years (2026)';
+const h1 = 'The Sticker Price Lies: What 10 Launch Monitors Really Cost Over 3 Years';
+const description =
+  'Brand plans add $0 to $600 over three years. The cheapest launch monitor at checkout ($399.99) ranks 4th once its plan is paid. 10 models, Nov 2026 prices.';
+const published = new Date('2026-12-02');
+const updated = new Date('2026-12-02');
+const crumbs = [
+  { name: 'Launch Monitors', href: '/launch-monitors/' },
+  { name: 'Launch monitor true cost study', href: path },
+];
+
+// Same listed prices and plan prices as /launch-monitors/launch-monitor-price-comparison/ (seen November 2026, sales included).
+// plan3 = what the brand's own plan costs over 3 years (Blue Tees: first 12 months included, so 2 × $79).
+const ROWS = [
+  { model: 'Rapsodo MLM2PRO', unit: 399.99, plan3: 599.97, plan: 'Premium $199.99/yr (needed for measured spin)' },
+  { model: 'Blue Tees Rainmaker', unit: 499.99, plan3: 158, plan: '12 months included, then $79/yr (optional)' },
+  { model: 'Garmin Approach R10', unit: 499.99, plan3: 299.97, plan: 'Garmin Golf about $99.99/yr' },
+  { model: 'Square Golf', unit: 699.99, plan3: 0, plan: 'No annual fee (retailer)' },
+  { model: 'Rapsodo MLM2XPRO', unit: 899.99, plan3: 599.97, plan: 'Core $199.99/yr' },
+  { model: 'FlightScope Mevo+', unit: 1099, plan3: 0, plan: '$0 for data and updates' },
+  { model: 'FlightScope Mevo Gen2', unit: 1149, plan3: 0, plan: 'No recurring fees (maker)' },
+  { model: 'SkyTrak ST MAX', unit: 1695, plan3: 299.97, plan: 'Essential $99.99/yr (basic plan free)' },
+  { model: 'Bushnell Launch Pro', unit: 2495, plan3: 597, plan: 'Silver $199/yr (club data)' },
+  { model: 'Garmin Approach R50', unit: 4999.99, plan3: 299.97, plan: 'Garmin Golf about $99.99/yr' },
+];
+const withTotals = ROWS.map((r) => ({ ...r, total: r.unit + r.plan3, pct: Math.round((r.plan3 / r.unit) * 100) }));
+const rank = (key: 'unit' | 'total') => {
+  const sorted = [...withTotals].sort((a, b) => a[key] - b[key]);
+  return (m: string) => sorted.findIndex((r) => r.model === m) + 1;
+};
+const stickerRank = rank('unit');
+const ownRank = rank('total');
+const byTotal = [...withTotals].sort((a, b) => a.total - b.total);
+const maxTotal = Math.max(...withTotals.map((r) => r.total));
+const money = (v: number) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 });
+const round = (v: number) => '$' + Math.round(v).toLocaleString('en-US');
+const noFee = withTotals.filter((r) => r.plan3 === 0).length;
+const under1500 = byTotal.filter((r) => r.unit < 1500);
+const planShareUnder1500 = Math.round((under1500.reduce((s, r) => s + r.plan3, 0) / under1500.reduce((s, r) => s + r.total, 0)) * 100);
+
+const faqs = [
+  {
+    q: 'Which launch monitor is cheapest to own over three years?',
+    a: 'On listed November 2026 prices, the Blue Tees Rainmaker at about $658 including two paid years of its optional app plan, then Square Golf at $699.99 with no annual fee and the Garmin Approach R10 at about $800 with Garmin Golf. The Rapsodo MLM2PRO, cheapest at checkout, ranks fourth at about $1,000.',
+  },
+  {
+    q: 'How much do launch monitor subscriptions add?',
+    a: 'Between nothing and about $600 over three years for the 10 models we could price. Square Golf and both FlightScope Mevo models list no recurring data fees. Rapsodo Premium or Core and Bushnell Silver cost about $200 a year, and Garmin Golf and SkyTrak Essential about $100 a year.',
+  },
+  {
+    q: 'Is the Rapsodo MLM2PRO still a good deal with Premium?',
+    a: 'It depends on what you need. Without Premium the unit costs $399.99 but does not show measured spin. With three years of Premium it reaches about $1,000, which is close to a FlightScope Mevo+ on sale at $1,099 with no data fees. Compare the data each one shows, not just the price.',
+  },
+  {
+    q: 'Does this include golf simulator software?',
+    a: 'No. The totals cover the launch monitor and its own brand plan only. Third-party simulator software such as GSPro or E6 Connect is an extra yearly cost, as are a screen, projector and PC. Our golf simulator cost calculator adds those for a full build.',
+  },
+  {
+    q: 'Can I use this chart on my site?',
+    a: 'Yes. Embed it with the code on this page, or reuse the figures under CC BY 4.0 with a credit and a link to this page. Prices change with sales, so describe them as listed prices seen in November 2026, not current offers.',
+  },
+];
+
+const schema = [
+  articleSchema({ title, description, path, published, updated, section: 'Launch Monitors', image: hero }),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: 'Launch monitor price vs 3-year cost of ownership with brand plans',
+    description: 'Listed price, 3 years of the brand plan and total cost for 10 launch monitors, with sticker and ownership rank, from prices listed in November 2026.',
+    url: abs(path),
+    creator: { '@type': 'Organization', name: EDITORIAL.name },
+    temporalCoverage: '2026-11',
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+  },
+];
+---
+<Base title={title} description={description} type="article" schema={schema} published={published.toISOString()} modified={updated.toISOString()} image={hero}>
+  <div class="wrap tracer">
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <a class="kicker" href="/launch-monitors/">Data study</a>
+      <h1>{h1}</h1>
+      <p class="dek">We added three years of each brand's own plan to the listed price of 10 launch monitors. The ranking changes.</p>
+      <div class="meta">
+        <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
+        <span>Published <time datetime={published.toISOString()}>December 2, 2026</time></span>
+        <a href="/how-we-research/">How we research</a>
+      </div>
+    </header>
+    <article class="prose" style="max-width: 900px; margin-top: 28px">
+      <p><strong>Short answer:</strong> brand plans add between <strong>$0 and about $600</strong> to a launch monitor over three years. That flips the budget ranking: the Rapsodo MLM2PRO is the cheapest at checkout ($399.99) but ranks <strong>4th of 10</strong> once three years of Premium are paid, and the Blue Tees Rainmaker becomes the cheapest to own at about <strong>$658</strong>.</p>
+
+      <h2>Key findings</h2>
+      <ul>
+        <li><strong>The cheapest sticker isn't the cheapest to own.</strong> The MLM2PRO's plan costs {money(599.97)} over three years, {withTotals[0].pct}% of the unit price, the biggest add-on in the group.</li>
+        <li><strong>{noFee} of 10 have no data fee.</strong> Square Golf, FlightScope Mevo+ and Mevo Gen2 list no recurring fees for their data.</li>
+        <li><strong>The Mevo+ beats the MLM2XPRO over time.</strong> The Rapsodo is $199 cheaper at checkout, but {round(1499.96 - 1099)} dearer after three years of Core.</li>
+        <li><strong>Plans matter most under $1,500.</strong> For the {under1500.length} units listed under $1,500, plans make up {planShareUnder1500}% of the combined three-year cost. On the $5,000 Garmin R50 the plan adds just 6%.</li>
+      </ul>
+
+      <h2 id="chart">How much does a launch monitor cost over three years?</h2>
+      <p>The chart sorts the 10 models by three-year cost. The dark part of each bar is the listed price; the green part is three years of the brand's own plan. The rank change on the right compares the checkout rank with the ownership rank.</p>
+
+      <figure class="lm-study" data-widget>
+        <figcaption>
+          <strong>Launch monitor price vs 3-year cost with the brand plan</strong>
+          <span>Listed prices seen November 2026 (sales included) + 3 years of each brand's own plan. 1 = cheapest.</span>
+        </figcaption>
+        <p class="lm-key" aria-hidden="true"><i class="u"></i>Listed price <i class="pl"></i>3 years of brand plan</p>
+        <ol>
+          {byTotal.map((r) => {
+            const from = stickerRank(r.model), to = ownRank(r.model);
+            return (
+              <li>
+                <span class="nm">{r.model}</span>
+                <span class="bar" role="img" aria-label={`${r.model}: ${money(r.unit)} listed plus ${money(r.plan3)} plan = ${money(r.total)} over 3 years`}>
+                  <span class="u" style={`width:${((r.unit / maxTotal) * 100).toFixed(2)}%`}></span>
+                  <span class="pl" style={`width:${((r.plan3 / maxTotal) * 100).toFixed(2)}%`}></span>
+                  <em>{round(r.total)}</em>
+                </span>
+                <span class={`rk ${to < from ? 'up' : to > from ? 'down' : ''}`} title="Checkout rank → 3-year rank">#{from} → #{to}</span>
+              </li>
+            );
+          })}
+        </ol>
+        <p class="lm-src">Source: GolfSimSpecs analysis of maker and retailer listings and published plan prices, November 2026. Ties in listed price share a rank order by model.</p>
+      </figure>
+
+      <h2>Which launch monitors move up or down once you pay the plan?</h2>
+      <p>Two models drop and four climb. The biggest fall is the MLM2PRO, from 1st to 4th; the MLM2XPRO falls from 5th to 7th. The Blue Tees Rainmaker moves to 1st, and Square Golf and the two FlightScope units climb because they charge no data fee.</p>
+      <div class="lm-wrap">
+        <table>
+          <thead><tr><th>Model</th><th>Listed price</th><th>Brand plan</th><th>Plan, 3 years</th><th>Plan vs price</th><th>3-year total</th><th>Rank</th></tr></thead>
+          <tbody>
+            {byTotal.map((r) => (
+              <tr><td><strong>{r.model}</strong></td><td>{money(r.unit)}</td><td>{r.plan}</td><td>{money(r.plan3)}</td><td>+{r.pct}%</td><td>{money(r.total)}</td><td>#{stickerRank(r.model)} → #{ownRank(r.model)}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p>The full table, with placement, technology and the four models whose plan prices aren't published, is on our <a href="/launch-monitors/launch-monitor-price-comparison/">launch monitor price comparison</a>. What each plan unlocks is explained in <a href="/launch-monitors/launch-monitor-subscription-costs/">launch monitor subscription costs</a>.</p>
+
+      <h2>How did we build this study?</h2>
+      <p>This is desk research. No units were bought or tested, and no brand paid to be included.</p>
+      <ul>
+        <li><strong>Models:</strong> the 14 launch monitors on our price comparison, minus four whose plan price isn't published (Voice Caddie SC300i, Swing Caddie SC4 Pro, Uneekor EYE MINI, Foresight GC3). We left them out rather than guess.</li>
+        <li><strong>Prices:</strong> the price listed on the maker's or a major retailer's page in November 2026, sales included. Prices move often, so treat them as a snapshot.</li>
+        <li><strong>Plans:</strong> the brand's own plan that unlocks the data most buyers want (for example, measured spin on the MLM2PRO), × 3 years. Blue Tees includes the first 12 months, so we counted two paid years. Garmin Golf and Rapsodo Core prices come from MyGolfSpy's subscription roundup.</li>
+        <li><strong>Not included:</strong> third-party simulator software, sales tax, balls, club stickers and accessories.</li>
+      </ul>
+
+      <h2>Can I use this chart?</h2>
+      <p>Yes. Embed it with the code below, or reuse the numbers under CC BY 4.0 with a credit and a link to this page. Pricing out a full room? Add a screen, projector and software in the <a href="/golf-simulators/golf-simulator-cost-calculator/">golf simulator cost calculator</a>, then check the fit with the <a href="/golf-simulators/golf-simulator-room-size-calculator/">room size calculator</a>.</p>
+
+      <ShareWidget title="Launch monitor 3-year cost chart" kind="chart" height={720} />
+
+      <section class="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </section>
+      <AuthorBox />
+      <section class="sources">
+        <h2>Sources</h2>
+        <ol>
+          <li><a href="https://rapsodo.com/collections/all" rel="nofollow noopener" target="_blank">Rapsodo: All products (MLM2PRO, MLM2XPRO prices)</a></li>
+          <li><a href="https://rapsodo.com/pages/golf-subscriptions" rel="nofollow noopener" target="_blank">Rapsodo: Golf subscriptions</a></li>
+          <li><a href="https://blueteesgolf.com/products/rainmaker" rel="nofollow noopener" target="_blank">Blue Tees Golf: Rainmaker (price, app fee)</a></li>
+          <li><a href="https://www.academy.com/p/garmin-approach-r10-portable-golf-launch-monitor" rel="nofollow noopener" target="_blank">Academy Sports + Outdoors: Garmin Approach R10</a></li>
+          <li><a href="https://www.garmin.com/en-US/newsroom/?p=5329" rel="nofollow noopener" target="_blank">Garmin: Approach R50 announcement</a></li>
+          <li><a href="https://rainorshinegolf.com/products/square-golf-launch-monitor" rel="nofollow noopener" target="_blank">Rain or Shine Golf: Square Golf</a></li>
+          <li><a href="https://www.playbetter.com/products/square-golf-simulator-launch-monitor" rel="nofollow noopener" target="_blank">PlayBetter: Square Golf</a></li>
+          <li><a href="https://flightscope.com/products/mevo-plus" rel="nofollow noopener" target="_blank">FlightScope: Mevo+</a></li>
+          <li><a href="https://flightscope.com/products/mevo-gen2" rel="nofollow noopener" target="_blank">FlightScope: Mevo Gen2</a></li>
+          <li><a href="https://shopindoorgolf.com/products/skytrak-plus" rel="nofollow noopener" target="_blank">Shop Indoor Golf: SkyTrak ST MAX</a></li>
+          <li><a href="https://www.skytrakgolf.com/membership" rel="nofollow noopener" target="_blank">SkyTrak: Membership plans</a></li>
+          <li><a href="https://www.bushnellgolf.com/launch-monitors/launch-pro" rel="nofollow noopener" target="_blank">Bushnell Golf: Launch Pro</a></li>
+          <li><a href="https://mygolfspy.com/news-opinion/launch-monitor-subscriptions-explained-what-you-pay-after-you-buy/" rel="nofollow noopener" target="_blank">MyGolfSpy: Launch monitor subscriptions explained</a></li>
+          <li><a href="https://mygolfspy.com/news-opinion/the-new-rapsodo-mlm2x-pro-launch-monitor-isnt-perfect-but-at-899-it-doesnt-have-to-be/" rel="nofollow noopener" target="_blank">MyGolfSpy: Rapsodo MLM2X Pro (Core plan)</a></li>
+        </ol>
+      </section>
+    </article>
+  </div>
+  <style>
+    .lm-study { margin: 1.2em 0 2em; font-family: var(--ui); font-size: 0.92rem; }
+    .lm-study figcaption strong { display: block; font-family: var(--display); font-weight: 850; font-size: 1.12rem; color: var(--ink); }
+    .lm-study figcaption span { display: block; font-size: 13px; color: var(--text-3); margin-top: 3px; }
+    .lm-key { display: flex; align-items: center; gap: 6px 8px; flex-wrap: wrap; font-size: 13px; color: var(--text-2); margin: 12px 0 10px !important; }
+    .lm-key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; }
+    .lm-key i.pl { margin-left: 10px; }
+    .lm-study .u { background: var(--basalt-2); }
+    .lm-study .pl { background: var(--track); }
+    .lm-study ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 7px; }
+    .lm-study li { display: grid; grid-template-columns: minmax(110px, 11rem) 1fr 4.8rem; align-items: center; gap: 10px; margin: 0; }
+    .lm-study .nm { color: var(--text); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .lm-study .bar { display: flex; align-items: center; height: 18px; }
+    .lm-study .bar > span { display: block; height: 100%; }
+    .lm-study .bar > span.u { border-radius: 4px 0 0 4px; }
+    .lm-study .bar > span.pl { border-radius: 0 4px 4px 0; }
+    .lm-study .bar em { font-style: normal; font-variant-numeric: tabular-nums; color: var(--ink); margin-left: 8px; font-size: 13px; white-space: nowrap; }
+    .lm-study .rk { text-align: right; font-variant-numeric: tabular-nums; font-size: 13px; color: var(--text-3); white-space: nowrap; }
+    .lm-study .rk.up { color: var(--track-ink); font-weight: 700; }
+    .lm-study .rk.down { color: var(--ink); font-weight: 700; }
+    .lm-src { font-size: 12px; color: var(--text-3); margin: 12px 0 0 !important; }
+    .lm-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .prose .lm-wrap table { min-width: 760px; font-size: 0.9rem; }
+    @media (max-width: 560px) { .lm-study li { grid-template-columns: 1fr 4.6rem; } .lm-study .nm { grid-column: 1 / -1; } }
+  </style>
+</Base>

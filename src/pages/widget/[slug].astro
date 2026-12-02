@@ -1,0 +1,13 @@
+---
+// Bare copies of the calculators and data pages at /widget/<slug>/, for blogs and forums to iframe.
+// Base.astro detects the /widget/ path: noindex, canonical to the real tool URL, no site chrome.
+export function getStaticPaths() {
+  const pages = import.meta.glob('../{golf-simulators,launch-monitors,sim-setup}/*.astro', { eager: true });
+  return Object.entries(pages).map(([file, m]: [string, any]) => ({
+    params: { slug: file.split('/').pop()!.replace(/\.astro$/, '') },
+    props: { Tool: m.default },
+  }));
+}
+const { Tool } = Astro.props;
+---
+<Tool />

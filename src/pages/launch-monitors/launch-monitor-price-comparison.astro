@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
+import ShareWidget from '../../components/ShareWidget.astro';
 import { EDITORIAL } from '../../data/site';
 import Mark from '../../components/Mark.astro';
 import { articleSchema, breadcrumbSchema, faqSchema, abs } from '../../lib/schema';
@@ -132,6 +133,7 @@ const schema = [
         <li><strong>Plans can double the cost of a budget unit.</strong> The MLM2PRO's $399.99 becomes about $1,000 over three years because measured spin sits behind Premium.</li>
         <li><strong>No-fee units win on total cost.</strong> Square Golf and FlightScope's Mevo models list no recurring fees for their data.</li>
         <li><strong>Placement matters as much as price.</strong> Radar units 6 to 9 ft behind the ball need a deeper room; check yours with our <a href="/golf-simulators/golf-simulator-room-size-calculator/">room size calculator</a> and the <a href="/launch-monitors/launch-monitor-space-chart/">launch monitor space chart</a>.</li>
+        <li><strong>See the ranking change.</strong> Our <a href="/launch-monitors/launch-monitor-true-cost-study/">launch monitor true cost study</a> charts checkout rank against three-year rank for the 10 models we could price.</li>
         <li><strong>Building a full sim?</strong> Add a screen, projector and software in the <a href="/golf-simulators/golf-simulator-cost-calculator/">golf simulator cost calculator</a>.</li>
       </ul>
 
@@ -143,6 +145,8 @@ const schema = [
           </ul>
         </>
       )}
+
+      <ShareWidget title="Launch monitor price comparison" kind="table" height={640} />
 
       <section class="faq">
         <h2 id="faq">Frequently asked questions</h2>

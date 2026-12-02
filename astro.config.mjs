@@ -22,7 +22,7 @@ export default defineConfig({
   markdown: { remarkPlugins: [remarkDirective, remarkBlocks] },
   integrations: [
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      filter: (page) => !page.includes('/404') && !page.includes('/widget/'),
       serialize(item) {
         if (lastmod[item.url]) item.lastmod = lastmod[item.url].toISOString();
         return item;

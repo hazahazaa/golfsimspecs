@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import Crumbs from '../../components/Crumbs.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
+import ShareWidget from '../../components/ShareWidget.astro';
 import { EDITORIAL } from '../../data/site';
 import Mark from '../../components/Mark.astro';
 import { articleSchema, breadcrumbSchema, faqSchema, abs } from '../../lib/schema';
@@ -164,6 +165,8 @@ const schema = [
           </ul>
         </>
       )}
+
+      <ShareWidget title="Golf simulator cost calculator" kind="calculator" />
 
       <section class="faq">
         <h2 id="faq">Frequently asked questions</h2>

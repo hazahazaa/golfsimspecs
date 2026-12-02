@@ -1,0 +1,39 @@
+---
+// "Use this tool on your site": iframe code with a credit link to the original page.
+import { SITE } from '../data/site';
+interface Props { title: string; rows?: number; height?: number; kind?: string }
+const { title, height = 760, kind = 'calculator' } = Astro.props;
+const tool = Astro.url.pathname.startsWith('/widget/') ? null : Astro.url.pathname;
+const slug = (tool ?? Astro.url.pathname).split('/').filter(Boolean).pop();
+const origin = SITE.url.replace(/\/$/, '');
+const pageUrl = tool ? origin + tool : '';
+const widgetUrl = `${origin}/widget/${slug}/`;
+const snippet = `<div class="golfsimspecs-widget">
+  <iframe src="${widgetUrl}" title="${title} (GolfSimSpecs)" style="width:100%;max-width:900px;height:${height}px;border:none" loading="lazy" scrolling="no"></iframe>
+  <p style="margin:6px 0 0;font-size:14px">Source: <a href="${pageUrl}">${title}</a>, GolfSimSpecs</p>
+</div>
+<script>window.addEventListener("message",function(m){if(m.origin!=="${origin}"||!m.data||!m.data.gssWidget)return;document.querySelectorAll('iframe[src*="/widget/'+m.data.gssWidget+'/"]').forEach(function(f){f.style.height=m.data.height+"px"})});</script>`;
+---
+{tool && (
+  <aside class="gw-share" aria-labelledby="gw-share-h">
+    <h2 id="gw-share-h">Add this {kind} to your website</h2>
+    <p>Run a golf blog, club site or forum? Use the {kind} on your own page for free. Copy the code into an HTML or "custom code" block. It sizes itself to the content and keeps a source link to this page; please leave that line in.</p>
+    <pre tabindex="0"><code>{snippet}</code></pre>
+    <p class="gw-share-btns">
+      <button type="button" class="btn-tool" data-gw-copy>Copy the code</button>
+      <a href={`/widget/${slug}/`} rel="nofollow" target="_blank">See how it looks</a>
+    </p>
+  </aside>
+)}
+<script is:inline>
+  document.querySelectorAll('[data-gw-copy]').forEach(function (btn) {
+    if (btn.dataset.ready) return;
+    btn.dataset.ready = '1';
+    btn.addEventListener('click', function () {
+      var code = btn.closest('.gw-share').querySelector('code').textContent;
+      var ok = function () { var t = btn.textContent; btn.textContent = 'Code copied'; setTimeout(function () { btn.textContent = t; }, 1800); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(code).then(ok);
+      else { var ta = document.createElement('textarea'); ta.value = code; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); ok(); }
+    });
+  });
+</script>
