@@ -126,7 +126,7 @@ golfsimspecs.com
 
 ---
 
-## Drafts of 2026-12-01: #1 and #2 SENT 2026-12-01 16:47-16:52 UTC (forms); #3 NCG still to send (next day with cap room)
+## Drafts of 2026-12-01: #1 and #2 SENT 2026-12-01 16:47-16:52 UTC (forms); #3 NCG still to send (carried to 2026-12-02 batch)
 
 ### 1. golfersauthority.com (contact form: https://golfersauthority.com/contact/), reply-to editors@golfsimspecs.com
 Topic: Itemized cost tool for your golf simulator setup guide
@@ -166,6 +166,25 @@ Hi Paul,
 Your piece on home simulators getting more affordable (a full setup for under £2,500) answers the price question. The next one readers ask is whether it fits their room. We compiled the published space requirements for 23 launch monitors into one chart: Garmin asks at least 8 ft (2.4 m) from tee to net for the R10, and Trackman lists 10 ft (3 m) minimum for the Trackman 4.
 
 Chart and sources: https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/ (free to cite with a link).
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+---
+
+## Drafts of 2026-12-02 (cloud run, no Chrome): NOT SENT. To send: NCG (#3 above) + Practical Golf below = 2 of today's 5
+
+### 1. practical-golf.com (contact form: https://form.jotform.com/212704571093048), reply-to editors@golfsimspecs.com
+Topic: Updated PC specs for your home simulator computer guide
+
+Hi Practical Golf team,
+
+Your computer guide for home golf simulators makes a useful point: take the software's minimum specs and roughly double them. Since those numbers were based on TGC 2019, readers may like the current ones. GSPro now suggests an RTX 3060 with 16GB of RAM at 1080p and an RTX 3080 with 32GB for 4K, and Foresight also lists an RTX 3060 for 1080p.
+
+We put the official minimum and recommended specs for 6 simulator programs side by side, each with its source:
+https://golfsimspecs.com/golf-simulators/golf-simulator-pc-requirements/
+
+Free to cite with a link if it helps your readers. No worries if not.
 
 GolfSimSpecs Editors
 golfsimspecs.com
