@@ -188,3 +188,48 @@ Free to cite with a link if it helps your readers. No worries if not.
 
 GolfSimSpecs Editors
 golfsimspecs.com
+
+---
+
+## 2026-12-03 (ready)
+
+Cloud run: no Chrome, Triumph inbox not readable (no replies or SOS/HARO digests checked). 4 emails/forms for today, cap 5. Send in order: follow-ups in wave 3, the Sand Trap form in wave 1 or 2.
+
+### 1. follow-up, cubicalgolfer.com (CSV #4), to hello@cubicalgolfer.com
+Reply in the existing Triumph thread sent 2026-11-28 (Subject: Re: <original subject>). Skip if a follow-up already exists in the thread.
+
+Hi Ryan, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 2. follow-up, pr.builders (CSV #6), to owner@pr.builders
+Reply in the existing Triumph thread sent 2026-11-28. Skip if a follow-up already exists.
+
+Hi, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 3. follow-up, render3dquick.com (CSV #8), to quotes@render3dquick.com
+Reply in the existing Triumph thread sent 2026-11-28. Skip if a follow-up already exists.
+
+Hi, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+(CSV #12 centerfacegolf.com: follow-up due today but the address bounced, no follow-up.)
+
+### 4. resource (broken-link hook), thesandtrap.com (CSV #29), contact form https://thesandtrap.com/contact/ , reply-to editors@golfsimspecs.com
+Submit only if the form has no account requirement or captcha you cannot pass.
+Topic: An outdated link in your "Indoor Practice Facilities" post
+
+Hi Sand Trap team,
+
+A small heads-up on your blog post "Indoor Practice Facilities" (the off-season piece comparing domes, heated ranges, simulators and garage setups). The P3 practice-ball link now goes to p3golf.com, which is a golf academy in Scottsdale, not the practice-ball company the post describes.
+
+If you refresh the garage section, our free guide to fitting a simulator in a garage covers ceiling height, door track clearance and room depth, with sources:
+https://golfsimspecs.com/golf-simulators/garage-golf-simulator/
+
+Either way, thanks for keeping the archive online.
+
+GolfSimSpecs Editors
+golfsimspecs.com
