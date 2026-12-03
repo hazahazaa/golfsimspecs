@@ -195,7 +195,7 @@ golfsimspecs.com
 
 Cloud run: no Chrome, Triumph inbox not readable (no replies or SOS/HARO digests checked). 4 emails/forms for today, cap 5. Send in order: follow-ups in wave 3, the Sand Trap form in wave 1 or 2.
 
-### 1. follow-up, cubicalgolfer.com (CSV #4), to hello@cubicalgolfer.com
+### 1. follow-up, cubicalgolfer.com (CSV #4), to hello@cubicalgolfer.com (SENT 17:25 UTC)
 Reply in the existing Triumph thread sent 2026-11-28 (Subject: Re: <original subject>). Skip if a follow-up already exists in the thread.
 
 Hi Ryan, just bumping this in case it got buried. Thanks either way.
