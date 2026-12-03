@@ -133,7 +133,7 @@ The MLM2PRO price is tied to a Rapsodo sale that the page says runs November 19 
 
 ## Which budget launch monitors work with simulator software?
 
-**Four of the seven are on GSPro's supported list: the Garmin R10, Rapsodo MLM2Pro, Square (Home) and Blue Tees Rainmaker.** The SC4 Pro works with E6 Connect per its maker, and the SC300i has no simulator link at all. Software support matters more than any spec, because it decides which courses you can play.
+**Four of the seven are on GSPro's supported list: the Garmin R10, Rapsodo MLM2Pro, Square (Home) and Blue Tees Rainmaker.** The SC4 Pro works with E6 Connect per its maker, and the SC300i has no simulator link at all. Software support matters more than any spec, because it decides which courses you can play. Our [launch monitor comparison table](/launch-monitors/launch-monitor-comparison-table/) shows GSPro support, with its conditions, for 30 models at every price.
 
 | Model | GSPro ($250/yr, Windows) | E6 Connect | Awesome Golf | Brand's own sim app |
 |---|---|---|---|---|

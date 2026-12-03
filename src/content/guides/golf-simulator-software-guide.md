@@ -8,7 +8,7 @@ image:
   id: "1591491680738-eae9159fced6"
   alt: "Golfer teeing off next to a pond on a parkland course"
 published: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 takeaways:
   - "Listed yearly prices seen in November 2026: <strong>$119.99</strong> Awesome Golf, <strong>$250</strong> GSPro, <strong>$300 to $600</strong> E6 Connect (through FlightScope or SkyTrak), <strong>$479</strong> TGC 2019 (through SkyTrak)."
   - "<strong>GSPro and TGC 2019 run on Windows only.</strong> E6 Connect runs on Windows and iPad. Awesome Golf runs on Windows, Mac, iPad, Android and ChromeOS."
@@ -58,6 +58,12 @@ sources:
     url: "https://store.steampowered.com/app/695290"
   - title: "SkyTrak: Membership plans (Essential plan price)"
     url: "https://www.skytrakgolf.com/membership"
+  - title: "Apple App Store: E6 CONNECT (brand plan prices, Dec 2026)"
+    url: "https://apps.apple.com/us/app/id1360027026"
+  - title: "Shop Indoor Golf: Full Swing KIT (E6 perpetual package, GSPro)"
+    url: "https://shopindoorgolf.com/products/full-swing-kit"
+  - title: "Blue Tees Golf: Rainmaker (GSPro and E6 connection)"
+    url: "https://blueteesgolf.com/products/rainmaker"
   - title: "Rapsodo: Golf subscriptions (Premium price)"
     url: "https://rapsodo.com/pages/golf-subscriptions"
 related:
@@ -108,20 +114,21 @@ The App Store listing for Awesome Golf shows the annual plan at $159.99 while th
 
 ## Which launch monitors work with each software?
 
-**Check your exact model before you pay.** GSPro and Awesome Golf publish model lists; E6 Connect says it works with "over 18" monitors without listing them on its FAQ; TGC 2019 is sold through a few brands' stores.
+**Check your exact model before you pay.** GSPro and Awesome Golf publish model lists (GSPro's had 34 entries when we rechecked it on December 3, 2026); E6 Connect says it works with "over 18" monitors without listing them on its FAQ; TGC 2019 is sold through a few brands' stores.
 
 | Launch monitor | GSPro | Awesome Golf | E6 Connect | TGC 2019 |
 |---|---|---|---|---|
-| Garmin R10, R50 | Yes | Yes | Garmin named by TruGolf | Not found |
-| Rapsodo MLM2PRO | Yes | Yes (Premium needed) | Rapsodo named by TruGolf | Not found |
+| Garmin R10, R50 | Yes | Yes | Garmin Basic $300/yr on the App Store | Not found |
+| Rapsodo MLM2PRO | Yes (Premium needed, per GSPro) | Yes (Premium needed) | Rapsodo Basic $250/yr on the App Store | Not found |
 | FlightScope Mevo+, Mevo Gen2 | Yes | Yes | Yes (FlightScope store) | Not found |
-| SkyTrak / SkyTrak+ | Conflicting: GSPro says not official; Shop Indoor Golf lists SkyTrak+ | Not listed | Yes (SkyTrak store) | Yes (SkyTrak store) |
+| SkyTrak / SkyTrak+ / ST MAX | Not on GSPro's official list (Dec 2026) | Not listed | Yes (SkyTrak store; Essential plan needed) | Yes (SkyTrak store) |
 | Foresight GC3, GCQuad, Falcon | Yes | Yes (Gold needed) | Not itemized | Not found |
 | Bushnell Launch Pro | Yes | Yes (Gold needed) | Not itemized | Not found |
-| Uneekor EYE MINI, QED, EYE XO | Yes | EYE MINI only | Not itemized | Uneekor version sold by retailers |
+| Uneekor EYE MINI, QED, EYE XO | Yes (Uneekor Pro package needed, per GSPro) | EYE MINI only | Not itemized | Uneekor version sold by retailers |
 | Square Golf | Yes | Yes | Not itemized | Not found |
+| Full Swing KIT, Blue Tees Rainmaker | Yes | Not checked | Yes (KIT: 5-course perpetual pack, iOS; Rainmaker: Bluetooth on Windows) | Not found |
 
-"Not found" means we didn't see it on the pages we read, not that it can't work. The brand's own support page is the final word. The [launch monitor subscription guide](/launch-monitors/launch-monitor-subscription-costs/) shows which brand plans unlock third-party software.
+"Not found" means we didn't see it on the pages we read, not that it can't work. The brand's own support page is the final word. The [launch monitor subscription guide](/launch-monitors/launch-monitor-subscription-costs/) shows which brand plans unlock third-party software, and our [launch monitor comparison table](/launch-monitors/launch-monitor-comparison-table/) filters 30 models by GSPro support.
 
 :::warn[Budget for two subscriptions, not one]
 Awesome Golf says Rapsodo MLM2PRO owners need Rapsodo Premium to connect, and Foresight and Bushnell owners need Gold. An MLM2PRO with GSPro costs **$199.99 + $250 = $449.99 a year** at November 2026 list prices, before any course packs.
@@ -140,7 +147,7 @@ Awesome Golf says Rapsodo MLM2PRO owners need Rapsodo Premium to connect, and Fo
 | Awesome Golf | Windows 10+, 11th-gen Core i5 or comparable, 4GB RAM, integrated graphics, 4GB free | iPadOS 15 or later; macOS supported |
 | TGC 2019 | Windows 64-bit, Core i5-760, 4GB RAM, GTX 670 (SkyTrak's figures) | No |
 
-If you'll run 4K, plan on a step up: GSPro asks for an RTX 3080 and 32GB, and SkyTrak suggests a GTX 1080 or better for TGC 2019 at 4K. A gaming PC is often the largest single line in a DIY build; the [golf simulator cost guide](/golf-simulators/golf-simulator-cost/) shows where it fits in the total.
+If you'll run 4K, plan on a step up: GSPro asks for an RTX 3080 and 32GB, and SkyTrak suggests a GTX 1080 or better for TGC 2019 at 4K. A gaming PC is often the largest single line in a DIY build; the [golf simulator cost guide](/golf-simulators/golf-simulator-cost/) shows where it fits in the total, and our [golf simulator PC requirements guide](/golf-simulators/golf-simulator-pc-requirements/) matches graphics cards to each program at 1080p and 4K.
 
 ## What does each software cost over 3 years?
 

@@ -8,7 +8,7 @@ image:
   id: "1591491672853-2210e08a15f5"
   alt: "Smiling golfer sitting in a golf cart next to her bag"
 published: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-03
 takeaways:
   - "Yearly fees seen in November 2026: <strong>$0</strong> for FlightScope Mevo+ data, about <strong>$100</strong> for Garmin Golf (third-party figure), <strong>$199.99</strong> for Rapsodo Premium, <strong>$99.99–$599.99</strong> for SkyTrak, <strong>$199–$599</strong> for Bushnell Launch Pro."
   - "Without a plan you usually lose <strong>course play</strong> and often <strong>spin or club data</strong>: Rapsodo locks measured spin and club path, Bushnell locks club data."
@@ -44,6 +44,8 @@ sources:
     url: "https://www.foresightsports.com/products/gc3s"
   - title: "FlightScope Mevo+ product page (no-subscription data, add-ons, price)"
     url: "https://flightscope.com/products/mevo-plus"
+  - title: "Shop Indoor Golf: Bushnell Launch Pro SIG10 package (end-of-life notice, Dec 2026)"
+    url: "https://shopindoorgolf.com/products/bushnell-launch-pro-sig10-golf-simulator-package"
   - title: "Uneekor EYE MINI product page (software packages)"
     url: "https://uneekor.com/en-us/products/eye-mini-standalone"
   - title: "Garmin Golf membership terms and conditions"
@@ -105,7 +107,7 @@ Most brands charge **about $100 to $600 a year**, and FlightScope charges nothin
 | Bushnell Launch Pro Silver | $199 | Club data (head speed, smash, path, attack angle), FSX PLAY (5 courses) | — |
 | Bushnell Launch Pro Gold | $599 (Bushnell) or $499 (Foresight help page) | Silver + third-party sims (GSPro, Awesome Golf) | **Conflicting figures** |
 | Foresight GC3 | First year of Foresight+ Silver with Course Pass included "for a limited time" | Then auto-renews at the regular price | Renewal price not on the GC3 page |
-| Uneekor EYE MINI | Player Package included; 3 months of Ultimate free | Refine, AI Trainer and GAMEDAY need a paid plan | Prices not found |
+| Uneekor EYE MINI | Player Package included; Pro $199, Pro+ $299 (GSPro included), Champion $399, Ultimate $599 per year | Uneekor's FAQ says a software package is required; third-party software from Pro, GSPro bundled from Pro+ | Prices found Dec 2026 |
 
 Bushnell also sells Course Pass ($295 a year, 35 courses) and Course Pass Pro ($595 a year, 111 courses), and both require Silver or Gold. GSPro is listed at $250 a year for Launch Pro owners and needs Gold.
 
@@ -114,7 +116,7 @@ Bushnell also sells Course Pass ($295 a year, 35 courses) and Course Pass Pro ($
 Usually **course play**, and on some units **the data you bought it for**. The brands differ a lot, so read the free tier as carefully as the paid one.
 
 - **Rapsodo MLM2PRO:** the manual says measured spin and spin axis need both Callaway RPT Chrome Soft X balls and Premium. Club path, attack angle, course play and simulator links are on the Premium list too.
-- **Bushnell Launch Pro:** club data (head speed, smash factor, path, attack angle) sits in Silver; third-party simulator use sits in Gold. Bushnell also says the unit must connect to the internet in the US every 45 days.
+- **Bushnell Launch Pro:** club data (head speed, smash factor, path, attack angle) sits in Silver; third-party simulator use sits in Gold. Bushnell also says the unit must connect to the internet in the US every 45 days. Bushnell still lists the Launch Pro at $2,495, but Shop Indoor Golf marked its Launch Pro packages "End of Life" in December 2026, so check stock and support before you buy.
 - **Garmin R10 and R50:** Home Tee Hero course play, multiplayer and weekly tournaments need a Garmin Golf membership. It's bought through the App Store or Google Play and renews automatically, per Garmin's terms.
 - **SkyTrak:** the free Basic plan comes with the device; range practice starts at Essential and course play at Core.
 - **FlightScope Mevo+:** core data parameters stay free; you pay only for optional add-ons.
@@ -127,16 +129,16 @@ Garmin's membership, the Foresight+ year bundled with the GC3, and most app-stor
 
 ## What does a launch monitor really cost over 3 years?
 
-Add the unit price to **three years of the plan you'd actually use**. On that basis, the cheapest setups here land around **$900 to $1,100** over three years and the dearest pass **$5,000**. Here is the worked math.
+Add the unit price to **three years of the plan you'd actually use**. On that basis, the cheapest setups here land around **$900 to $1,100** over three years and the dearest pass **$5,000**. Here is the worked math. For units listed below $1,000, our [launch monitors under $1,000 comparison](/launch-monitors/launch-monitor-under-1000/) runs the same 3-year math for seven models.
 
 Assumptions: listed unit prices seen in November 2026 (several are sale prices), three full years of the plan, no tax, no balls, no third-party software unless stated. Trials of 30 to 45 days are ignored. SkyTrak prices assume its membership plans apply to the ST MAX; confirm with SkyTrak.
 
 | Setup | Unit price | 3 years of plan | 3-year total |
 |---|---|---|---|
 | Garmin R10 + Garmin Golf | $599.99 (2021 MSRP) | 3 × $99.99 = $299.97 | **$899.96** |
-| Rapsodo MLM2PRO + Premium 2 yr + 1 yr | $399.99 (sale) | $329.99 + $199.99 = $529.98 | **$929.97** |
-| Rapsodo MLM2PRO + Premium lifetime | $399.99 (sale) | $599.99 | **$999.98** |
+| Rapsodo MLM2PRO + Premium 2 yr + 1 yr | $549.99 (sale, Dec 2026) | $329.99 + $199.99 = $529.98 | **$1,079.97** |
 | FlightScope Mevo+, no add-ons | $1,099 (sale) | $0 | **$1,099.00** |
+| Rapsodo MLM2PRO + Premium lifetime | $549.99 (sale, Dec 2026) | $599.99 | **$1,149.98** |
 | SkyTrak ST MAX + Essential | $1,695 (retailer sale) | 3 × $99.99 = $299.97 | **$1,994.97** |
 | SkyTrak ST MAX + Core: Foresight | $1,695 (retailer sale) | 3 × $299.99 = $899.97 | **$2,594.97** |
 | Bushnell Launch Pro + Silver | $2,495 | 3 × $199 = $597 | **$3,092.00** |
@@ -172,7 +174,7 @@ Pick by **how long you'll keep the unit and what you'll play**. If you mainly hi
 
 ::::proscons
 :::pros[What we like about plan-based units]
-- Lower entry prices (MLM2PRO on sale at **$399.99**)
+- Lower entry prices (MLM2PRO on sale at **$549.99**, Dec 2026)
 - Course libraries of **30,000+** (Rapsodo) and **43,000+** (Garmin)
 - Lifetime option on Rapsodo caps the cost
 :::
@@ -195,7 +197,7 @@ Pick by **how long you'll keep the unit and what you'll play**. If you mainly hi
 
 ## The verdict
 
-For the lowest long-term cost, **pick a unit whose core data is free**, like the Mevo+, and add software later. For the lowest entry price, the MLM2PRO with a multi-year Premium plan lands near **$930 over three years** at November 2026 sale prices. Before you choose, confirm the unit fits your room with our [space requirements table](/launch-monitors/launch-monitor-space-requirements/) or the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/), and the right technology in our [radar vs photometric guide](/launch-monitors/radar-vs-photometric-launch-monitor/). These are desk-research figures from brand pages; [how we research](/how-we-research/) explains the method.
+For the lowest long-term cost, **pick a unit whose core data is free**, like the Mevo+, and add software later. For the lowest entry price, the MLM2PRO with a multi-year Premium plan lands near **$1,080 over three years** at its December 2026 sale price ($549.99; it was $399.99 during Rapsodo's November sale). Before you choose, confirm the unit fits your room with our [space requirements table](/launch-monitors/launch-monitor-space-requirements/) or the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/), and the right technology in our [radar vs photometric guide](/launch-monitors/radar-vs-photometric-launch-monitor/). These are desk-research figures from brand pages; [how we research](/how-we-research/) explains the method.
 
 :::next[Your next step]
 Make sure your shortlisted unit fits your room before you price its plan.

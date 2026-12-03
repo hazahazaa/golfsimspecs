@@ -9,8 +9,8 @@ Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current
 
 | Date | Slug | Target query | Advertiser |
 |---|---|---|---|
-| 12-06 | [ ] best-launch-monitor-for-home-simulator | best launch monitor for home simulator | SkyTrak (pending), Uneekor, Bushnell (to apply) |
-| 12-09 | [ ] best-golf-simulator-package | best golf simulator package | Shop Indoor Golf, Rain or Shine (to apply) |
+| 12-06 | [x] best-launch-monitor-for-home-simulator (2026-12-06) | best launch monitor for home simulator | SkyTrak (pending), Uneekor, Bushnell (to apply) |
+| 12-09 | [x] best-golf-simulator-package (2026-12-09) | best golf simulator package | Shop Indoor Golf, Rain or Shine (to apply) |
 | 12-12 | [ ] skytrak-plus-vs-garmin-r10 | skytrak vs garmin r10 | SkyTrak (pending) |
 | 12-15 | [ ] best-golf-simulator-for-home | best home golf simulator | golf retailers |
 | 12-18 | [ ] best-golf-hitting-mat | best golf hitting mat | golf retailers |
@@ -38,7 +38,7 @@ Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current
 - [x] golf-simulator-for-small-spaces (2026-11-29): what works under 9 ft ceilings and 10 ft widths
 - [x] golf-simulator-left-and-right-handed (2026-11-29): center vs offset hitting position, width needed
 - [x] golf-simulator-flooring (2026-11-29): subfloor, foam, turf thickness
-- [ ] golf-simulator-lighting: lux, glare on screen, camera-based monitor needs
+- [x] golf-simulator-lighting (2026-12-05): lux, glare on screen, camera-based monitor needs
 - [ ] golf-simulator-soundproofing: impact noise, neighbors, apartments
 - [ ] golf-simulator-for-apartments: noise, floor load, lease issues
 - [ ] outdoor-golf-simulator: patio/backyard setups, weather, sun on screen
@@ -79,7 +79,7 @@ Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current
 - [x] golf-simulator-projector-throw (2026-12-04): throw ratio, distance, keystone, ceiling vs floor mount (tool)
 - [x] short-throw-vs-standard-projector-golf (2026-12-08)
 - [x] golf-simulator-projector-lumens (2026-12-11): brightness by room light
-- [ ] golf-simulator-projector-resolution: 1080p vs 4K for sims, input lag
+- [x] golf-simulator-projector-resolution (2026-12-07): 1080p vs 4K for sims, input lag
 - [x] golf-simulator-projector-mount (2026-12-02): height, offset, ball-strike safety
 - [x] golf-impact-screen-size-guide (2026-11-29): 16:9 vs 4:3 vs 5:4, sizes vs room
 - [ ] impact-screen-materials: layers, noise, bounce-back, durability
@@ -97,7 +97,7 @@ Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current
 - [x] golf-simulator-projector-throw-calculator (2026-11-30) (sim-setup): throw distance, image size, mount height
 - [ ] ceiling-height-calculator-golf-swing (golf-simulators)
 - [x] golf-simulator-cost-calculator (2026-11-30) (golf-simulators): package builder with component prices (dated)
-- [~] launch-monitor-comparison-table (launch-monitors) (first step live 2026-11-30: /launch-monitors/launch-monitor-price-comparison/, 14 models price + 3-year plan; extend to 30+ with specs): sortable specs database of 30+ models (price, tech, spin measured/calculated, space, subscription, GSPro support, manufacturer accuracy claim with source); extends the space chart. PRIORITY: build right after the projector throw calculator
+- [x] launch-monitor-comparison-table (2026-12-03) (launch-monitors): /launch-monitors/launch-monitor-comparison-table/, 30 models filterable by price, technology, position, GSPro; spin conditions, plan, accuracy claim with sources (CC BY 4.0, Dataset schema). Extends the price comparison (14 models) and space chart (23)
 - [ ] which-launch-monitor-quiz (launch-monitors): room + budget + needs -> 3 spec-based matches
 - [x] launch-monitor-space-chart (2026-11-29) (launch-monitors): distance behind/beside ball by model
 - [ ] golf-simulator-software-cost-table (golf-simulators): yearly fees by software and monitor
@@ -110,9 +110,9 @@ Spec-based "best for" picks with "Buy if / Skip if", a spec box per pick and a p
 - [ ] best-golf-simulator-for-home
 - [ ] best-golf-simulator-under-5000
 - [ ] best-golf-simulator-under-10000
-- [ ] best-golf-simulator-package
+- [x] best-golf-simulator-package (2026-12-09)
 - [ ] best-garage-golf-simulator
-- [ ] best-launch-monitor-for-home-simulator
+- [x] best-launch-monitor-for-home-simulator (2026-12-06)
 - [ ] best-launch-monitor-under-1000
 - [ ] best-launch-monitor-under-2000
 - [ ] best-radar-launch-monitor
@@ -132,17 +132,17 @@ Spec-based "best for" picks with "Buy if / Skip if", a spec box per pick and a p
 
 ## Phase 3: comparisons and model pages (pulled forward 2026-11-29 after the SEO/GEO benchmark: 3 of the 7 weekly articles come from this list, from the Dec 4 queue)
 Spec profiles only: manufacturer specs, space needs, 3-year cost, measured vs calculated metrics, compatible software, owner reports linked (Reddit/forums), optional credited third-party YouTube embed. Stated as desk research.
-- [ ] garmin-r10-vs-rapsodo-mlm2pro
+- [x] garmin-r10-vs-rapsodo-mlm2pro (2026-12-04)
 - [ ] skytrak-plus-vs-garmin-r10
 - [ ] skytrak-plus-vs-bushnell-launch-pro
-- [ ] garmin-r50-vs-skytrak-plus
+- [x] garmin-r50-vs-skytrak-plus (2026-12-10): covers SkyTrak+ (discontinued) and its ST MAX successor
 - [ ] foresight-gc3-vs-bushnell-launch-pro
 - [ ] uneekor-eye-mini-vs-foresight-gc3
 - [ ] trackman-vs-foresight-for-home
 - [ ] rapsodo-mlm2pro-vs-mevo-plus
 - [ ] flightscope-mevo-plus-vs-garmin-r10
 - [ ] square-golf-vs-garmin-r10
-- [ ] gspro-vs-e6-connect
+- [x] gspro-vs-e6-connect (2026-12-08)
 - [ ] awesome-golf-vs-e6-connect
 - [ ] carls-place-vs-shop-indoor-golf-packages
 - [ ] benq-vs-optoma-short-throw-golf

@@ -40,8 +40,9 @@ Log every prospect and send in `docs/outreach.csv`.
 
 ## Linkable assets (update as they go live)
 - /golf-simulators/golf-simulator-room-size-calculator/ (live 2026-11-28): fit check for ceiling, width and depth by golfer height, handedness and launch monitor
-- /sim-setup/golf-simulator-projector-throw-calculator/ (planned)
+- /sim-setup/golf-simulator-projector-throw-calculator/ (live)
 - /launch-monitors/launch-monitor-space-chart/ (live)
+- /launch-monitors/launch-monitor-comparison-table/ (live 2026-12-03): 30 launch monitors filterable by price, radar/camera, position and GSPro support, with spin conditions, plans and manufacturer accuracy claims, every row sourced, CC BY 4.0 (pitch to golf blogs' buying guides and forum FAQ threads)
 
 ## Template A: resource suggestion (blog with a golf simulator setup article)
 Subject: A room-size calculator for your golf simulator guide

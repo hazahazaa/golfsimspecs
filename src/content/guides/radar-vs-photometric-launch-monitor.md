@@ -97,7 +97,7 @@ A radar launch monitor sits **6 to 9.5 ft behind the ball** and reads the Dopple
 
 Each maker sets its own distance. Garmin's manual puts the R10 6 to 8 ft (1.8–2.4 m) behind the tee. FlightScope asks for 7 to 9 ft for the Mevo+, and Trackman lists about 7 ft as optimal for the Trackman 4, with 6 ft minimum and 9 ft 6 in maximum. Trackman also notes that cutting the space behind the ball can make readings less consistent, especially on fast shots.
 
-Indoors, the net or screen stops the ball within about 10 to 13 ft, so radar sees only the first part of the flight. Some numbers are then calculated rather than read. Garmin's own R10 launch release described its dispersion chart as based on **estimated** ball flight, and retailer PlayBetter says the R10 calculates many metrics that the camera-based R50 measures directly.
+Indoors, the net or screen stops the ball within about 10 to 13 ft, so radar sees only the first part of the flight. Some numbers are then calculated rather than read; our [indoor vs outdoor launch monitor guide](/launch-monitors/launch-monitor-indoor-vs-outdoor/) shows how much flight each unit needs in each setting. Garmin's own R10 launch release described its dispersion chart as based on **estimated** ball flight, and retailer PlayBetter says the R10 calculates many metrics that the camera-based R50 measures directly.
 
 ## How does a photometric launch monitor work?
 
@@ -124,7 +124,7 @@ Indoors, the main trade-offs are **depth, spin and who measures what**. Camera u
 | Interference the maker names | Fans, lights, AC, screens in front of it (Mevo+) | Unit must stay level with the ball (R50, Launch Pro) |
 | Price examples seen Nov 2026 | R10 MSRP $599.99 (2021 launch); Mevo+ $1,099 sale ($2,299 regular) | Launch Pro $2,495; GC3 from $3,999; R50 $4,999.99 |
 
-Prices are listed prices seen in November 2026 during sales and change often. We compared manuals and product pages, not units on a mat; [how we research](/how-we-research/) explains the method. For the exact distances by model, see our [launch monitor space requirements table](/launch-monitors/launch-monitor-space-requirements/), or sort all 23 models by technology and placement in our [launch monitor space chart](/launch-monitors/launch-monitor-space-chart/).
+Prices are listed prices seen in November 2026 during sales and change often. We compared manuals and product pages, not units on a mat; [how we research](/how-we-research/) explains the method. For the exact distances by model, see our [launch monitor space requirements table](/launch-monitors/launch-monitor-space-requirements/), or sort all 23 models by technology and placement in our [launch monitor space chart](/launch-monitors/launch-monitor-space-chart/). To filter 30 models by price, spin conditions and GSPro support, use our [launch monitor comparison table](/launch-monitors/launch-monitor-comparison-table/).
 
 :::warn[Budget for the balls and the plan]
 A cheap radar unit can cost more than you think indoors. FlightScope says accurate Mevo+ spin indoors needs metallic dots or Titleist RCT balls. Rapsodo's manual says measured spin on the MLM2PRO needs Callaway RPT Chrome Soft X balls and a Premium Membership. Price both before comparing sticker prices. For how makers word their accuracy claims, read our [launch monitor accuracy explainer](/launch-monitors/launch-monitor-accuracy-explained/).

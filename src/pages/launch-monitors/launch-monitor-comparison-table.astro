@@ -1,0 +1,297 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import ShareWidget from '../../components/ShareWidget.astro';
+import { EDITORIAL } from '../../data/site';
+import Mark from '../../components/Mark.astro';
+import { articleSchema, breadcrumbSchema, faqSchema, abs } from '../../lib/schema';
+import { unsplash } from '../../lib/img';
+import { liveGuides, guideUrl } from '../../lib/content';
+
+const IMG = { id: '1575721087345-4cd6f2a157ca', alt: 'Person holding a golf club, about to swing at a ball on the grass' };
+const hero = unsplash(IMG.id, 1200, 675);
+
+const path = '/launch-monitors/launch-monitor-comparison-table/';
+const h1 = 'Launch Monitor Comparison Table: 30 Models by Price, Technology, Spin, Placement, Plan and GSPro Support';
+const title = 'Launch Monitor Comparison Table: 30 Models (2026)';
+const description =
+  '30 launch monitors from $279.99 to $14,995 compared on price, radar or camera, how spin is measured, placement, plan and GSPro support. Filter, sort, sourced.';
+const published = new Date('2026-12-03');
+const updated = new Date('2026-12-03');
+const crumbs = [
+  { name: 'Launch Monitors', href: '/launch-monitors/' },
+  { name: 'Launch monitor comparison table', href: path },
+];
+
+// Related guides render only once live, so this page never links a queued article.
+const RELATED = ['best-launch-monitor-for-home-simulator', 'launch-monitor-under-1000', 'radar-vs-photometric-launch-monitor', 'launch-monitor-measured-vs-calculated-data', 'launch-monitor-accuracy-explained', 'launch-monitor-subscription-costs'];
+const live = await liveGuides();
+const related = RELATED.map((s) => live.find((g) => g.id === s)).filter(Boolean) as typeof live;
+
+type Tech = 'Radar' | 'Camera' | 'Hybrid' | 'Not confirmed';
+type Place = 'Behind' | 'Beside' | 'Overhead' | 'Not published';
+type GS = 'yes' | 'cond' | 'no';
+interface Src { label: string; url: string }
+interface Row {
+  model: string;
+  price: number | null; // listed price seen Dec 2026 (USD)
+  priceNote: string;
+  tech: Tech;
+  techNote: string;
+  spin: string;
+  place: Place;
+  placeNote: string;
+  plan: string;
+  gspro: GS;
+  gsNote: string;
+  claim: string;
+  src: Src[];
+}
+
+const S = {
+  sig: { label: 'Shop Indoor Golf placement table', url: 'https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576' },
+  gspro: { label: 'GSPro supported list', url: 'https://gsprogolf.com/' },
+  vc: { label: 'Voice Caddie compare page', url: 'https://voicecaddie.com/pages/compare-launch-monitors' },
+  mgs: { label: 'MyGolfSpy 2024 comparisons', url: 'https://mygolfspy.com/news-opinion/launch-monitor-myths-debunked/' },
+  skyplans: { label: 'SkyTrak membership', url: 'https://www.skytrakgolf.com/membership' },
+  unq: { label: 'Uneekor help: unmarked balls', url: 'https://uneekor.com/en-hr/help-center/general-product-information/does-the-launch-monitor-work-with-unmarked-golf-balls' },
+  igo: { label: 'Indoor Golf Outlet: ceiling heights', url: 'https://indoorgolfoutlet.com/blogs/main/ceiling-height-for-golf-simulator-dimensions' },
+};
+const NP = 'Not published on pages we read';
+
+// Compiled 2026-12-03 from the sources in each row. Desk research, no hands-on testing.
+const ROWS: Row[] = [
+  { model: 'Swing Caddie SC200 Plus', price: 279.99, priceNote: 'listed', tech: 'Radar', techNote: 'Doppler radar', spin: 'No spin listed', place: 'Not published', placeNote: NP, plan: 'No app listed', gspro: 'no', gsNote: 'No sim support (maker)', claim: NP, src: [S.vc] },
+  { model: 'Voice Caddie SC300i', price: 399.99, priceNote: 'listed', tech: 'Radar', techNote: 'Doppler radar', spin: 'Spin rate, shown in app', place: 'Not published', placeNote: NP, plan: 'MySwingCaddie app; plan not stated', gspro: 'no', gsNote: 'No E6 or 3D sim (maker)', claim: NP, src: [S.vc] },
+  { model: 'Garmin Approach R10', price: 499.99, priceNote: 'Academy', tech: 'Radar', techNote: 'Radar', spin: 'Any ball; Garmin says RCT balls make spin up to 30x more accurate', place: 'Behind', placeNote: '6–8 ft (1.8–2.4 m) behind the tee', plan: 'Garmin Golf $99.99/yr, optional', gspro: 'yes', gsNote: 'Supported', claim: 'RCT spin claim only (Garmin)', src: [{ label: 'Academy listing', url: 'https://www.academy.com/p/garmin-approach-r10-portable-golf-launch-monitor' }, { label: 'Garmin R10 manual', url: 'https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf' }, { label: 'Garmin blog: RCT', url: 'https://www.garmin.com/en-AU/blog/?p=2674' }, S.gspro] },
+  { model: 'Blue Tees Rainmaker', price: 499.99, priceNote: 'sale ($599.99 reg.)', tech: 'Radar', techNote: 'Doppler radar (maker also says phased array)', spin: 'Measured; standard balls work, RCT recommended indoors', place: 'Behind', placeNote: '5 ft (1.5 m) behind; 10 ft min to net', plan: '12 months of app included, then $79/yr', gspro: 'yes', gsNote: 'Via LAUNCH app (Windows)', claim: NP, src: [{ label: 'Blue Tees Rainmaker', url: 'https://blueteesgolf.com/products/rainmaker' }, S.gspro] },
+  { model: 'Rapsodo MLM2PRO', price: 549.99, priceNote: 'sale ($699.99 reg.)', tech: 'Hybrid', techNote: 'Radar + 2 cameras', spin: 'Measured only with RPT balls and Premium', place: 'Behind', placeNote: '6.5–8.5 ft (2.0–2.6 m) behind the ball', plan: 'Premium $199.99/yr; 45-day trial', gspro: 'cond', gsNote: 'Needs Rapsodo Premium', claim: 'None; MyGolfSpy indoor carry within about 2%', src: [{ label: 'Rapsodo store', url: 'https://rapsodo.com/collections/all' }, { label: 'Rapsodo Premium', url: 'https://rapsodo.com/pages/golf-subscriptions' }, { label: 'Rapsodo FAQ', url: 'https://www.rapsodo.com/faq' }, S.gspro, S.mgs] },
+  { model: 'Swing Caddie SC4 Pro', price: 599.99, priceNote: 'base MSRP', tech: 'Radar', techNote: '3 Doppler radars', spin: 'Spin rate and back spin; axis and side spin in app', place: 'Behind', placeNote: 'Distance not stated', plan: 'Home Golf app: 1-year free trial promo', gspro: 'no', gsNote: 'Not listed; E6 supported (not Android)', claim: NP, src: [S.vc, S.gspro] },
+  { model: 'Square Golf', price: 699.99, priceNote: 'retailers', tech: 'Camera', techNote: 'Camera', spin: 'Measured; dotted balls for best spin', place: 'Beside', placeNote: '16.53 in (0.42 m) beside', plan: 'No annual fee; 1,000 course tokens', gspro: 'yes', gsNote: 'Listed as "Square (Home)"', claim: NP, src: [{ label: 'PlayBetter listing', url: 'https://www.playbetter.com/products/square-golf-simulator-launch-monitor' }, { label: 'Rain or Shine Golf', url: 'https://rainorshinegolf.com/products/square-golf-launch-monitor' }, S.sig, S.gspro] },
+  { model: 'Rapsodo MLM2XPRO', price: 899.99, priceNote: 'listed', tech: 'Hybrid', techNote: 'Radar + 2 cameras', spin: 'Spin and axis with RPT balls (MyGolfSpy)', place: 'Behind', placeNote: 'Distance not confirmed', plan: 'Core $199.99/yr (MyGolfSpy)', gspro: 'no', gsNote: 'Not named on GSPro list', claim: NP, src: [{ label: 'Rapsodo store', url: 'https://rapsodo.com/collections/all' }, { label: 'MyGolfSpy: MLM2X Pro', url: 'https://mygolfspy.com/news-opinion/the-new-rapsodo-mlm2x-pro-launch-monitor-isnt-perfect-but-at-899-it-doesnt-have-to-be/' }, S.gspro] },
+  { model: 'FlightScope Mevo+', price: 1099, priceNote: 'sale ($2,299 reg.)', tech: 'Radar', techNote: 'Radar with built-in camera (Fusion Tracking)', spin: 'Measured; metallic dots or RCT for indoor spin', place: 'Behind', placeNote: '7–9 ft (2.1–2.7 m) behind the tee', plan: 'No fee for data; 12 E6 courses included', gspro: 'yes', gsNote: 'Supported', claim: 'Marketing only, no figures', src: [{ label: 'FlightScope Mevo+', url: 'https://flightscope.com/products/mevo-plus' }, S.gspro] },
+  { model: 'FlightScope Mevo Gen2', price: 1149, priceNote: 'sale ($1,299 reg.)', tech: 'Radar', techNote: 'Radar', spin: 'Stickers or RCT balls in limited-flight setups', place: 'Behind', placeNote: '7–9 ft (2.1–2.7 m) behind', plan: 'No recurring fees (maker)', gspro: 'yes', gsNote: 'Supported', claim: NP, src: [{ label: 'FlightScope Mevo Gen2', url: 'https://flightscope.com/products/mevo-gen2' }, S.gspro] },
+  { model: 'Square Golf Omni', price: 1599, priceNote: 'back order', tech: 'Camera', techNote: '4 cameras (retailer)', spin: 'Measured; no marked balls', place: 'Beside', placeNote: 'About 14–20 in beside', plan: 'No subscription; 1,000 credits', gspro: 'yes', gsNote: 'Supported; E6 and Awesome Golf too (retailer)', claim: 'Marketing only, no figures', src: [{ label: 'Shop Indoor Golf: Omni', url: 'https://shopindoorgolf.com/products/square-omni-launch-monitor' }, S.gspro] },
+  { model: 'SkyTrak ST MAX', price: 1695, priceNote: 'retailer sale ($2,995 reg.)', tech: 'Hybrid', techNote: 'Camera + Doppler radar', spin: 'Measured; no marked balls or stickers (retailer)', place: 'Beside', placeNote: 'About 12 in (0.3 m) beside', plan: 'Essential $99.99/yr; course play from $299.99', gspro: 'no', gsNote: 'Not on GSPro list; E6 via SkyTrak', claim: '±1% ball speed and back spin (retailer, vendor claim)', src: [{ label: 'Shop Indoor Golf: ST MAX', url: 'https://shopindoorgolf.com/products/skytrak-plus' }, S.skyplans, S.gspro] },
+  { model: 'SkyTrak+ (discontinued)', price: 1995, priceNote: 'last sale price; sold out', tech: 'Hybrid', techNote: 'Camera + dual Doppler radar', spin: 'Back spin and side spin listed', place: 'Beside', placeNote: 'About 12 in beside (retailer)', plan: '14-day trial; plans as ST MAX', gspro: 'no', gsNote: 'Not on GSPro list', claim: NP, src: [{ label: 'SkyTrak+ page', url: 'https://skytrakgolf.com/products/skytrak-plus-launch-monitor?country=US' }, S.sig, S.gspro] },
+  { model: 'Uneekor EYE MINI', price: 1999, priceNote: 'listed ($4,500 struck)', tech: 'Camera', techNote: '2 infrared cameras', spin: 'Measured from dimples; no marked balls', place: 'Beside', placeNote: '15.75 in (0.4 m) beside (retailer)', plan: 'Software package required, from $199/yr (Pro)', gspro: 'cond', gsNote: 'Needs Uneekor Pro package', claim: NP, src: [{ label: 'Uneekor EYE MINI', url: 'https://uneekor.com/en-us/products/eye-mini-standalone' }, S.sig, S.gspro] },
+  { model: 'Bushnell Launch Pro', price: 2495, priceNote: 'listed ($2,999.99); end of life at a retailer', tech: 'Camera', techNote: '3 cameras + infrared', spin: 'Measured; club markers for club data', place: 'Beside', placeNote: 'About 2 ft beside, level with the ball (retailer)', plan: 'Silver $199/yr; Gold $599/yr', gspro: 'cond', gsNote: 'Needs Gold membership', claim: 'None; MyGolfSpy indoor carry within 1%', src: [{ label: 'Bushnell Launch Pro', url: 'https://www.bushnellgolf.com/launch-monitors/launch-pro' }, { label: 'Shop Indoor Golf: end of life', url: 'https://shopindoorgolf.com/products/bushnell-launch-pro-sig10-golf-simulator-package' }, S.gspro, S.mgs] },
+  { model: 'Full Swing KIT', price: 3999, priceNote: 'retailer sale ($4,999)', tech: 'Radar', techNote: 'Doppler radar + 1080p camera', spin: 'Measured; no marked balls or stickers', place: 'Behind', placeNote: '8–10 ft (2.4–3.0 m) behind indoors', plan: 'Not required; Premium app $99/yr optional', gspro: 'yes', gsNote: 'Supported (Windows)', claim: 'Average within 0.31% ball speed, 0.27% carry, 0.47% spin vs Trackman 4 (maker data via retailer)', src: [{ label: 'Shop Indoor Golf: Full Swing KIT', url: 'https://shopindoorgolf.com/products/full-swing-kit' }, S.gspro] },
+  { model: 'Foresight GC3', price: 3999, priceNote: 'listed', tech: 'Camera', techNote: '3 high-speed cameras', spin: 'Measured (total and side spin)', place: 'Beside', placeNote: 'About 2 ft beside (retailer)', plan: 'First year Foresight+ Silver included; renewal price not published', gspro: 'cond', gsNote: 'Needs FSX 2020 or FSX Play', claim: 'Marketing only, no figures', src: [{ label: 'Foresight GC3', url: 'https://www.foresightsports.com/products/gc3s' }, S.sig, S.gspro] },
+  { model: 'SkyTrak ST PRO', price: 4995, priceNote: 'listed', tech: 'Hybrid', techNote: '3 cameras + Doppler radar', spin: 'Measured; no club stickers', place: 'Not published', placeNote: NP, plan: 'Membership needed for courses; price not stated', gspro: 'no', gsNote: 'Not on GSPro list', claim: 'Marketing only, no figures', src: [{ label: 'SkyTrak ST PRO', url: 'https://www.skytrakgolf.com/pages/skytrak-st-pro' }, S.gspro] },
+  { model: 'Garmin Approach R50', price: 4999.99, priceNote: 'suggested retail', tech: 'Camera', techNote: '3 high-speed cameras, 10 in screen', spin: 'Measured; club stickers for club data', place: 'Beside', placeNote: 'About 1.5 ft (0.5 m) beside, facing the tee', plan: 'Garmin Golf $99.99/yr for course play', gspro: 'yes', gsNote: 'Supported', claim: 'None; MyGolfSpy carry within about 2.5%', src: [{ label: 'Garmin R50 announcement', url: 'https://www.garmin.com/en-US/newsroom/press-release/outdoor/meet-the-garmin-approach-r50-the-only-portable-golf-launch-monitor-with-a-built-in-simulator/' }, { label: 'Garmin R50 manual', url: 'https://www.kinetic.com.ph/cdn/shop/files/Approach_R50_OM_EN-US.pdf' }, S.gspro, S.mgs] },
+  { model: 'FlightScope X3C', price: 11995, priceNote: 'sale ($14,995 reg.)', tech: 'Radar', techNote: '3D Doppler radar + image processing', spin: 'Measured; RCT ball or one sticker for indoor spin', place: 'Behind', placeNote: '8–10 ft (2.4–3.0 m) behind the tee', plan: 'No subscription; 12 E6 courses included', gspro: 'cond', gsNote: 'X3 on GSPro list; FlightScope limits third-party software to approved integrators', claim: 'Marketing only, no figures', src: [{ label: 'FlightScope X3C', url: 'https://flightscope.com/products/flightscope-x3c' }, S.gspro] },
+  { model: 'Trackman 4', price: null, priceNote: 'not listed on pages we read', tech: 'Radar', techNote: 'Dual radar', spin: 'Measured; no marked balls (retailer)', place: 'Behind', placeNote: '7 ft optimal; 6 ft min, 9 ft 6 in max', plan: 'Home $700/yr after year one (retailer)', gspro: 'no', gsNote: 'Not on GSPro list', claim: NP, src: [{ label: 'Trackman support: TM4 room', url: 'https://support.trackmangolf.com/hc/en-us/articles/5089892716699-TM4-Simulator-Room-Dimension-Requirements' }, { label: 'Shop Indoor Golf: iO package (software prices)', url: 'https://shopindoorgolf.com/products/trackman-io-sig10-golf-simulator-package' }, S.gspro] },
+  { model: 'Trackman iO', price: null, priceNote: 'sold in packages from $17,099.99', tech: 'Camera', techNote: 'Overhead infrared cameras (Trackman blog)', spin: NP, place: 'Overhead', placeNote: 'About 3 ft 3 in–3 ft 5 in in front of the tee (retailer)', plan: 'First year included; Home $700/yr after (retailer)', gspro: 'no', gsNote: 'Not on GSPro list', claim: NP, src: [{ label: 'Trackman support: iO heights', url: 'https://support.trackmangolf.com/hc/en-us/articles/28295197338267' }, { label: 'Trackman: 2026 build guide', url: 'https://www.trackman.com/blog/how-to-build-a-golf-simulator-in-2026-complete-setup-guide' }, { label: 'Shop Indoor Golf: iO package', url: 'https://shopindoorgolf.com/products/trackman-io-sig10-golf-simulator-package' }, S.gspro] },
+  { model: 'Foresight GCQuad / QuadMAX', price: null, priceNote: 'not listed on pages we read', tech: 'Camera', techNote: 'Cameras', spin: NP, place: 'Beside', placeNote: '22 in (0.56 m) beside (retailer)', plan: NP, gspro: 'cond', gsNote: 'Needs FSX 2020 or FSX Play', claim: NP, src: [S.sig, S.gspro] },
+  { model: 'Foresight GCHawk', price: null, priceNote: 'not listed on pages we read', tech: 'Camera', techNote: 'Overhead cameras', spin: NP, place: 'Overhead', placeNote: '4 ft (1.2 m) in front of the tee (retailer)', plan: NP, gspro: 'cond', gsNote: 'Needs FSX 2020 or FSX Play', claim: NP, src: [S.sig, S.gspro] },
+  { model: 'Foresight Falcon', price: null, priceNote: 'not listed on pages we read', tech: 'Camera', techNote: 'Overhead cameras', spin: NP, place: 'Overhead', placeNote: 'Ceiling 9 ft 6 in–10 ft 6 in (retailer)', plan: NP, gspro: 'yes', gsNote: 'Supported', claim: NP, src: [S.igo, S.gspro] },
+  { model: 'Uneekor QED', price: null, priceNote: 'not listed on pages we read', tech: 'Camera', techNote: 'Cameras', spin: 'Marked balls required', place: 'Behind', placeNote: '3.5 ft (1.07 m) from the tee (retailer)', plan: NP, gspro: 'cond', gsNote: 'Needs Uneekor Pro package', claim: NP, src: [S.unq, S.sig, S.gspro] },
+  { model: 'Uneekor EYE XO', price: null, priceNote: 'not listed on pages we read', tech: 'Camera', techNote: 'Overhead cameras', spin: 'Any white ball', place: 'Overhead', placeNote: '3.5 ft (1.07 m) in front of the tee (retailer)', plan: NP, gspro: 'cond', gsNote: 'Needs Uneekor Pro package', claim: NP, src: [S.unq, S.sig, S.gspro] },
+  { model: 'Uneekor EYE XO2', price: null, priceNote: 'not listed on pages we read', tech: 'Camera', techNote: 'Overhead cameras', spin: 'Any white ball; club stickers for full club data', place: 'Overhead', placeNote: '3.5 ft (1.07 m) in front of the tee (retailer)', plan: NP, gspro: 'cond', gsNote: 'Needs Uneekor Pro package', claim: NP, src: [S.unq, S.sig, S.gspro] },
+  { model: 'ProTee VX', price: null, priceNote: 'not listed on pages we read', tech: 'Not confirmed', techNote: 'Overhead unit', spin: NP, place: 'Overhead', placeNote: '3.5 ft (1.07 m) in front of the tee (retailer)', plan: NP, gspro: 'yes', gsNote: 'Supported', claim: NP, src: [S.sig, S.igo, S.gspro] },
+  { model: 'TruGolf APOGEE', price: null, priceNote: 'not listed on pages we read', tech: 'Not confirmed', techNote: 'Overhead unit', spin: NP, place: 'Overhead', placeNote: '21–25 in in front of the tee (retailer)', plan: 'E6 Connect Home one-time license, $1,000 (TruGolf)', gspro: 'no', gsNote: 'Not on GSPro list', claim: NP, src: [S.sig, { label: 'TruGolf: E6 Connect Home', url: 'https://shop.trugolf.com/products/e6-connect-home' }, S.gspro] },
+];
+
+const count = ROWS.length;
+const priced = ROWS.filter((r) => r.price !== null);
+const nGs = ROWS.filter((r) => r.gspro !== 'no').length;
+const nBeside = ROWS.filter((r) => r.place === 'Beside').length;
+const money = (v: number) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 });
+const GS_LABEL: Record<GS, string> = { yes: 'Yes', cond: 'Yes, with condition', no: 'No' };
+
+const faqs = [
+  {
+    q: 'Which launch monitors work with GSPro?',
+    a: `${nGs} of the ${count} models in this table appear on GSPro's officially supported list, read in December 2026, including the Garmin R10 and R50, Rapsodo MLM2Pro, FlightScope Mevo+, Square Golf, Foresight GC3, Bushnell Launch Pro, Uneekor EYE MINI and Full Swing KIT. Several need a brand plan first: Rapsodo Premium, Bushnell Gold, Uneekor Pro or Foresight FSX. SkyTrak and Trackman are not on the list.`,
+  },
+  {
+    q: 'Which launch monitors measure spin without special balls?',
+    a: 'Camera units that read the ball at impact mostly do: Square Golf Omni, SkyTrak ST MAX and Uneekor EYE MINI list no marked-ball rule, and the Garmin R50 reads any ball. Several radar units add conditions indoors: FlightScope asks for metallic dots or RCT balls, Rapsodo needs RPT balls plus Premium, and Garmin says RCT balls improve R10 spin.',
+  },
+  {
+    q: 'Are launch monitor accuracy claims reliable?',
+    a: 'Treat them as the maker\'s own figures. Most pages we read give no numbers at all, only phrases like "tour-level accuracy." Full Swing publishes average differences against a Trackman 4, and a retailer lists ±1% for the SkyTrak ST MAX. MyGolfSpy\'s 2024 comparisons, against a Foresight GC4 indoors, are the independent figures we include.',
+  },
+  {
+    q: 'Can I use this table on my site?',
+    a: 'Yes. The table is published under a Creative Commons Attribution 4.0 license: quote it, chart it or embed it, and credit GolfSimSpecs with a link to this page. Check the sources column first, because prices and plans change often, and we date every price to the month we read it.',
+  },
+  {
+    q: 'Why are some prices missing?',
+    a: 'Because the maker or retailer pages we read did not list a standalone price. Trackman, Foresight\'s overhead units, Uneekor\'s overhead units, ProTee and TruGolf mostly sell through dealers or in packages, and we do not estimate prices. Where a unit is sold only in a package, the price note says so.',
+  },
+];
+
+const schema = [
+  articleSchema({ title, description, path, published, updated, section: 'Launch Monitors', image: hero }),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: h1,
+    description,
+    url: abs(path),
+    creator: { '@type': 'Organization', name: EDITORIAL.name },
+    dateModified: updated.toISOString().slice(0, 10),
+    license: 'https://creativecommons.org/licenses/by/4.0/',
+    isAccessibleForFree: true,
+    variableMeasured: ['Listed price (USD)', 'Technology', 'Spin measurement conditions', 'Placement', 'Subscription plan', 'GSPro support', 'Manufacturer accuracy claim'],
+  },
+];
+---
+<Base title={title} description={description} type="article" schema={schema} published={published.toISOString()} modified={updated.toISOString()} image={hero}>
+  <div class="wrap tracer">
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <a class="kicker" href="/launch-monitors/">Data</a>
+      <h1>{h1}</h1>
+      <p class="dek">{description}</p>
+      <div class="meta">
+        <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
+        <span>Updated <time datetime={updated.toISOString()}>December 3, 2026</time></span>
+        <a href="/how-we-research/">How we research</a>
+      </div>
+    </header>
+    <article class="prose" style="max-width: 1040px; margin-top: 28px">
+      <p><strong>Short answer:</strong> of the {count} launch monitors in this table, {priced.length} had a listed price we could read in December 2026, from <strong>$279.99</strong> (Swing Caddie SC200 Plus) to <strong>$14,995</strong> (FlightScope X3C regular). <strong>{nGs}</strong> are on GSPro's supported list, some only with a brand plan, and <strong>{nBeside}</strong> sit beside the ball, which saves room depth. Filter by technology, position, GSPro or budget, and click a column header to sort.</p>
+
+      <div class="lmct-filters">
+        <label>Search <input type="search" id="f-q" placeholder="Model or brand" /></label>
+        <label>Technology
+          <select id="f-tech"><option value="">All</option><option>Radar</option><option>Camera</option><option>Hybrid</option><option>Not confirmed</option></select>
+        </label>
+        <label>Position
+          <select id="f-place"><option value="">All</option><option>Behind</option><option>Beside</option><option>Overhead</option></select>
+        </label>
+        <label>Max price ($)
+          <input type="number" id="f-max" min="0" step="100" inputmode="numeric" placeholder="Any" />
+        </label>
+        <label class="chk"><input type="checkbox" id="f-gs" /> GSPro supported</label>
+        <p class="lmct-count" aria-live="polite"><span id="f-n">{count}</span> of {count} models shown</p>
+      </div>
+
+      <div class="table-wrap">
+        <table id="lmct">
+          <thead>
+            <tr>
+              <th><button type="button" data-k="0">Model</button></th>
+              <th><button type="button" data-k="1" data-num="1">Listed price</button></th>
+              <th><button type="button" data-k="2">Technology</button></th>
+              <th>Spin: measured and conditions</th>
+              <th><button type="button" data-k="4">Position</button></th>
+              <th>Brand plan</th>
+              <th><button type="button" data-k="6">GSPro</button></th>
+              <th>Accuracy claim</th>
+              <th>Sources</th>
+            </tr>
+          </thead>
+          <tbody>
+            {ROWS.map((r) => (
+              <tr data-tech={r.tech} data-place={r.place} data-gs={r.gspro} data-price={r.price ?? ''} data-name={r.model.toLowerCase()}>
+                <td data-v={r.model}><strong>{r.model}</strong></td>
+                <td data-v={r.price ?? 9999999}>{r.price === null ? <span class="na">Not listed</span> : money(r.price)} <small>({r.priceNote})</small></td>
+                <td data-v={r.tech}>{r.tech}<br /><small>{r.techNote}</small></td>
+                <td>{r.spin}</td>
+                <td data-v={r.place}>{r.place}<br /><small>{r.placeNote}</small></td>
+                <td>{r.plan}</td>
+                <td data-v={r.gspro === 'yes' ? 'a' : r.gspro === 'cond' ? 'b' : 'c'}>{GS_LABEL[r.gspro]}<br /><small>{r.gsNote}</small></td>
+                <td>{r.claim}</td>
+                <td class="src">{r.src.map((s, i) => (<>{i > 0 && ' · '}<a href={s.url} rel="nofollow noopener" target="_blank">{s.label}</a></>))}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Prices are listed prices seen on maker and retailer pages between November 30 and December 3, 2026, many of them holiday sales; check the current price before buying. "Not published on pages we read" means we found no figure; we don't estimate. Accuracy claims are the manufacturers' own unless marked MyGolfSpy. Desk research, no hands-on testing. Data: CC BY 4.0, credit GolfSimSpecs.</p>
+
+      <h2>What does the table show?</h2>
+      <p>The {count} models split into three placement types, and that choice decides your room more than any other spec. Radar units sit 5 to 10 ft behind the ball, camera units 12 to 24 in beside it, and overhead units hang from the ceiling just in front of the tee.</p>
+      <ul>
+        <li><strong>Spin conditions matter as much as spin.</strong> Several radar units only report reliable indoor spin with RCT balls, metallic dots or RPT balls plus a plan. Camera units mostly read plain balls. Why that is: <a href="/launch-monitors/launch-monitor-measured-vs-calculated-data/">measured vs calculated launch monitor data</a>.</li>
+        <li><strong>GSPro support often has a condition.</strong> Rapsodo needs Premium, Bushnell needs Gold, Uneekor needs a Pro package and Foresight needs FSX before GSPro connects. Compare the software side in our <a href="/golf-simulators/golf-simulator-software-guide/">golf simulator software guide</a>.</li>
+        <li><strong>Few makers publish accuracy numbers.</strong> Most pages say "tour-level accuracy" without figures. Full Swing is the exception, with averages against a Trackman 4. How to read any claim: <a href="/launch-monitors/launch-monitor-accuracy-explained/">launch monitor accuracy explained</a>.</li>
+        <li><strong>Plans change the real price.</strong> For three-year totals with each brand plan, see the <a href="/launch-monitors/launch-monitor-price-comparison/">launch monitor price comparison</a>; for room depth by model, the <a href="/launch-monitors/launch-monitor-space-chart/">launch monitor space chart</a>.</li>
+      </ul>
+
+      <h2>How we built this table</h2>
+      <p>We started from the 23 models in our space chart and the 14 in our price comparison, added every unit on GSPro's supported list that a maker or retailer page documented, and re-read each page between November 30 and December 3, 2026. Each row cites the pages used. We list a price only when a maker or retailer page showed it, and we copy accuracy claims as published. We left out units with almost no published specs, and we'll add rows as makers publish them. Spot an error or a newer figure? Email us and we'll update the row with its source.</p>
+
+      {related.length > 0 && (
+        <>
+          <h2>Related guides</h2>
+          <ul>
+            {related.map((g) => <li><a href={guideUrl(g)}>{g.data.h1}</a></li>)}
+          </ul>
+        </>
+      )}
+
+      <ShareWidget title="Launch monitor comparison table" kind="table" height={900} />
+
+      <section class="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </section>
+      <AuthorBox />
+    </article>
+  </div>
+  <style>
+    .lmct-filters { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: flex-end; margin: 22px 0 10px; padding: 14px; background: var(--mist); border: 1px solid var(--rule); border-radius: 12px; font-family: var(--ui); font-size: 14px; }
+    .lmct-filters label { display: flex; flex-direction: column; gap: 4px; font-weight: 600; color: var(--ink); }
+    .lmct-filters label.chk { flex-direction: row; align-items: center; gap: 8px; padding-bottom: 8px; }
+    .lmct-filters input[type=search], .lmct-filters input[type=number], .lmct-filters select { font: inherit; font-weight: 400; color: var(--text); background: var(--card); border: 1px solid var(--rule); border-radius: 8px; padding: 7px 9px; min-width: 130px; }
+    .lmct-filters input[type=number] { width: 120px; }
+    .lmct-count { margin: 0 0 8px auto; color: var(--text-3); font-size: 13px; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--rule); border-radius: 10px; max-width: 100%; margin: 8px 0; }
+    .prose .table-wrap table { display: table; margin: 0; min-width: 1240px; font-size: 0.86rem; }
+    .table-wrap th, .table-wrap td { vertical-align: top; padding: 9px 10px; }
+    .table-wrap td:nth-child(1) { min-width: 150px; }
+    .table-wrap td:nth-child(2) { min-width: 130px; }
+    .table-wrap td:nth-child(3), .table-wrap td:nth-child(5) { min-width: 140px; }
+    .table-wrap td:nth-child(4), .table-wrap td:nth-child(6), .table-wrap td:nth-child(7), .table-wrap td:nth-child(8) { min-width: 160px; }
+    .table-wrap td.src { min-width: 190px; font-size: 0.8rem; }
+    .table-wrap tbody tr:nth-child(even) { background: var(--zebra); }
+    .table-wrap th button { font: inherit; font-weight: 700; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; white-space: nowrap; }
+    .table-wrap th button::after { content: ' ↕'; color: var(--text-3); font-weight: 400; }
+    .table-wrap small, .table-wrap .na { color: var(--text-3); }
+    .prose p.note { font-family: var(--ui); font-size: 13px; color: var(--text-3); }
+    @media (max-width: 520px) { .lmct-filters label { flex: 1 1 140px; } .lmct-filters select, .lmct-filters input[type=search] { min-width: 0; width: 100%; } .lmct-count { margin-left: 0; } }
+  </style>
+  <script is:inline>
+    (function () {
+      var t = document.getElementById('lmct'); if (!t) return;
+      var body = t.tBodies[0], dir = {};
+      t.querySelectorAll('th button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var k = +b.getAttribute('data-k'), num = b.hasAttribute('data-num');
+          dir[k] = !dir[k];
+          var rows = Array.prototype.slice.call(body.rows);
+          rows.sort(function (a, c) {
+            var x = a.cells[k].getAttribute('data-v'), y = c.cells[k].getAttribute('data-v');
+            var r = num ? (+x - +y) : x.localeCompare(y);
+            return dir[k] ? r : -r;
+          });
+          rows.forEach(function (r) { body.appendChild(r); });
+        });
+      });
+      var q = document.getElementById('f-q'), tech = document.getElementById('f-tech'), place = document.getElementById('f-place'), max = document.getElementById('f-max'), gs = document.getElementById('f-gs'), n = document.getElementById('f-n');
+      function apply() {
+        var s = (q.value || '').toLowerCase().trim(), m = parseFloat(max.value), shown = 0;
+        Array.prototype.forEach.call(body.rows, function (r) {
+          var p = r.getAttribute('data-price'), ok = true;
+          if (s && r.getAttribute('data-name').indexOf(s) < 0) ok = false;
+          if (tech.value && r.getAttribute('data-tech') !== tech.value) ok = false;
+          if (place.value && r.getAttribute('data-place') !== place.value) ok = false;
+          if (gs.checked && r.getAttribute('data-gs') === 'no') ok = false;
+          if (!isNaN(m) && (p === '' || +p > m)) ok = false;
+          r.hidden = !ok; if (ok) shown++;
+        });
+        n.textContent = shown;
+      }
+      [q, tech, place, max].forEach(function (el) { el.addEventListener('input', apply); });
+      gs.addEventListener('change', apply);
+    })();
+  </script>
+</Base>
