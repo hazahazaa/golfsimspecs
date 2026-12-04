@@ -3,3 +3,4 @@
 2026-12-01 golf-simulator-pc-requirements
 2026-12-02 golf-simulator-projector-mount
 2026-12-03 launch-monitor-indoor-vs-outdoor
+2026-12-04 garmin-r10-vs-rapsodo-mlm2pro
