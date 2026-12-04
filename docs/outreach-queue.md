@@ -233,3 +233,49 @@ Either way, thanks for keeping the archive online.
 
 GolfSimSpecs Editors
 golfsimspecs.com
+
+---
+
+## 2026-12-04 (ready)
+
+Cloud run: no Chrome, Triumph inbox not readable (replies and SOS/HARO digests not checked). Cap 5 for golf today. Yesterday's wave 1 (Sand Trap form) and wave 3 (pr.builders, render3dquick follow-ups) are not marked sent in the CSV: the sender checks Triumph Sent first and skips anything already sent.
+
+Order: #1 in wave 1, #2 in wave 1 or 2, follow-ups in wave 3. If #3 and #4 turn out to be already sent, send the two alternates instead (still 5 max).
+
+### 1. guest, golfergeeks.com (CSV #31), to info@golfergeeks.com (their FAQ: contributor inquiries go to info@) — MX unchecked (no DNS tools in cloud)
+Subject: Guest article ideas for Golfer Geeks (home simulator setup)
+
+Hi Jamie,
+
+Your hitting mat guide already has a section on garages and small spaces, and Golfer Geeks has no article yet on setting up a home simulator. We would like to contribute one, free, written for your readers. Three ideas:
+
+1. How much ceiling height you really need, by golfer height (9 to 10 ft for most)
+2. The true 3-year cost of a launch monitor once the brand's subscription is added
+3. A garage simulator checklist: door track clearance, mat, net and room depth
+
+Original, sourced to manufacturer specs, 900 to 1,400 words, with one link back to our related data, for example:
+https://golfsimspecs.com/launch-monitors/launch-monitor-true-cost-study/
+
+Happy to send a full draft of whichever fits best.
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 2. resource (broken-link hook), thesandtrap.com (CSV #29): carried over from 2026-12-03 #4, same text, form https://thesandtrap.com/contact/ . Skip if already submitted or captcha/account.
+
+### 3. follow-up, pr.builders (CSV #6): carried over from 2026-12-03 #2 (same text, reply in the 2026-11-28 thread). Skip if a follow-up already exists.
+
+### 4. follow-up, render3dquick.com (CSV #8): carried over from 2026-12-03 #3 (same text, same thread). Skip if a follow-up already exists.
+
+### 5. follow-up, hometheaterhifi.com (CSV #16), to editorial@hometheaterhifi.com
+Reply in the existing Triumph thread sent 2026-11-29 (Subject: Re: <original subject>). Skip if a follow-up already exists.
+
+Hi, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### Alternates (only if #3 or #4 was already sent), same follow-up text, reply in the 2026-11-29 thread:
+- A. basementsandbeyond.com (CSV #7), questions@bandbdenver.com
+- B. greenprogolfsimulators.com (CSV #14), jeremiah@greenprogolfsimulators.com ("Hi Jeremiah, ...")
+
+Not today: repurposeatlas.com (CSV #9) follow-up only if Triumph shows the 11-29 email was finally delivered (it was in delayed delivery); if it bounced, mark dead. Any alternate not sent today moves to 2026-12-05.
