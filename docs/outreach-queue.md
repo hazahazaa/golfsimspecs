@@ -242,7 +242,7 @@ Cloud run: no Chrome, Triumph inbox not readable (replies and SOS/HARO digests n
 
 Order: #1 in wave 1, #2 in wave 1 or 2, follow-ups in wave 3. If #3 and #4 turn out to be already sent, send the two alternates instead (still 5 max).
 
-### 1. guest, golfergeeks.com (CSV #31), to info@golfergeeks.com (their FAQ: contributor inquiries go to info@) — MX unchecked (no DNS tools in cloud)
+### 1. guest, golfergeeks.com (CSV #31), to info@golfergeeks.com (SENT 14:50 UTC) (their FAQ: contributor inquiries go to info@) — MX unchecked (no DNS tools in cloud)
 Subject: Guest article ideas for Golfer Geeks (home simulator setup)
 
 Hi Jamie,
