@@ -279,3 +279,74 @@ GolfSimSpecs Editors
 - B. greenprogolfsimulators.com (CSV #14), jeremiah@greenprogolfsimulators.com ("Hi Jeremiah, ...")
 
 Not today: repurposeatlas.com (CSV #9) follow-up only if Triumph shows the 11-29 email was finally delivered (it was in delayed delivery); if it bounced, mark dead. Any alternate not sent today moves to 2026-12-05.
+
+## 2026-12-05 (ready)
+
+Cloud run: no Chrome, Triumph inbox not readable (replies and SOS/HARO digests not checked). Golf already used 3 of today's 5 (pr.builders, render3dquick, hometheaterhifi follow-ups, sent 10:34-11:47 UTC). So only 2 today: the two follow-ups due 12-05. Send them in wave 3. Skip any that already has a follow-up in its thread.
+
+### 1. follow-up, basementsandbeyond.com (CSV #7), to questions@bandbdenver.com
+Reply in the existing Triumph thread sent 2026-11-29 (Subject: Re: A ceiling height check for your golf simulator basement clients).
+
+Hi, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 2. follow-up, greenprogolfsimulators.com (CSV #14), to jeremiah@greenprogolfsimulators.com
+Reply in the existing Triumph thread sent 2026-11-29 (Subject: Re: A room-size calculator for your basement remodel example).
+
+Hi Jeremiah, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+Not today: repurposeatlas.com (CSV #9) follow-up only once Triumph shows the 11-29 email was delivered; if it bounced, mark dead.
+
+## 2026-12-06 (ready, prepared 2026-12-05; tomorrow's run adds nothing new unless a reply or journalist query comes first)
+
+Cap 5: two follow-ups due 12-06 (#18, #19), the guest pitch (#32), the resource form (#33), and the Sand Trap form retry (#29) if the site loads. If a reply or a journalist query needs an answer, drop the Sand Trap retry first, then #33.
+
+### 1. guest, wiscogolfaddict.com (CSV #32), to paul@wiscogolfaddict.com (published on https://wiscogolfaddict.com/wga_prof-svcs/) — MX unchecked (no DNS in cloud)
+Subject: Guest article ideas for your Indoor Golf section
+
+Hi Paul,
+
+Jon Holzbauer's custom simulator build makes a point most first-time builders miss: a 9 ft ceiling can stop working once you add a mat or drywall. Your Indoor Golf section covers launch monitors and mats, but nothing yet on planning the room itself. With Wisconsin winters, that is the question your readers face now. We would like to contribute one free article, three ideas:
+
+1. Ceiling height by golfer height, measured to the lowest joist or duct
+2. What a launch monitor really costs over 3 years once the subscription is added
+3. Garage sims: door track clearance and room depth before you buy
+
+Original, sourced to manufacturer specs, 900 to 1,400 words, one link to our related data, for example:
+https://golfsimspecs.com/launch-monitors/launch-monitor-true-cost-study/
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 2. resource (broken-link hook), rogueengineer.com (CSV #33), contact form https://rogueengineer.com/contact/ (Reason: "Report a plan error" or "Something else"; email field editors@golfsimspecs.com). Skip if captcha you can't pass or account needed.
+Subject: Two broken BenQ links in your golf simulator post
+
+Hi Jamison,
+
+Small heads-up on your Ultimate DIY Home Golf Simulator post: both BenQ LK936ST links (in the intro and the projector section) are wrapped in a Trend Micro email-scanner address (imsva91-ctp.trendmicro.com/wis/clicktime/...), and that address fails for readers. Linking straight to the benqurl.biz short links should fix it.
+
+Next to the BenQ calculator you mention, readers sizing a screen may also like our free throw calculator, which works across brands and shows the formula:
+https://golfsimspecs.com/sim-setup/golf-simulator-projector-throw-calculator/
+
+Either way, thanks for the detailed build.
+
+GolfSimSpecs Editors
+
+### 3. follow-up, thesmarthomehookup.com (CSV #18), to smarthomehookup@gmail.com
+Reply in the Triumph thread sent 2026-12-01 (Subject: Re: Garage door track clearance for your fold-up golf simulator).
+
+Hi, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 4. follow-up, projectorreviews.com (CSV #19), to philip@projectorreviews.com
+Reply in the Triumph thread sent 2026-12-01 (Subject: Re: Throw distance math for your golf simulator guide).
+
+Hi Phil, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 5. resource (broken-link hook), thesandtrap.com (CSV #29): retry of 2026-12-03 #4, same text, form https://thesandtrap.com/contact/ . Skip if the site still times out, or captcha/account.
