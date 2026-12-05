@@ -263,9 +263,9 @@ golfsimspecs.com
 
 ### 2. resource (broken-link hook), thesandtrap.com (CSV #29): carried over from 2026-12-03 #4, same text, form https://thesandtrap.com/contact/ . Skip if already submitted or captcha/account.
 
-### 3. follow-up, pr.builders (CSV #6): carried over from 2026-12-03 #2 (same text, reply in the 2026-11-28 thread). Skip if a follow-up already exists.
+### 3. follow-up, pr.builders (CSV #6): carried over from 2026-12-03 #2 (SENT 2026-12-05 11:06 UTC) (same text, reply in the 2026-11-28 thread). Skip if a follow-up already exists.
 
-### 4. follow-up, render3dquick.com (CSV #8): carried over from 2026-12-03 #3 (same text, same thread). Skip if a follow-up already exists.
+### 4. follow-up, render3dquick.com (CSV #8): carried over from 2026-12-03 #3 (SENT 2026-12-05 11:27 UTC) (same text, same thread). Skip if a follow-up already exists.
 
 ### 5. follow-up, hometheaterhifi.com (CSV #16), to editorial@hometheaterhifi.com
 Reply in the existing Triumph thread sent 2026-11-29 (Subject: Re: <original subject>). Skip if a follow-up already exists.
