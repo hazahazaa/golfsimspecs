@@ -284,14 +284,14 @@ Not today: repurposeatlas.com (CSV #9) follow-up only if Triumph shows the 11-29
 
 Cloud run: no Chrome, Triumph inbox not readable (replies and SOS/HARO digests not checked). Golf already used 3 of today's 5 (pr.builders, render3dquick, hometheaterhifi follow-ups, sent 10:34-11:47 UTC). So only 2 today: the two follow-ups due 12-05. Send them in wave 3. Skip any that already has a follow-up in its thread.
 
-### 1. follow-up, basementsandbeyond.com (CSV #7), to questions@bandbdenver.com
+### 1. follow-up, basementsandbeyond.com (CSV #7), to questions@bandbdenver.com (SENT 2026-12-06 08:13 UTC)
 Reply in the existing Triumph thread sent 2026-11-29 (Subject: Re: A ceiling height check for your golf simulator basement clients).
 
 Hi, just bumping this in case it got buried. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 2. follow-up, greenprogolfsimulators.com (CSV #14), to jeremiah@greenprogolfsimulators.com
+### 2. follow-up, greenprogolfsimulators.com (CSV #14), to jeremiah@greenprogolfsimulators.com (SENT 2026-12-06 08:32 UTC)
 Reply in the existing Triumph thread sent 2026-11-29 (Subject: Re: A room-size calculator for your basement remodel example).
 
 Hi Jeremiah, just bumping this in case it got buried. Thanks either way.
