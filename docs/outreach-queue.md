@@ -304,6 +304,8 @@ Not today: repurposeatlas.com (CSV #9) follow-up only once Triumph shows the 11-
 
 Cap 5: two follow-ups due 12-06 (#18, #19), the guest pitch (#32), the resource form (#33), and the Sand Trap form retry (#29) if the site loads. If a reply or a journalist query needs an answer, drop the Sand Trap retry first, then #33.
 
+UPDATE 2026-12-06 (daily run, ~12:40 UTC): the B&B and GreenPro follow-ups sent this morning (08:13 and 08:32 UTC) count against today's cap, so golf has 3 slots left today. Send only #3 and #4 (follow-ups) and #1 (WiscoGolfAddict guest pitch), in that order. #2 (Rogue Engineer form) and #5 (Sand Trap retry) move to 2026-12-07 (see below). Triumph not readable from the cloud: replies and SOS/HARO digests not checked today.
+
 ### 1. guest, wiscogolfaddict.com (CSV #32), to paul@wiscogolfaddict.com (published on https://wiscogolfaddict.com/wga_prof-svcs/) — MX unchecked (no DNS in cloud)
 Subject: Guest article ideas for your Indoor Golf section
 
@@ -350,3 +352,11 @@ Hi Phil, just bumping this in case it got buried. Thanks either way.
 GolfSimSpecs Editors
 
 ### 5. resource (broken-link hook), thesandtrap.com (CSV #29): retry of 2026-12-03 #4, same text, form https://thesandtrap.com/contact/ . Skip if the site still times out, or captcha/account.
+
+## 2026-12-07 (ready, prepared 2026-12-06)
+
+Cap 5. Replies and journalist queries come first if the sender sees any in Triumph; then in this order:
+1. follow-up, nationalclubgolfer.com (CSV #24), to p.miller@nationalclubgolfer.com, reply in the Triumph thread sent 2026-12-02. Text: "Hi, just bumping this in case it got buried. Thanks either way. / GolfSimSpecs Editors"
+2. resource form, rogueengineer.com (CSV #33): text = 2026-12-06 #2 above, unchanged.
+3. resource form retry, thesandtrap.com (CSV #29): text = 2026-12-03 #4, unchanged. Skip if the site still times out.
+Slots 4-5 free: no new guest blog or resource page qualified on 2026-12-06 (search results were venues, manufacturers, retailers, or competitor review sites such as NiftyGolf).
