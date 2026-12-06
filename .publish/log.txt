@@ -5,3 +5,4 @@
 2026-12-03 launch-monitor-indoor-vs-outdoor
 2026-12-04 garmin-r10-vs-rapsodo-mlm2pro
 2026-12-05 golf-simulator-lighting
+2026-12-06 best-launch-monitor-for-home-simulator
