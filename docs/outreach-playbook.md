@@ -1,5 +1,21 @@
 # Outreach playbook (GolfSimSpecs)
 
+
+## STRATEGY ADD-ON 2026-12-07b: FRESH CONTACTS + QUICK WINS (owner request 2026-12-07; OVERRIDES every older section of this playbook and the routine prompt where they differ)
+
+Owner feedback: the routines kept re-contacting the same people (follow-ups, carried-over items) and zero links are won so far. From now on:
+
+1. ONE FOLLOW-UP MAX, THEN DEAD. A contact gets at most 2 emails in its life: the first pitch and one follow-up (5 to 7 days later). After the follow-up, or after any "no", bounce or silence past the follow-up, the contact is DEAD forever: set status "dead" in docs/outreach.csv (rows already "followed_up", "no", "no_followup", "closed", "skip", "dropped" count as dead too) and add its domain to docs/outreach-donotcontact.txt. Never pitch a dead domain again, not even with another page, another person at the same site, or another angle.
+2. NEW PEOPLE FIRST. Of this site's daily emails, at least 4 of 5 (5 of 7 from 2026-12-13) go to domains never contacted before. Follow-ups: max 1 per day for this site; any follow-up that does not fit that day is cancelled (row -> "dead", reason "follow-up skipped, fresh-contact rule"), never carried over. Replies to humans who answered are outside this rule and always come first.
+3. NO CARRY-OVER LOOPS. A queued item not sent within 2 days of its "## <date> (ready)" heading is removed from the queue and its row set to "expired_unsent" (it may be re-queued once, later, if still relevant). Never list the same item in two daily queues in a row.
+4. DEDUPE BEFORE QUEUING. Before writing any email: `grep -i "<domain>" docs/outreach.csv docs/outreach-queue.md docs/outreach-donotcontact.txt` must return nothing (shared hosts like sites.google.com, substack or blogspot: match the full host/path). Then append the domain to docs/outreach-donotcontact.txt in the same commit.
+5. PROSPECT POOL. docs/prospects-pool.csv holds new prospects (status "new"), deduplicated on 2026-12-07 against all history. Each day take the next "new" rows, open the page, check fit (independent site, live, on-topic, not a manufacturer/competitor/link seller), find a published contact (never guessed), check MX, then pitch per the STRATEGY sections (guest pitch, resource/broken link, AI-cited list, outdated guide). Mark the pool row "used" (moved to outreach.csv) or "rejected" with a reason. Keep the pool at 20+ "new" rows: when it drops below, add 10+ fresh prospects found with free methods only (WebSearch; Feedspot blog/YouTube lists for the niche; "best X" pages cited by AI answers; blogs listed on blogrolls of good prospects; personal build logs; local clubs/associations; newsletters on Substack/Beehiiv with a public email). No Ahrefs or other paid tool.
+6. QUICK WINS (first links within 2 weeks, ranked; see /mnt/project-files/backlinks/quick-wins-2026-12-07.md):
+   a. Journalist/expert-quote platforms beyond SOS/HARO: Featured.com, Qwoted, SourceBottle (free source accounts, created by the owner with the Triumph address; never create accounts yourself). Once an account exists, answer up to 2 matching questions per day per site (counts as journalist replies, not toward the email cap when answered on the platform). Sign "Lucas M., editor, GolfSimSpecs Editors" there only.
+   b. Accepted affiliate partners (Awin messages): ask each accepted advertiser in this niche to feature or link our relevant tool/guide; these are queued as advertiser-awin and sent by the owner through Awin. Keep them short (under 80 words) and list them first in the report.
+   c. Helpful answers on niche forums that allow links (only after the owner creates the account; read the forum rules first; answer the question fully in the post, link only when our page adds data the answer needs; max 1 post with a link per forum per day; never on threads older than 6 months).
+Report each day: how many emails went to never-contacted domains, how many follow-ups, how many contacts were marked dead, and pool size left.
+
 ## STRATEGY 2026-12-02 (owner decision; OVERRIDES the routine prompt and every older section of this playbook where they differ)
 
 The daily backlink routine follows this section first. Older sections below stay for templates and history. Sending protocol for all 4 sites: /mnt/project-files/backlinks/protocole-envoi.md.
