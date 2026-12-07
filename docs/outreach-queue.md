@@ -360,3 +360,19 @@ Cap 5. Replies and journalist queries come first if the sender sees any in Trium
 2. resource form, rogueengineer.com (CSV #33): text = 2026-12-06 #2 above, unchanged.
 3. resource form retry, thesandtrap.com (CSV #29): text = 2026-12-03 #4, unchanged. Skip if the site still times out.
 Slots 4-5 free: no new guest blog or resource page qualified on 2026-12-06 (search results were venues, manufacturers, retailers, or competitor review sites such as NiftyGolf).
+
+UPDATE 2026-12-07 (daily run, cloud): Triumph not readable from the cloud (no Chrome tools), so replies and SOS/HARO digests were not checked. Slot 4 filled below (AI-cited list, tactic G). Slot 5 stays free: no free guest blog qualified today (search returned write-for-us link farms, retailers, venues, and AI-persona review sites such as golfinfluence.com). Before sending, check in Triumph that yesterday's #18, #19 follow-ups and the #32 WiscoGolf pitch really went out (drafts prepared 12-06, Lucas clicks Send); if any is still a draft, send it today first, ahead of #2 and #3 here.
+
+4. ai-cited list (G), breakingeighty.com (CSV #34), to sean@breakingeighty.com (printed in the site sidebar on the article page; MX unchecked, no DNS tools in cloud). Page: https://breakingeighty.com/best-indoor-golf-launch-monitors (Sean Ogle, updated 2026-07-03; ranks for "best launch monitor for home simulator"). Gap: space needs given for only 3 of its 9 picks (Mevo Gen 2, MLM2PRO, SC4 Pro), ceiling height for none.
+Subject: Room size for the launch monitors on your indoor list
+
+Hi Sean,
+
+Readers of your indoor launch monitor guide will ask one thing before buying: will it fit my room? The guide gives distances for the Mevo Gen 2, MLM2PRO and SC4 Pro, but not for the other six picks, and no ceiling heights.
+
+Our free chart lists the published space needs (behind or beside the ball, ball flight, ceiling) for 23 launch monitors, including 8 of your 9, each sourced to the maker or a retailer:
+https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
+
+Could fit next to your buying factors. Thanks either way.
+
+GolfSimSpecs Editors
