@@ -218,7 +218,7 @@ GolfSimSpecs Editors
 
 (CSV #12 centerfacegolf.com: follow-up due today but the address bounced, no follow-up.)
 
-### 4. resource (broken-link hook), thesandtrap.com (CSV #29), contact form https://thesandtrap.com/contact/ , reply-to editors@golfsimspecs.com
+### 4. [EXPIRED 2026-12-08, not sent] resource (broken-link hook), thesandtrap.com (CSV #29), contact form https://thesandtrap.com/contact/ , reply-to editors@golfsimspecs.com
 Submit only if the form has no account requirement or captcha you cannot pass.
 Topic: An outdated link in your "Indoor Practice Facilities" post
 
@@ -261,7 +261,7 @@ Happy to send a full draft of whichever fits best.
 GolfSimSpecs Editors
 golfsimspecs.com
 
-### 2. resource (broken-link hook), thesandtrap.com (CSV #29): carried over from 2026-12-03 #4 (NOT SENT 2026-12-05: site down, timed out 3 times; retry later), same text, form https://thesandtrap.com/contact/ . Skip if already submitted or captcha/account.
+### 2. thesandtrap.com (CSV #29): REMOVED 2026-12-08, expired_unsent (site down since 12-05).
 
 ### 3. follow-up, pr.builders (CSV #6): carried over from 2026-12-03 #2 (SENT 2026-12-05 11:06 UTC) (same text, reply in the 2026-11-28 thread). Skip if a follow-up already exists.
 
@@ -274,11 +274,7 @@ Hi, just bumping this in case it got buried. Thanks either way.
 
 GolfSimSpecs Editors
 
-### Alternates (only if #3 or #4 was already sent), same follow-up text, reply in the 2026-11-29 thread:
-- A. basementsandbeyond.com (CSV #7), questions@bandbdenver.com
-- B. greenprogolfsimulators.com (CSV #14), jeremiah@greenprogolfsimulators.com ("Hi Jeremiah, ...")
-
-Not today: repurposeatlas.com (CSV #9) follow-up only if Triumph shows the 11-29 email was finally delivered (it was in delayed delivery); if it bounced, mark dead. Any alternate not sent today moves to 2026-12-05.
+### Alternates: REMOVED 2026-12-08 (both follow-ups were sent 2026-12-06; repurposeatlas is dead).
 
 ## 2026-12-05 (ready)
 
@@ -351,14 +347,14 @@ Hi Phil, just bumping this in case it got buried. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 5. resource (broken-link hook), thesandtrap.com (CSV #29): retry of 2026-12-03 #4, same text, form https://thesandtrap.com/contact/ . Skip if the site still times out, or captcha/account.
+### 5. thesandtrap.com (CSV #29): REMOVED 2026-12-08, expired_unsent.
 
 ## 2026-12-07 (ready, prepared 2026-12-06)
 
 Cap 5. Replies and journalist queries come first if the sender sees any in Triumph; then in this order:
 1. follow-up, nationalclubgolfer.com (CSV #24), to p.miller@nationalclubgolfer.com, reply in the Triumph thread sent 2026-12-02. Text: "Hi, just bumping this in case it got buried. Thanks either way. / GolfSimSpecs Editors"
 2. resource form, rogueengineer.com (CSV #33): text = 2026-12-06 #2 above, unchanged.
-3. resource form retry, thesandtrap.com (CSV #29): text = 2026-12-03 #4, unchanged. Skip if the site still times out.
+3. thesandtrap.com (CSV #29): REMOVED 2026-12-08, expired_unsent.
 Slots 4-5 free: no new guest blog or resource page qualified on 2026-12-06 (search results were venues, manufacturers, retailers, or competitor review sites such as NiftyGolf).
 
 UPDATE 2026-12-07 (daily run, cloud): Triumph not readable from the cloud (no Chrome tools), so replies and SOS/HARO digests were not checked. Slot 4 filled below (AI-cited list, tactic G). Slot 5 stays free: no free guest blog qualified today (search returned write-for-us link farms, retailers, venues, and AI-persona review sites such as golfinfluence.com). Before sending, check in Triumph that yesterday's #18, #19 follow-ups and the #32 WiscoGolf pitch really went out (drafts prepared 12-06, Lucas clicks Send); if any is still a draft, send it today first, ahead of #2 and #3 here.
@@ -376,3 +372,76 @@ https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
 Could fit next to your buying factors. Thanks either way.
 
 GolfSimSpecs Editors
+
+## 2026-12-08 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked). Cap 5 for golf; 4 items below, all to never-contacted domains, 0 follow-ups. Housekeeping: Sand Trap (#29) expired_unsent and removed from the older sections. No follow-up due today: NCG (#24) was already prepared on 12-07 (send it only if it is still a draft, and then it takes slot 5). If 12-07 items #33 Rogue Engineer or #34 Breaking Eighty are still unsent drafts/tabs, they are today's last chance (2-day rule): send them first and drop #4 then #3 below to stay at 5. Golfer Geeks (#31) follow-up is due 12-09. MX unchecked for all (no DNS in cloud).
+
+### 1. pitch — GolfBlogger (golfblogger.com, CSV #35)
+To: editor@golfblogger.com
+Subject: Guest article idea for GolfBlogger's offseason readers
+
+Hi,
+
+Your post on why the offseason is the best time to buy equipment fits a question Michigan golfers ask every December: can I fit a simulator at home? GolfBlogger has no piece on that yet. We would like to write one, free, three ideas:
+
+1. Ceiling height by golfer height, measured to the lowest joist
+2. A launch monitor's real 3-year cost once the subscription is added
+3. Garage sims in winter: door track clearance and room depth
+
+Original, sourced to maker specs, one link to our data, e.g.:
+https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height/
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 2. form — Plugged In Golf (pluggedingolf.com, CSV #36)
+Form: https://pluggedingolf.com/contact-us/contact-form/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Room size for your MLM2XPRO review readers | message=below (leave the "If you are human, leave this field blank" field empty)
+
+Hi Matt,
+
+Your MLM2XPRO review mentions hitting a few balls in the garage. That is when readers ask how much room they need, and the review gives no distances. Rapsodo has not published XPRO figures yet; for the MLM2PRO it is 6.5 to 8.5 ft behind the ball plus 8 ft of ball flight.
+
+Our free chart lists published space needs for 23 launch monitors, including the MLM2PRO, Mevo Gen2 and GCQuad you have reviewed, each sourced:
+https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
+
+Thanks either way.
+
+GolfSimSpecs Editors
+
+### 3. pitch — Fairways Golf (fairwaysgolf.ca, CSV #37)
+To: info@fairwaysgolf.ca
+Subject: Guest article idea: a home simulator room plan for Canadian winters
+
+Hi,
+
+Your Shot Scope LM1 review covers the launch monitor, but Canadian readers who buy one for winter hit a second question: will it fit in the basement? We would like to write a free article for Fairways, three ideas:
+
+1. Ceiling height by golfer height, in feet and metres
+2. Basement vs garage: room depth each launch monitor needs
+3. A launch monitor's real 3-year cost with subscription
+
+Original, sourced to maker specs, one link to our free calculator:
+https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 4. form — Golf Span (golfspan.com, CSV #38)
+Form: https://www.golfspan.com/contact
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | message=below (no subject field; simple math check, owner answers it)
+
+Hi Matt,
+
+Readers of your best golf simulators guide get room sizes for the SkyTrak, R10 and Mevo picks, then a FAQ that suggests about 7 ft of ceiling for irons. Most makers and retailers plan on 9 to 10 ft for a full swing, so readers may want to check against their own height.
+
+Our free calculator checks ceiling, width and depth by golfer height and launch monitor, with sources:
+https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
+
+Could fit next to your room size FAQ. Thanks either way.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Toujours en attente : Local Golf Sims (EJ Groff) propose de lier notre calculateur contre un lien retour (échange de liens) : pas de réponse tant que Lucas n'a pas décidé.

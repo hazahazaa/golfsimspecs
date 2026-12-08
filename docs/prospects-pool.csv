@@ -1,21 +1,21 @@
 domain,url,type,angle,status,added,notes
-simweekly1.substack.com,https://simweekly1.substack.com/p/your-guide-to-sim-projectors,newsletter,Sim Weekly newsletter (also simweekly.beehiiv.com): projector guide -> projector throw calculator; they built a sim tool too,new,2026-12-07,
+simweekly1.substack.com,https://simweekly1.substack.com/p/your-guide-to-sim-projectors,newsletter,Sim Weekly newsletter (also simweekly.beehiiv.com): projector guide -> projector throw calculator; they built a sim tool too,rejected,2026-12-07,"no email, sponsorship form only; run by a review site (yardstickgolf)"
 niftygolf.com,https://www.niftygolf.com/simulators/,geo-list,independent simulator reviews/guides -> launch monitor comparison table,new,2026-12-07,
-independentgolfreviews.com,https://www.independentgolfreviews.com/best-home-golf-simulators/,geo-list,"best home golf simulators list, no room-size check -> room size calculator",new,2026-12-07,
-thegolfwire.com,https://thegolfwire.com/best-launch-monitors-2026/,geo-list,best launch monitors 2026 + home sim buying considerations -> comparison table / space chart,new,2026-12-07,
-sites.google.com/view/jonhs-golf-sim,https://sites.google.com/view/jonhs-golf-sim/home,personal-build,personal sim build log -> room size calculator (shared host: dedupe on full path),new,2026-12-07,
+independentgolfreviews.com,https://www.independentgolfreviews.com/best-home-golf-simulators/,geo-list,"best home golf simulators list, no room-size check -> room size calculator",rejected,2026-12-07,"direct competitor (affiliate sim reviews with room specs, retailer-tied)"
+thegolfwire.com,https://thegolfwire.com/best-launch-monitors-2026/,geo-list,best launch monitors 2026 + home sim buying considerations -> comparison table / space chart,rejected,2026-12-07,"retailer-tied article by Jon Sherman (practical-golf already contacted), form only"
+sites.google.com/view/jonhs-golf-sim,https://sites.google.com/view/jonhs-golf-sim/home,personal-build,personal sim build log -> room size calculator (shared host: dedupe on full path),rejected,2026-12-07,private site (Google sign-in)
 golfreviewsguide.com,https://golfreviewsguide.com/write-for-us/,guest,has write-for-us page; check it is free and not a link farm before pitching,new,2026-12-07,
 swingmangolf.com,https://swingmangolf.com/,guest,small golf blog with staff bylines; check contributor policy,new,2026-12-07,
-fore.scga.org,https://fore.scga.org/at-the-turn/indoor-golf,association,SCGA magazine indoor golf piece -> room size calculator,new,2026-12-07,
-justswing.golfcanada.ca,https://justswing.golfcanada.ca/simulators,association,Golf Canada simulators page (Canada audience) -> space chart,new,2026-12-07,
-linksmagazine.com,https://linksmagazine.com/best-indoor-golf-options-for-winter/,resource,indoor golf winter options -> home sim cost/space guides,new,2026-12-07,
-pluggedingolf.com,https://pluggedingolf.com/category/reviews/accessories/,guest,independent review site with launch monitor reviews -> comparison table,new,2026-12-07,
-fairwaysgolf.ca,https://fairwaysgolf.ca/category/blog/,guest,Canadian golf magazine blog; winter sim angle,new,2026-12-07,
-golfblogger.com,https://golfblogger.com/,guest,long-running Michigan golf blog (winter = sim season); 3 ideas,new,2026-12-07,
-threeguysgolfblog.com,https://www.threeguysgolfblog.com/,guest,equipment review blog; launch monitor buying angle,new,2026-12-07,
+fore.scga.org,https://fore.scga.org/at-the-turn/indoor-golf,association,SCGA magazine indoor golf piece -> room size calculator,rejected,2026-12-07,"covers commercial venues, no email"
+justswing.golfcanada.ca,https://justswing.golfcanada.ca/simulators,association,Golf Canada simulators page (Canada audience) -> space chart,rejected,2026-12-07,"facility simulators only, form only"
+linksmagazine.com,https://linksmagazine.com/best-indoor-golf-options-for-winter/,resource,indoor golf winter options -> home sim cost/space guides,rejected,2026-12-07,"no editorial email (marketing contact only, obfuscated)"
+pluggedingolf.com,https://pluggedingolf.com/category/reviews/accessories/,guest,independent review site with launch monitor reviews -> comparison table,used,2026-12-07,2026-12-08 -> CSV #36
+fairwaysgolf.ca,https://fairwaysgolf.ca/category/blog/,guest,Canadian golf magazine blog; winter sim angle,used,2026-12-07,2026-12-08 -> CSV #37
+golfblogger.com,https://golfblogger.com/,guest,long-running Michigan golf blog (winter = sim season); 3 ideas,used,2026-12-07,2026-12-08 -> CSV #35
+threeguysgolfblog.com,https://www.threeguysgolfblog.com/,guest,equipment review blog; launch monitor buying angle,rejected,2026-12-07,inactive since 2022
 usgolftv.com,https://usgolftv.com/all-posts/,guest,tips and gear reviews; home practice angle,new,2026-12-07,
 hittingthegolfball.com,https://hittingthegolfball.com/,guest,beginner gear blog; budget launch monitor angle,new,2026-12-07,
-golfspan.com,https://www.golfspan.com/,geo-list,gear articles; check for launch monitor/sim lists,new,2026-12-07,
+golfspan.com,https://www.golfspan.com/,geo-list,gear articles; check for launch monitor/sim lists,used,2026-12-07,2026-12-08 -> CSV #38
 onebeardedgolfer.com,https://onebeardedgolfer.com/,guest,independent opinion blog,new,2026-12-07,
 thegratefulgolfer.com,https://thegratefulgolfer.com/,guest,tips and drills; indoor practice angle,new,2026-12-07,
 greatgamesforgolfers.com,https://greatgamesforgolfers.com/blog/,guest,side games + product reviews; sim games angle,new,2026-12-07,
@@ -23,9 +23,19 @@ seniorgolfsource.com,https://www.seniorgolfsource.com/posts/,guest,senior golfer
 fourteen40golf.com,https://www.fourteen40golf.com/the-breakfast-ball-home/,guest,reviews and stories blog,new,2026-12-07,
 geekedongolf.com,https://geekedongolf.com/,guest,interviews and musings; golf tech angle,new,2026-12-07,
 golfday.us,https://golfday.us/blog/,guest,course reviews and articles,new,2026-12-07,
-ottawagolfblog.com,https://www.ottawagolfblog.com/,guest,"Canadian blog, long winters -> sim setup",new,2026-12-07,
+ottawagolfblog.com,https://www.ottawagolfblog.com/,guest,"Canadian blog, long winters -> sim setup",rejected,2026-12-07,"no contact published, no sim content"
 onemorerollgolfmedia.substack.com,https://onemorerollgolfmedia.substack.com/,newsletter,weekly golf newsletter by a PGA pro,new,2026-12-07,
 twincitiesgolf.com,https://twincitiesgolf.com/,resource,Minnesota golf site + YouTube; indoor golf season,new,2026-12-07,
 golfleap.com,https://golfleap.com/,guest,club reviews + beginner tips (YouTube with site),new,2026-12-07,
 americangolfer.blogspot.com,https://americangolfer.blogspot.com/,guest,travel + equipment reviews,new,2026-12-07,
 ceedo.com,https://www.ceedo.com/best-projectors-for-golf-simulator/,geo-list,best projectors for golf sim -> projector throw calculator (check independent),new,2026-12-07,
+thediygolfer.com,https://www.thediygolfer.com/categories/simulators,guest,Links Logic LLC golf blog with simulators category and indoor practice newsletter; check /about for contact,new,2026-12-08,
+smarthomeperfected.com,https://www.smarthomeperfected.com/projector-for-golf-simulator/,geo-list,projector for golf sim list with throw math (updated 2026-12-07); check author is real and contact page,new,2026-12-08,
+hookedongolfblog.com,https://www.hookedongolfblog.com/,guest,long-running golf blog (Feedspot listed); winter sim angle,new,2026-12-08,
+perfectputt.substack.com,https://perfectputt.substack.com/,newsletter,golf business/tech Substack; check public email,new,2026-12-08,
+oneiron.substack.com,https://oneiron.substack.com/about,newsletter,The One-Iron golf newsletter; check public email,new,2026-12-08,
+ongolf.beehiiv.com,https://ongolf.beehiiv.com/p/on-golf-state-of-the-union,newsletter,On Golf newsletter; check public email and sim coverage,new,2026-12-08,
+golf1daily.beehiiv.com,https://golf1daily.beehiiv.com/,newsletter,Golf One Daily newsletter; check public email,new,2026-12-08,
+trilliumrose.substack.com,https://trilliumrose.substack.com/p/cold-weather-golf-ideas,newsletter,cold weather golf ideas post -> room size calculator,new,2026-12-08,
+cdapress.com,https://cdapress.com/news/2026/aug/19/golf-off-season-training-is-where-handicaps-quietly-improve/,resource,local paper golf off-season column; writer contact on byline,new,2026-12-08,
+bloggers.feedspot.com/golf_blogs,https://bloggers.feedspot.com/golf_blogs,list-source,Feedspot top 100 golf blogs: mine for new independent blogs (not a prospect itself),new,2026-12-08,
