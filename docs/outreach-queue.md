@@ -445,3 +445,5 @@ GolfSimSpecs Editors
 
 ### Décisions pour Lucas
 - Toujours en attente : Local Golf Sims (EJ Groff) propose de lier notre calculateur contre un lien retour (échange de liens) : pas de réponse tant que Lucas n'a pas décidé.
+
+BATCH 2026-12-08 (~18:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-08, Lucas clicks Send/Submit. See docs/outreach.csv for per-row status.
