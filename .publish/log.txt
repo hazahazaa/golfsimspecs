@@ -7,3 +7,4 @@
 2026-12-05 golf-simulator-lighting
 2026-12-06 best-launch-monitor-for-home-simulator
 2026-12-07 golf-simulator-projector-resolution
+2026-12-08 gspro-vs-e6-connect
