@@ -50,6 +50,8 @@ sources:
     url: "https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576"
   - title: "Shop Indoor Golf – The Net Return golf nets (sizes and prices)"
     url: "https://shopindoorgolf.com/products/the-net-return-pro-series-golf-net"
+  - title: "Local Golf Sims – Golf Simulator in a Small Room for Under $500"
+    url: "https://localgolfsims.com/blog/small-room-simulator-setup-under-500"
   - title: "Garmin Approach R10 Owner's Manual (placement and net distance)"
     url: "https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf"
 related:
@@ -123,6 +125,8 @@ A **10 ft (3.05 m)** wide room works for one right- or left-hander with the tee 
 The math: Carl's Place budgets about **7 ft of swing area** on the golfer's side. In a 10 ft room, that leaves about 3 ft (0.91 m) on the far side for the ball line and a side-mounted launch monitor. SkyTrak's figure is similar: 12 ft generally, plus 1–2 ft when both hands play.
 
 Below 10 ft, smaller bays exist. SkyTrak's 8 ft studio needs 8.5 ft of room width, and The Net Return Mini net is 5 ft wide and 3.5 ft deep, listed at $549 at Shop Indoor Golf in November 2026 (prices change). At those widths, swing slowly and keep side protection on both walls.
+
+If your budget is as tight as your room, Local Golf Sims prices a basic [small-room practice setup](https://localgolfsims.com/blog/small-room-simulator-setup-under-500) (entry launch monitor, net, mat and floor protection) at about $570 at retail, with layouts for 8 x 8 ft (2.44 x 2.44 m) and 10 x 10 ft (3.05 x 3.05 m) rooms. It treats 8.5 ft (2.59 m) of ceiling as the bare minimum, close to the figures above.
 
 ::photo{id="1646592474103-cfd22d1d9e34" alt="Empty room with white walls and a wooden floor"}
 
