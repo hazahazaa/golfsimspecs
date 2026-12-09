@@ -526,3 +526,6 @@ golfsimspecs.com
 
 ### Décisions pour Lucas
 - Toujours en attente : Local Golf Sims (EJ Groff) propose de lier notre calculateur contre un lien retour (échange de liens) : pas de réponse tant que Lucas n'a pas décidé.
+
+BATCH 2026-12-09 (~15:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-09 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-08 email items confirmed SENT 2026-12-09. See docs/outreach.csv.
+BATCH 2026-12-09: CSV #37 fairwaysgolf.ca hard bounce (550 No Such User) -> dead.
