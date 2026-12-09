@@ -333,14 +333,14 @@ Either way, thanks for the detailed build.
 
 GolfSimSpecs Editors
 
-### 3. follow-up, thesmarthomehookup.com (CSV #18), to smarthomehookup@gmail.com
+### 3. follow-up, thesmarthomehookup.com (CSV #18), to smarthomehookup@gmail.com (DONE: CSV followed_up)
 Reply in the Triumph thread sent 2026-12-01 (Subject: Re: Garage door track clearance for your fold-up golf simulator).
 
 Hi, just bumping this in case it got buried. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 4. follow-up, projectorreviews.com (CSV #19), to philip@projectorreviews.com
+### 4. follow-up, projectorreviews.com (CSV #19), to philip@projectorreviews.com (DONE: CSV followed_up)
 Reply in the Triumph thread sent 2026-12-01 (Subject: Re: Throw distance math for your golf simulator guide).
 
 Hi Phil, just bumping this in case it got buried. Thanks either way.
@@ -352,8 +352,8 @@ GolfSimSpecs Editors
 ## 2026-12-07 (ready, prepared 2026-12-06)
 
 Cap 5. Replies and journalist queries come first if the sender sees any in Triumph; then in this order:
-1. follow-up, nationalclubgolfer.com (CSV #24), to p.miller@nationalclubgolfer.com, reply in the Triumph thread sent 2026-12-02. Text: "Hi, just bumping this in case it got buried. Thanks either way. / GolfSimSpecs Editors"
-2. resource form, rogueengineer.com (CSV #33): text = 2026-12-06 #2 above, unchanged.
+1. (DONE: sent 12-07, CSV followed_up) follow-up, nationalclubgolfer.com (CSV #24), to p.miller@nationalclubgolfer.com, reply in the Triumph thread sent 2026-12-02. Text: "Hi, just bumping this in case it got buried. Thanks either way. / GolfSimSpecs Editors"
+2. resource form, rogueengineer.com (CSV #33): superseded, form tab re-filled in the 2026-12-08 batch (CSV drafted 12-08). If not submitted by 2026-12-10 -> expired_unsent.
 3. thesandtrap.com (CSV #29): REMOVED 2026-12-08, expired_unsent.
 Slots 4-5 free: no new guest blog or resource page qualified on 2026-12-06 (search results were venues, manufacturers, retailers, or competitor review sites such as NiftyGolf).
 
@@ -447,3 +447,82 @@ GolfSimSpecs Editors
 - Toujours en attente : Local Golf Sims (EJ Groff) propose de lier notre calculateur contre un lien retour (échange de liens) : pas de réponse tant que Lucas n'a pas décidé.
 
 BATCH 2026-12-08 (~18:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-08, Lucas clicks Send/Submit. See docs/outreach.csv for per-row status.
+
+## 2026-12-09 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked). Cap 5 for golf: 4 to never-contacted domains + 1 follow-up (Golfer Geeks, the only one due today). Contacts marked dead today: 0 (WiscoGolf #32 got a duplicate on 12-06: no follow-up, ever). Pool: 26 "new" after refill. MX unchecked for all (no DNS in cloud). The 12-08 drafts (#35-38) stay valid until 2026-12-10; send those first if still unsent, then these.
+
+### 1. follow-up — Golfer Geeks (golfergeeks.com, CSV #31)
+To: info@golfergeeks.com
+Subject: Reply in thread: Guest article ideas for Golfer Geeks (home simulator setup)
+
+Hi Jamie, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 2. pitch — TwinCitiesGolf.com (twincitiesgolf.com, CSV #39)
+To: info@twincitiesgolf.com
+Subject: A written room check for your home simulator specs page
+
+Hi TwinCitiesGolf team,
+
+Your home indoor golf simulator page has the Pioneer Golf video, but no written numbers to check a basement against while measuring. With Minnesota winters, that is the first question readers have.
+
+Our free calculator checks ceiling height, width and depth against the golfer's height, handedness and each launch monitor's published space needs, with sources:
+https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
+
+Could sit under the video as a quick self-check. Thanks either way.
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 3. pitch — Smart Home Perfected (smarthomeperfected.com, CSV #40)
+To: info@smarthomeperfected.com
+Subject: Throw distances for two picks in your golf simulator projector guide
+
+Hi Sophia,
+
+Your golf simulator projector guide works out the distance for a 10 ft screen for the Optoma and BenQ AH700ST, which is what readers with 8 to 9 ft garage ceilings need. The ViewSonic LS740HD and BenQ AH30ST only get a throw ratio, so readers have to do that math themselves.
+
+Our free throw calculator turns any ratio and screen size into a distance range, and shows the formula:
+https://golfsimspecs.com/sim-setup/golf-simulator-projector-throw-calculator/
+
+Could fit next to those two picks. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 4. pitch — Ceedo (ceedo.com, CSV #41)
+To: support@ceedo.com
+Subject: Missing throw figures in your golf simulator projector list
+
+Hi Sarah,
+
+Readers of your best projectors for golf simulators list get a throw figure for the GT1090HDR, LG HU85LA and GT5600, but none for the BenQ TK710STi, Optoma GT2100HDR or BenQ LK936ST. Those three are the ones most buyers mount behind the hitting area, so distance decides the fit.
+
+Our free throw calculator has the LK936ST preset and takes any other ratio, with the formula shown:
+https://golfsimspecs.com/sim-setup/golf-simulator-projector-throw-calculator/
+
+Could fit in your buying guide's room depth section. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 5. form — Senior Golf Source (seniorgolfsource.com, CSV #42)
+Form: https://www.seniorgolfsource.com/contact/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=(none, form has Name, Email, Comment or Message) | message=below
+
+Hi,
+
+Your senior golfer spotlights show how many readers want to keep playing for decades. Winter is where many lose their swing, and Senior Golf Source has nothing yet on practicing at home. We would like to write one free article, three ideas:
+
+1. Ceiling height and room size for a home setup, by golfer height
+2. Low-cost launch monitors and what they really cost over 3 years
+3. A safe indoor practice corner: mat, net and clearance checklist
+
+Original, sourced to maker specs, one link to our guide, e.g.:
+https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height/
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### Décisions pour Lucas
+- Toujours en attente : Local Golf Sims (EJ Groff) propose de lier notre calculateur contre un lien retour (échange de liens) : pas de réponse tant que Lucas n'a pas décidé.
