@@ -11,3 +11,6 @@
 /widget/*
   ! X-Frame-Options
   Content-Security-Policy: frame-ancestors *
+
+/rss.xml
+  X-Robots-Tag: noindex

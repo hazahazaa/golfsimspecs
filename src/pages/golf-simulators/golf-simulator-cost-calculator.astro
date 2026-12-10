@@ -217,7 +217,7 @@ const schema = [
         document.getElementById('r-up').textContent = money(up);
         document.getElementById('r-yr').textContent = money(yr);
         document.getElementById('r-tot').textContent = money(up + yr * n);
-        document.getElementById('r-sum').textContent = 'Launch monitor plan: ' + lm.plan + '. ' + (sw.yearly ? 'Sim software: $' + sw.yearly + '/yr. ' : '') + 'Total over ' + n + (n === 1 ? ' year' : ' years') + ' = ' + money(up) + ' + ' + money(yr) + ' × ' + n + '.';
+        document.getElementById('r-sum').textContent = 'Launch monitor plan: ' + lm.plan + '. ' + (sw.yearly ? 'Sim software: $' + sw.yearly + ' a year. ' : '') + 'Total over ' + n + (n === 1 ? ' year' : ' years') + ' = ' + money(up) + ' + ' + money(yr) + ' × ' + n + '.';
       }
       ids.forEach(function (id) { el[id].addEventListener('input', calc); el[id].addEventListener('change', calc); });
       document.querySelectorAll('[data-preset]').forEach(function (b) {
