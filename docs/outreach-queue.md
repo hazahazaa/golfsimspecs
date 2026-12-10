@@ -593,3 +593,5 @@ https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
 Could fit next to your launch monitor section. Thanks either way.
 
 GolfSimSpecs Editors
+
+BATCH 2026-12-10 (~15:00 UTC, Mac RC, Triumph): DRAFTED 2026-12-10 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-09 email items confirmed SENT 2026-12-10 (forms unverifiable). See docs/outreach.csv.
