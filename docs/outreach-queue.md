@@ -529,3 +529,67 @@ golfsimspecs.com
 
 BATCH 2026-12-09 (~15:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-09 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-08 email items confirmed SENT 2026-12-09. See docs/outreach.csv.
 BATCH 2026-12-09: CSV #37 fairwaysgolf.ca hard bounce (550 No Such User) -> dead.
+
+## 2026-12-10 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked). Cap 5 for golf: 4 items, all to never-contacted domains, 0 follow-ups (none due: WiscoGolf #32 gets none, Breaking Eighty #34 due 12-12, GolfBlogger #35 due 12-14; Golfer Geeks #31 follow-up already drafted 12-09). Contacts marked dead today: 0. Pool: 22 "new" after refill (12 rejected today, 11 added from Feedspot coaching/equipment lists). Slot 5 left free: no other prospect passed the fit/contact check (retailers, AI review farms, no published contact). Reminders for the sender: Rogue Engineer form #33 (12-07/12-08) expires after today; 12-08 form tabs #36 Plugged In Golf and #38 Golf Span expire 12-11 if not submitted; 12-09 drafts #39-42 stay valid until 12-11.
+
+### 1. pitch — Golf Leap (golfleap.com, CSV #43)
+To: info@golfleap.com
+Subject: Current prices and plans for your budget launch monitor list
+
+Hi Golf Leap team,
+
+Your best budget launch monitors guide is a good start for beginners, but it was last updated in January 2024 and gives no prices, subscription costs or room needs for the R10, MLM2PRO, SC300i or Mevo.
+
+Our free comparison table lists 30 launch monitors with current listed prices, yearly plans, how spin is measured and where each one sits (when published), every row sourced to the maker or a retailer:
+https://golfsimspecs.com/launch-monitors/launch-monitor-comparison-table/
+
+Could help your Indoor Practice section. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 2. pitch — Adam Young Golf (adamyounggolf.com, CSV #44)
+To: adam@adamyounggolf.com
+Subject: Measured vs calculated spin, for your wedge study readers
+
+Hi Adam,
+
+Your tight vs perfect lies wedge study shows how much a mat can change launch monitor numbers. Readers copying it at home will ask which monitors actually measure spin and which estimate it, since that decides whether their own wedge data means anything.
+
+Our free table shows, for 30 launch monitors, how each one gets spin (measured, special balls needed, or not listed), with sources:
+https://golfsimspecs.com/launch-monitors/launch-monitor-comparison-table/
+
+Might be a useful footnote to the study. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 3. pitch — American Golfer (americangolfer.blogspot.com, CSV #45)
+To: neohiogolf@yahoo.com
+Subject: Data: what 10 launch monitors really cost over 3 years
+
+Hi American Golfer team,
+
+With launch monitors on many holiday lists, your equipment readers may like this: we added up listed prices and three years of each brand's app plan for 10 home launch monitors. Plans add $0 to $600, and the cheapest unit at checkout ranks only 4th once its plan is paid. Rapsodo's MLM2PRO plan alone costs $599.97 over three years.
+
+Full table, method and sources (free to cite with a link):
+https://golfsimspecs.com/launch-monitors/launch-monitor-true-cost-study/
+
+GolfSimSpecs Editors
+golfsimspecs.com
+
+### 4. form — The Left Rough (theleftrough.com, CSV #46)
+Form: https://theleftrough.com/contact-us/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Sourced room figures for your golf simulator dimensions guide | message=below
+(The page showed a bot check from the cloud; if no form appears after it, skip this item and set CSV #46 to dead.)
+
+Hi Charlie,
+
+Your golf simulator room dimensions guide gives solid numbers for Trackman and the Mevo+, but the SkyTrak figures come from user reports, and most other launch monitors are not covered.
+
+Our free chart lists the published space needs (distance behind or beside the ball, ball flight, ceiling) for 23 launch monitors, each sourced to the maker or a retailer, including the SkyTrak ST MAX user guide:
+https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
+
+Could fit next to your launch monitor section. Thanks either way.
+
+GolfSimSpecs Editors
