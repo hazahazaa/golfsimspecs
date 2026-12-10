@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /go/
 
 # AI search and answer engines are welcome to read and cite these guides.
 User-agent: OAI-SearchBot
@@ -18,5 +19,6 @@ User-agent: DuckAssistBot
 User-agent: MistralAI-User
 User-agent: CCBot
 Allow: /
+Disallow: /go/
 
 Sitemap: https://golfsimspecs.com/sitemap-index.xml
