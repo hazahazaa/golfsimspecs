@@ -113,7 +113,7 @@ Desk research, no hands-on testing. We read 11 package pages from five retailers
 
 ## How much does a golf simulator package cost in 2026?
 
-**Most packages we read listed between about $3,000 and $8,300; Trackman's ceiling-mounted iO took one to $17,099.99.** The listed price tells you little on its own, because what's in it varies so much: half left the projector out, and none included a PC.
+**Most packages we read listed between about $3,000 and $8,300; Trackman's ceiling-mounted iO took one to $17,099.99.** The listed price tells you little on its own, because what's in it varies so much: half left the projector out, and none included a PC. Our [best golf simulator package](/golf-simulators/best-golf-simulator-package/) compares five bundles on what's in the box.
 
 | Package (retailer) | Listed price seen | Projector | Side nets | PC | Shipping |
 |---|---|---|---|---|---|

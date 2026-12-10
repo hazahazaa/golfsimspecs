@@ -161,6 +161,8 @@ Before you buy anything, take slow practice swings with your driver where the te
 
 ## Which type fits your space best?
 
+Not sure which model your depth, ceiling and budget allow? Our [which launch monitor quiz](/launch-monitors/which-launch-monitor-quiz/) applies these room rules to 17 models and returns three matches.
+
 Weigh the trade-off before you pick a model.
 
 ::::proscons

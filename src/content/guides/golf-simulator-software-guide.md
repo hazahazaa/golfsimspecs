@@ -171,7 +171,7 @@ Awesome Golf offers 14 days free. Run it on the device you already own before yo
 
 ## Which software should you choose?
 
-**Pick by device first, then by courses.** If you won't buy a Windows gaming PC, the choice is Awesome Golf or E6 Connect on iPad. If you will, GSPro gives the most courses per dollar among the options here.
+**Pick by device first, then by courses.** If you won't buy a Windows gaming PC, the choice is Awesome Golf or E6 Connect on iPad. If you will, GSPro gives the most courses per dollar among the options here. Torn between the two big names? Read [GSPro vs E6 Connect](/golf-simulators/gspro-vs-e6-connect/).
 
 ::::proscons
 :::pros[What we like about GSPro]

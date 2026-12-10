@@ -1,0 +1,358 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import ShareWidget from '../../components/ShareWidget.astro';
+import { EDITORIAL } from '../../data/site';
+import Mark from '../../components/Mark.astro';
+import { articleSchema, breadcrumbSchema, faqSchema, abs } from '../../lib/schema';
+import { unsplash } from '../../lib/img';
+import { liveGuides, guideUrl } from '../../lib/content';
+
+const IMG = { id: '1779402045320-c0a920c5bf2b', alt: 'Golfers playing on a course with a distant city skyline' };
+const hero = unsplash(IMG.id, 1200, 675);
+
+const path = '/launch-monitors/which-launch-monitor-quiz/';
+const h1 = 'Which Launch Monitor Should I Buy? A 6-Question Quiz Matched to Your Room, Budget and Software';
+const title = 'Which Launch Monitor Should I Buy? Quiz (2026)';
+const description =
+  'Answer 6 questions on room depth, ceiling, budget, GSPro, plans and spin: get 3 spec-based launch monitor matches from 17 models, with reasons. Free.';
+const published = new Date('2026-12-10');
+const updated = new Date('2026-12-10');
+const crumbs = [
+  { name: 'Launch Monitors', href: '/launch-monitors/' },
+  { name: 'Which launch monitor quiz', href: path },
+];
+
+// Related guides render only once live, so this page never links a queued article.
+const RELATED = ['best-launch-monitor-for-home-simulator', 'launch-monitor-space-requirements', 'radar-vs-photometric-launch-monitor', 'launch-monitor-subscription-costs', 'launch-monitor-under-1000', 'skytrak-plus-vs-garmin-r10'];
+const live = await liveGuides();
+const related = RELATED.map((s) => live.find((g) => g.id === s)).filter(Boolean) as typeof live;
+
+type Place = 'Behind' | 'Beside' | 'Overhead';
+interface Model {
+  n: string; // model
+  p: number; // listed price seen Dec 2026, USD
+  pn: string; // price note
+  t: string; // technology
+  pl: Place;
+  pln: string; // placement note
+  d: number; // room depth to plan, ft (see method)
+  dn: string; // how the depth was set
+  c0: number | null; // overhead: lowest supported ceiling, ft
+  c1: number | null; // overhead: highest supported ceiling, ft
+  gs: 'yes' | 'cond' | 'no';
+  gsn: string;
+  ns: boolean; // usable with no paid brand plan (core data and sim connection)
+  yr: number | null; // yearly plan for course play or key data, USD
+  yrn: string;
+  y1: boolean; // first year of that plan included
+  sp: boolean | null; // spin on plain balls (no RCT, dots or stickers)
+  spn: string;
+  out: boolean | null; // outdoor use
+  dl: number; // data depth 1–4 (1 ball only, 2 basic club, 3 full club, 4 face, loft and impact)
+  av: number; // availability 1 normal, 2 back order or out of stock, 3 end of life
+  avn: string;
+  pc: boolean; // can play without a PC or tablet
+}
+
+// Compiled from our launch monitor comparison table, space chart and price comparison
+// (sources there), plus Foresight and Trackman pages read 2026-12-10. Desk research only.
+const M: Model[] = [
+  { n: 'Garmin Approach R10', p: 499.99, pn: 'Academy', t: 'Radar', pl: 'Behind', pln: '6–8 ft behind the tee', d: 15, dn: '6 ft behind + 8 ft flight + 1 ft', c0: null, c1: null, gs: 'yes', gsn: 'On GSPro list', ns: true, yr: 99.99, yrn: 'Garmin Golf for built-in course play (optional)', y1: false, sp: false, spn: 'Garmin recommends RCT balls for indoor spin', out: true, dl: 2, av: 1, avn: '', pc: false },
+  { n: 'Rapsodo MLM2PRO', p: 549.99, pn: 'sale', t: 'Radar + 2 cameras', pl: 'Behind', pln: '6.5–8.5 ft behind the ball', d: 15.5, dn: '6.5 ft behind + 8 ft flight + 1 ft', c0: null, c1: null, gs: 'cond', gsn: 'GSPro needs Rapsodo Premium', ns: false, yr: 199.99, yrn: 'Premium, needed for spin and GSPro', y1: false, sp: false, spn: 'Spin only with RPT balls and Premium', out: true, dl: 2, av: 1, avn: '', pc: false },
+  { n: 'Blue Tees Rainmaker', p: 499.99, pn: 'sale', t: 'Radar', pl: 'Behind', pln: '5 ft behind; 10 ft min to net', d: 16, dn: '5 ft behind + 10 ft flight + 1 ft', c0: null, c1: null, gs: 'yes', gsn: 'Via the LAUNCH app (Windows)', ns: true, yr: 79, yrn: 'App: 12 months included, then $79 a year (optional)', y1: true, sp: false, spn: 'RCT balls recommended indoors', out: null, dl: 2, av: 1, avn: '', pc: false },
+  { n: 'Square Golf', p: 699.99, pn: 'retailers', t: 'Camera', pl: 'Beside', pln: 'About 16.5 in beside', d: 16, dn: 'not published; shortest camera-unit retailer room', c0: null, c1: null, gs: 'yes', gsn: 'On GSPro list', ns: true, yr: 0, yrn: 'No annual fee (retailer)', y1: false, sp: false, spn: 'Dotted balls for best spin', out: false, dl: 2, av: 1, avn: '', pc: false },
+  { n: 'FlightScope Mevo+', p: 1099, pn: 'sale', t: 'Radar + camera', pl: 'Behind', pln: '7–9 ft behind the tee', d: 18, dn: 'FlightScope minimum room 10 x 13 x 18 ft', c0: null, c1: null, gs: 'yes', gsn: 'On GSPro list', ns: true, yr: 0, yrn: 'No fee for data; 12 E6 courses included', y1: false, sp: false, spn: 'Metallic dots or RCT balls for indoor spin', out: true, dl: 2, av: 1, avn: '', pc: false },
+  { n: 'FlightScope Mevo Gen2', p: 1149, pn: 'sale', t: 'Radar', pl: 'Behind', pln: '7–9 ft behind', d: 16, dn: '7 ft behind + 8 ft flight + 1 ft', c0: null, c1: null, gs: 'yes', gsn: 'On GSPro list', ns: true, yr: 0, yrn: 'No recurring fees (maker)', y1: false, sp: false, spn: 'Stickers or RCT balls in limited flight', out: true, dl: 1, av: 1, avn: '', pc: false },
+  { n: 'Square Golf Omni', p: 1599, pn: 'retailer', t: '4 cameras', pl: 'Beside', pln: 'About 14–20 in beside', d: 16, dn: 'not published; shortest camera-unit retailer room', c0: null, c1: null, gs: 'yes', gsn: 'On GSPro list', ns: true, yr: 0, yrn: 'No subscription; 1,000 credits (retailer)', y1: false, sp: true, spn: 'No marked balls (retailer)', out: true, dl: 2, av: 2, avn: 'On back order at a retailer when checked', pc: false },
+  { n: 'SkyTrak ST MAX', p: 1695, pn: 'retailer sale', t: 'Camera + radar', pl: 'Beside', pln: 'About 12 in beside', d: 12, dn: 'retailer minimum room 12 x 12 ft', c0: null, c1: null, gs: 'no', gsn: 'Not on GSPro list; E6 via SkyTrak', ns: false, yr: 299.99, yrn: 'Core, the cheapest plan with course play', y1: false, sp: true, spn: 'No stickers or marked balls (retailer)', out: true, dl: 3, av: 1, avn: '', pc: false },
+  { n: 'Uneekor EYE MINI', p: 1999, pn: 'listed', t: '2 infrared cameras', pl: 'Beside', pln: 'About 15.75 in beside', d: 18, dn: 'retailer room 9 x 14 x 18 ft', c0: null, c1: null, gs: 'cond', gsn: 'GSPro needs a Uneekor Pro package', ns: false, yr: 199, yrn: 'Pro software package, from $199 a year', y1: false, sp: true, spn: 'Any standard white ball', out: null, dl: 3, av: 2, avn: 'Listed out of stock at the maker when checked', pc: false },
+  { n: 'Bushnell Launch Pro', p: 2495, pn: 'listed', t: '3 cameras + infrared', pl: 'Beside', pln: 'About 2 ft beside', d: 16, dn: 'not published; shortest camera-unit retailer room', c0: null, c1: null, gs: 'cond', gsn: 'GSPro needs Gold', ns: false, yr: 199, yrn: 'Silver, needed for club data', y1: false, sp: true, spn: 'Plain balls; club markers for club data', out: true, dl: 3, av: 3, avn: 'Marked end of life at Shop Indoor Golf', pc: false },
+  { n: 'Full Swing KIT', p: 3999, pn: 'retailer sale', t: 'Radar + camera', pl: 'Behind', pln: '8–10 ft behind indoors', d: 21, dn: 'retailer room 9 x 13 x 21 ft', c0: null, c1: null, gs: 'yes', gsn: 'On GSPro list (Windows)', ns: true, yr: 0, yrn: 'No plan required; Premium app optional', y1: false, sp: true, spn: 'No marked balls or stickers (retailer)', out: null, dl: 3, av: 1, avn: '', pc: false },
+  { n: 'Foresight GC3', p: 3999, pn: 'listed', t: '3 cameras', pl: 'Beside', pln: 'About 2 ft beside', d: 16, dn: 'not published for a driver; shortest camera-unit retailer room', c0: null, c1: null, gs: 'cond', gsn: 'GSPro via FSX and Gold', ns: false, yr: 499, yrn: 'Gold: year 1 included, then $499 a year', y1: true, sp: true, spn: 'No special ball (retailer); markers for club data', out: true, dl: 3, av: 1, avn: '', pc: false },
+  { n: 'Garmin Approach R50', p: 4999.99, pn: 'suggested retail', t: '3 cameras, 10 in screen', pl: 'Beside', pln: 'About 1.5 ft beside', d: 16, dn: 'retailer room 9 x 13 x 16 ft', c0: null, c1: null, gs: 'yes', gsn: 'On GSPro list', ns: false, yr: 99.99, yrn: 'Garmin Golf for built-in course play', y1: false, sp: true, spn: 'Any ball; club stickers for club data', out: true, dl: 3, av: 1, avn: '', pc: true },
+  { n: 'Foresight GCQuad', p: 9999, pn: 'sale', t: '4 cameras', pl: 'Beside', pln: 'About 22 in beside', d: 18, dn: 'retailer room 10 x 15 x 18 ft', c0: null, c1: null, gs: 'cond', gsn: 'GSPro via FSX software', ns: false, yr: null, yrn: 'First year of Silver in sale bundles; renewal not published', y1: true, sp: null, spn: 'Ball rule not stated on pages read', out: null, dl: 4, av: 1, avn: '', pc: false },
+  { n: 'Trackman iO', p: 13995, pn: 'from', t: 'Radar, infrared and imaging', pl: 'Overhead', pln: 'Ceiling, in front of the tee', d: 18, dn: 'retailer room 9 ft 4 in x 14 x 18 ft', c0: 8.83, c1: 10.5, gs: 'no', gsn: 'Not on GSPro list', ns: false, yr: 700, yrn: 'Home software: year 1 included, then about $700 a year (retailer)', y1: true, sp: null, spn: 'Ball rule not stated on pages read', out: false, dl: 4, av: 1, avn: '', pc: false },
+  { n: 'Foresight Falcon', p: 16999, pn: 'regular', t: '4 cameras, overhead', pl: 'Overhead', pln: 'Ceiling mount', d: 16, dn: 'not published; shortest camera-unit retailer room', c0: 9.5, c1: 10.5, gs: 'yes', gsn: 'On GSPro list', ns: false, yr: null, yrn: 'Software bundle included; plan renewal not published', y1: true, sp: null, spn: 'Ball rule not stated on pages read', out: false, dl: 4, av: 1, avn: '', pc: false },
+  { n: 'Trackman 4', p: 25995, pn: 'Golf Galaxy', t: 'Dual radar', pl: 'Behind', pln: '6–9 ft 6 in behind (7 ft optimal)', d: 17, dn: '6 ft behind + 10 ft flight + 1 ft', c0: null, c1: null, gs: 'no', gsn: 'Not on GSPro list', ns: false, yr: 700, yrn: 'Home software: year 1 included, then about $700 a year (retailer)', y1: true, sp: true, spn: 'No marked balls (retailer)', out: true, dl: 4, av: 1, avn: '', pc: false },
+];
+
+const money = (v: number) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 });
+const three = (m: Model) => (m.yr === null ? null : Math.round((m.p + m.yr * (m.y1 ? 2 : 3)) * 100) / 100);
+const nModels = M.length;
+const nGs = M.filter((m) => m.gs !== 'no').length;
+const nNoPlan = M.filter((m) => m.ns).length;
+
+const faqs = [
+  {
+    q: 'Which launch monitor should I buy for a home simulator?',
+    a: 'Start with your room depth. If you have less than about 15 ft from screen to back wall, look at camera units that sit beside the ball, such as the SkyTrak ST MAX or Square Golf Omni. With 15 to 18 ft, radar units like the Garmin R10 or FlightScope Mevo+ fit and cost less. Then filter by budget, GSPro support and plans.',
+  },
+  {
+    q: 'How does this launch monitor quiz pick its matches?',
+    a: 'It removes models that break a hard rule (room depth, overhead ceiling range, budget, and any must-have you tick), then ranks the rest with our published spec-fit weights: room fit 30%, measured data 25%, 3-year cost 20%, software 15% and availability 10%. Your priority answer triples one weight. No scores are shown and nothing was tested hands-on.',
+  },
+  {
+    q: 'How much room depth do I need for a launch monitor?',
+    a: 'Radar units sit behind you: the Garmin R10 needs about 15 ft from screen to unit, the Mevo+ about 18 ft by FlightScope\'s minimum room and the Trackman 4 about 17 ft. Camera units sit beside the ball and add no depth; we plan 16 ft for most of them, or 12 ft for the SkyTrak ST MAX per a retailer\'s minimum room.',
+  },
+  {
+    q: 'Which launch monitors need no subscription?',
+    a: `In this quiz, ${nNoPlan} of ${nModels} models work for core data and simulator connection without a paid brand plan: the Garmin R10 (Garmin Golf is optional), Blue Tees Rainmaker after its included year, Square Golf, Square Golf Omni, FlightScope Mevo+, Mevo Gen2 and Full Swing KIT. Simulator software such as GSPro, $250 a year, is still a separate cost.`,
+  },
+  {
+    q: 'Can I use this quiz on my website?',
+    a: 'Yes. Use the embed code under the quiz: it loads in an iframe with a credit link to this page. The model data is also published under Creative Commons Attribution 4.0 in our launch monitor comparison table, which lists the source for every price, placement and plan.',
+  },
+];
+
+const schema = [
+  articleSchema({ title, description, path, published, updated, section: 'Launch Monitors', image: hero }),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: 'Which launch monitor should I buy? Quiz',
+    url: abs(path),
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  },
+];
+---
+<Base title={title} description={description} type="article" schema={schema} published={published.toISOString()} modified={updated.toISOString()} image={hero}>
+  <div class="wrap tracer">
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <a class="kicker" href="/launch-monitors/">Quiz</a>
+      <h1>{h1}</h1>
+      <p class="dek">{description}</p>
+      <div class="meta">
+        <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
+        <span>Updated <time datetime={updated.toISOString()}>December 10, 2026</time></span>
+        <a href="/how-we-research/">How we research</a>
+      </div>
+    </header>
+    <article class="prose" style="max-width: 860px; margin-top: 28px">
+      <p><strong>Short answer:</strong> the right launch monitor is the one your <strong>room depth</strong> allows first, then your budget and software. Under about 15 ft of depth, pick a camera unit beside the ball; with 15 to 18 ft, cheaper radar units behind you fit. Answer six questions and the quiz returns <strong>3 spec-based matches</strong> from {nModels} models, with the reasons and the catches. {nGs} of them work with GSPro, some only with a brand plan.</p>
+
+      <form class="calc lmq" id="lmq" onsubmit="return false" aria-label="Which launch monitor quiz">
+        <fieldset>
+          <legend>1–2. Your room</legend>
+          <div class="fields">
+            <label>Depth, screen to back wall (ft)<input type="number" id="q-d" min="8" max="40" step="0.5" value="16" inputmode="decimal" /></label>
+            <label>Ceiling height (ft)<input type="number" id="q-c" min="7" max="16" step="0.25" value="9.5" inputmode="decimal" /></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>3–4. Budget and players</legend>
+          <div class="fields">
+            <label>Most you'll spend on the launch monitor
+              <select id="q-b">
+                <option value="600">Up to $600</option>
+                <option value="1200">Up to $1,200</option>
+                <option value="2000" selected>Up to $2,000</option>
+                <option value="4000">Up to $4,000</option>
+                <option value="6000">Up to $6,000</option>
+                <option value="15000">Up to $15,000</option>
+                <option value="99999">No limit</option>
+              </select>
+            </label>
+            <label>Who will hit
+              <select id="q-h">
+                <option value="one" selected>Right- or left-handed only</option>
+                <option value="both">Both lefties and righties</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>5. Must-haves (tick any)</legend>
+          <div class="lmq-checks">
+            <label class="chk"><input type="checkbox" id="q-gs" /> Works with GSPro</label>
+            <label class="chk"><input type="checkbox" id="q-ns" /> No paid brand plan needed</label>
+            <label class="chk"><input type="checkbox" id="q-sp" /> Spin on plain balls (no RCT, dots or stickers)</label>
+            <label class="chk"><input type="checkbox" id="q-out" /> Also use it outdoors</label>
+            <label class="chk"><input type="checkbox" id="q-pc" /> Play without a PC or tablet</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>6. What matters most</legend>
+          <div class="fields">
+            <label>Priority
+              <select id="q-pr">
+                <option value="cost" selected>Lowest 3-year cost</option>
+                <option value="data">Most measured data</option>
+                <option value="room">Best fit for my room</option>
+              </select>
+            </label>
+          </div>
+        </fieldset>
+        <div id="lmq-out" class="lmq-out" aria-live="polite"></div>
+        <p class="note" id="lmq-why"></p>
+        <p class="note">Spec-based matches, not tested. Prices are listed prices seen in December 2026, many on holiday sale. 3-year cost = listed price + the plan needed for course play or key data. Always swing-test your ceiling before you buy.</p>
+      </form>
+
+      <h2>What models does the quiz compare?</h2>
+      <p>The quiz draws on {nModels} launch monitors with a listed price and a published or retailer placement, from $499.99 to $25,995. Placement sets the room depth each one needs, and the plan column sets its real 3-year cost. The full sourced data, with 30 models, is in our <a href="/launch-monitors/launch-monitor-comparison-table/">launch monitor comparison table</a>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Model</th><th>Listed price</th><th>Position</th><th>Depth to plan</th><th>GSPro</th><th>Plan</th><th>3-year cost</th></tr></thead>
+          <tbody>
+            {M.map((m) => (
+              <tr>
+                <td><strong>{m.n}</strong><br /><small>{m.t}</small></td>
+                <td>{money(m.p)} <small>({m.pn})</small></td>
+                <td>{m.pl}<br /><small>{m.pln}</small></td>
+                <td>{m.d} ft<br /><small>{m.dn}{m.c0 !== null ? `; ceiling ${m.c0 === 8.83 ? '8 ft 10 in' : m.c0 + ' ft'}–${m.c1} ft` : ''}</small></td>
+                <td>{m.gs === 'yes' ? 'Yes' : m.gs === 'cond' ? 'With condition' : 'No'}<br /><small>{m.gsn}</small></td>
+                <td><small>{m.yrn}</small></td>
+                <td>{three(m) === null ? <span class="na">Not calculable</span> : money(three(m) as number)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <h2>How does the quiz pick three matches?</h2>
+      <p>It applies hard rules first, then ranks what's left with our <a href="/how-we-research/#spec-fit-method">published spec-fit method</a>, the same weights we use on our "best" pages. It's spec-based, not tested, and it never shows a score.</p>
+      <ol>
+        <li><strong>Hard rules:</strong> the model must fit your depth, its listed price must be within your budget, an overhead unit's mount range must include your ceiling, and it must meet every must-have you tick. A must-have the maker doesn't confirm counts as not met.</li>
+        <li><strong>Ranking:</strong> room fit 30% (spare depth, plus a bonus for one shared position when lefties and righties both play), measured data 25% (club data depth and spin on plain balls), 3-year cost 20%, software 15% (GSPro without conditions scores highest) and availability 10% (back order and end-of-life notices count against). Your priority answer triples its weight.</li>
+        <li><strong>Depth to plan:</strong> radar units use the maker's distance behind the ball plus the minimum ball flight and 1 ft behind the screen, or the maker's minimum room. Camera units with no published room use 16 ft, the shortest retailer room we found for a camera unit (Garmin R50: 9 x 13 x 16 ft).</li>
+      </ol>
+      <p>Why depth comes first: radar units watch the ball fly and need distance behind you, while camera units read it at impact from beside you. Read <a href="/launch-monitors/radar-vs-photometric-launch-monitor/">radar vs photometric launch monitors</a> and our <a href="/launch-monitors/launch-monitor-space-requirements/">launch monitor space requirements</a> for the full numbers, then check width and ceiling in the <a href="/golf-simulators/golf-simulator-room-size-calculator/">room size calculator</a>.</p>
+
+      {related.length > 0 && (
+        <>
+          <h2>Related guides</h2>
+          <ul>
+            {related.map((g) => <li><a href={guideUrl(g)}>{g.data.h1}</a></li>)}
+          </ul>
+        </>
+      )}
+
+      <ShareWidget title="Which launch monitor quiz" kind="quiz" height={980} />
+
+      <section class="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </section>
+      <AuthorBox />
+      <section class="sources">
+        <h2>Sources</h2>
+        <ol>
+          <li><a href="/launch-monitors/launch-monitor-comparison-table/">GolfSimSpecs launch monitor comparison table (sources for every row)</a></li>
+          <li><a href="/launch-monitors/launch-monitor-space-chart/">GolfSimSpecs launch monitor space chart (placement and room sources)</a></li>
+          <li><a href="https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576" rel="nofollow noopener" target="_blank">Shop Indoor Golf: Launch monitor placement (room sizes)</a></li>
+          <li><a href="https://gsprogolf.com/" rel="nofollow noopener" target="_blank">GSPro: supported launch monitors</a></li>
+          <li><a href="https://foresightsports.com/products/gcquad" rel="nofollow noopener" target="_blank">Foresight Sports: GCQuad (price, club data)</a></li>
+          <li><a href="https://www.foresightsports.com/products/falcon-black-friday-special" rel="nofollow noopener" target="_blank">Foresight Sports: Falcon (price, software)</a></li>
+          <li><a href="https://help.foresightsports.com/hc/en-us/articles/44753196328723-GC3s-Launch-Pro-and-Launch-Pro-Indoor-Subscriptions-Updated-Subscription-Options" rel="nofollow noopener" target="_blank">Foresight help center: GC3s and Launch Pro subscriptions</a></li>
+          <li><a href="https://www.trackman.com/golf/launch-monitors/trackman-io" rel="nofollow noopener" target="_blank">Trackman: Trackman iO (price, no minimum distances)</a></li>
+          <li><a href="https://www.pgatoursuperstore.com/trackman-io---home-golf-launch-monitor/2000000058148.html" rel="nofollow noopener" target="_blank">PGA Tour Superstore: Trackman iO ceiling ranges</a></li>
+          <li><a href="https://www.golfgalaxy.com/f/trackman" rel="nofollow noopener" target="_blank">Golf Galaxy: Trackman 4 price</a></li>
+          <li><a href="https://indoorgolfoutlet.com/blogs/main/ceiling-height-for-golf-simulator-dimensions" rel="nofollow noopener" target="_blank">Indoor Golf Outlet: Falcon ceiling range</a></li>
+        </ol>
+      </section>
+    </article>
+  </div>
+  <style is:global>
+    .lmq-checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px 16px; }
+    .calc .lmq-checks label.chk { flex-direction: row; align-items: center; gap: 8px; color: var(--text); }
+    .calc .lmq-checks input { width: 18px; height: 18px; padding: 0; accent-color: var(--track); }
+    .lmq-out { display: grid; gap: 12px; margin-top: 20px; }
+    .lmq-card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 16px 18px; }
+    .lmq-card h3 { margin: 0 0 4px; font-size: 1.15rem; color: var(--ink); }
+    .lmq-card .lmq-meta { margin: 0 0 8px; font-size: 14px; color: var(--text-2); }
+    .lmq-card ul { margin: 6px 0 0; padding-left: 18px; font-size: 14px; }
+    .lmq-card li { margin: 3px 0; }
+    .lmq-card li.warn { color: var(--ember-ink); }
+    .lmq-rank { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--track-ink); margin-bottom: 4px; }
+    .lmq-none { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 16px; font-size: 15px; }
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--rule); border-radius: 10px; max-width: 100%; margin: 8px 0 18px; }
+    .prose .table-wrap table { display: table; margin: 0; min-width: 900px; font-size: 0.86rem; }
+    .table-wrap th, .table-wrap td { vertical-align: top; padding: 9px 10px; }
+    .table-wrap td:nth-child(1) { min-width: 150px; }
+    .table-wrap td:nth-child(2), .table-wrap td:nth-child(3), .table-wrap td:nth-child(4) { min-width: 120px; }
+    .table-wrap td:nth-child(5), .table-wrap td:nth-child(6) { min-width: 150px; }
+    .table-wrap td:nth-child(7) { min-width: 100px; }
+    .table-wrap small, .table-wrap .na { color: var(--text-3); }
+  </style>
+  <script is:inline define:vars={{ M }}>
+    (function () {
+      var f = document.getElementById('lmq'); if (!f) return;
+      var $ = function (id) { return document.getElementById(id); };
+      var out = $('lmq-out'), why = $('lmq-why');
+      function money(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 }); }
+      function three(m) { return m.yr === null ? null : Math.round((m.p + m.yr * (m.y1 ? 2 : 3)) * 100) / 100; }
+      function ftin(x) { var i = Math.round(x * 12); return Math.floor(i / 12) + ' ft' + (i % 12 ? ' ' + (i % 12) + ' in' : ''); }
+      function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+      function run() {
+        var d = parseFloat($('q-d').value) || 0, c = parseFloat($('q-c').value) || 0, b = +$('q-b').value;
+        var both = $('q-h').value === 'both', pr = $('q-pr').value;
+        var need = { gs: $('q-gs').checked, ns: $('q-ns').checked, sp: $('q-sp').checked, out: $('q-out').checked, pc: $('q-pc').checked };
+        var cut = { depth: 0, budget: 0, ceil: 0, must: 0 }, ok = [];
+        M.forEach(function (m) {
+          if (m.p > b) { cut.budget++; return; }
+          if (m.d > d) { cut.depth++; return; }
+          if (m.c0 !== null && (c < m.c0 || c > m.c1)) { cut.ceil++; return; }
+          if ((need.gs && m.gs === 'no') || (need.ns && !m.ns) || (need.sp && m.sp !== true) || (need.out && m.out !== true) || (need.pc && !m.pc)) { cut.must++; return; }
+          ok.push(m);
+        });
+        var costs = ok.map(three).filter(function (x) { return x !== null; });
+        var minC = costs.length ? Math.min.apply(null, costs) : 1;
+        var w = { room: 30, data: 25, cost: 20, soft: 15, av: 10 };
+        if (pr === 'cost') w.cost *= 3; else if (pr === 'data') w.data *= 3; else w.room *= 3;
+        ok.forEach(function (m) {
+          var spare = d - m.d;
+          var room = Math.min(1, 0.6 + spare / 5) + (both && m.pl !== 'Beside' ? 0.2 : 0) + (pr === 'room' && m.pl !== 'Behind' ? 0.2 : 0);
+          var data = (m.dl - 1) / 3 * 0.8 + (m.sp === true ? 0.2 : 0);
+          var t = three(m), cost = t === null ? 0.2 : Math.sqrt(minC / t);
+          var soft = m.gs === 'yes' ? 1 : m.gs === 'cond' ? 0.6 : 0.3;
+          var av = m.av === 1 ? 1 : m.av === 2 ? 0.5 : 0.2;
+          m._s = w.room * room + w.data * data + w.cost * cost + w.soft * soft + w.av * av;
+        });
+        ok.sort(function (a, z) { return z._s - a._s; });
+        var top = ok.slice(0, 3);
+        if (!top.length) {
+          out.innerHTML = '<div class="lmq-none"><strong>No model passes all your rules.</strong> Try a higher budget, untick a must-have, or check your depth: camera units beside the ball need the least room (from about 12 ft for the SkyTrak ST MAX, per a retailer).</div>';
+        } else {
+          var labels = ['Best match', 'Runner-up', 'Also fits'];
+          out.innerHTML = top.map(function (m, i) {
+            var t = three(m), pros = [], cons = [];
+            var spare = d - m.d;
+            pros.push(m.pl === 'Behind' ? 'Fits your ' + ftin(d) + ' depth with ' + ftin(spare) + ' to spare (' + m.pln + ')' : m.pl === 'Beside' ? 'Sits beside the ball (' + m.pln + '): no depth behind you' : 'Ceiling-mounted: your ' + ftin(c) + ' ceiling is inside its mount range');
+            if (m.gs === 'yes') pros.push(m.gsn === 'On GSPro list' ? 'On GSPro\'s supported list' : 'Works with GSPro: ' + m.gsn);
+            if (m.sp === true) pros.push('Spin on plain balls: ' + m.spn);
+            if (m.ns) pros.push('No paid brand plan needed for core data');
+            if (m.pc) pros.push('Plays without a PC: built-in screen and simulator');
+            if (both && m.pl !== 'Beside') pros.push('One position for lefties and righties');
+            if (m.gs === 'cond') cons.push(m.gsn);
+            if (m.gs === 'no') cons.push(m.gsn);
+            if (m.sp === false) cons.push(m.spn);
+            if (m.av > 1) cons.push(m.avn);
+            if (both && m.pl === 'Beside') cons.push('Move it to the other side for lefties');
+            if (m.pl !== 'Overhead' && c < 9) cons.push('Your ceiling is under the 9 ft most retailer rooms assume: swing-test first');
+            if (spare < 1 && m.pl === 'Behind') cons.push('Less than 1 ft of spare depth: measure carefully');
+            return '<div class="lmq-card"><span class="lmq-rank">' + labels[i] + '</span><h3>' + esc(m.n) + '</h3>' +
+              '<p class="lmq-meta">' + money(m.p) + ' (' + esc(m.pn) + ') · ' + esc(m.t) + ' · 3-year cost ' + (t === null ? 'not calculable (plan price not published)' : money(t)) + '</p>' +
+              '<ul>' + pros.slice(0, 4).map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + cons.slice(0, 3).map(function (x) { return '<li class="warn">' + esc(x) + '</li>'; }).join('') + '</ul>' +
+              '<p class="lmq-meta" style="margin-top:8px">Plan: ' + esc(m.yrn) + '</p></div>';
+          }).join('');
+        }
+        var parts = [];
+        if (cut.budget) parts.push(cut.budget + ' over budget');
+        if (cut.depth) parts.push(cut.depth + ' need more depth');
+        if (cut.ceil) parts.push(cut.ceil + ' overhead units outside your ceiling range');
+        if (cut.must) parts.push(cut.must + ' miss a must-have');
+        why.textContent = ok.length + ' of ' + M.length + ' models fit' + (parts.length ? '; excluded: ' + parts.join(', ') + '.' : '.');
+      }
+      f.addEventListener('input', run);
+      f.addEventListener('change', run);
+      run();
+    })();
+  </script>
+</Base>

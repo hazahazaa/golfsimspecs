@@ -123,7 +123,7 @@ Compare **ANSI lumens** to ANSI lumens. A number without "ANSI" may be measured 
 
 ## Why does room light matter more than lumens?
 
-Because a projector can't project black. Black on the screen is only as dark as the screen under your room lights. BenQ notes that light falling on the screen washes out the image and turns blacks gray, so contrast collapses even with a very bright projector.
+Because a projector can't project black. Black on the screen is only as dark as the screen under your room lights. BenQ notes that light falling on the screen washes out the image and turns blacks gray, so contrast collapses even with a very bright projector. Where to put your lights instead is in our [golf simulator lighting guide](/golf-simulators/golf-simulator-lighting/).
 
 That makes light control the cheapest brightness upgrade. BenQ's advice:
 
@@ -164,7 +164,7 @@ A 6,000-lumen laser projector costs far more than blackout curtains. If daylight
 
 ## The verdict
 
-For a dark basement and an image about **12 ft wide**, **3,000–4,000 lumens** is plenty. For a **14–16 ft** image, or a garage you can't fully black out, buy **4,000–6,000 lumens**, as BenQ recommends. Before you pay for the top band, block the windows and move the lights to the side: room light control does more for the picture than the last thousand lumens.
+For a dark basement and an image about **12 ft wide**, **3,000–4,000 lumens** is plenty. For a **14–16 ft** image, or a garage you can't fully black out, buy **4,000–6,000 lumens**, as BenQ recommends. Before you pay for the top band, block the windows and move the lights to the side: room light control does more for the picture than the last thousand lumens. Choosing between 1080p and 4K next? See [golf simulator projector resolution](/sim-setup/golf-simulator-projector-resolution/).
 
 :::next[Your next step]
 Work out your image width and mount distance before you compare brightness.

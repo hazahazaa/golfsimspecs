@@ -223,7 +223,7 @@ The "30 times" figure is Garmin's own claim. Factor ball cost into your budget i
 | FlightScope Mevo+ | $1,099 | $1,099 | **$1,099** | $1,849 |
 | FlightScope Mevo Gen2 | $1,149 | $1,149 | **$1,149** | $1,899 |
 
-The cheapest 3-year totals don't belong to the cheapest box. At sale prices, the MLM2PRO's plan makes it $272 dearer than the Rainmaker over three years. The Rainmaker's $79 app fee is optional per Blue Tees, and Square Golf charges one token per hole with 1,000 included, about 55 rounds, per Rain or Shine. Garmin Golf's price comes from MyGolfSpy, and the MLM2XPRO plan price is MyGolfSpy's figure, not Rapsodo's. For every plan, see [launch monitor subscription costs](/launch-monitors/launch-monitor-subscription-costs/).
+The cheapest 3-year totals don't belong to the cheapest box. At sale prices, the MLM2PRO's plan makes it $272 dearer than the Rainmaker over three years. The Rainmaker's $79 app fee is optional per Blue Tees, and Square Golf charges one token per hole with 1,000 included, about 55 rounds, per Rain or Shine. Garmin Golf's price comes from MyGolfSpy, and the MLM2XPRO plan price is MyGolfSpy's figure, not Rapsodo's. For every plan, see [launch monitor subscription costs](/launch-monitors/launch-monitor-subscription-costs/), and for the two best sellers head to head, [Garmin R10 vs Rapsodo MLM2PRO](/launch-monitors/garmin-r10-vs-rapsodo-mlm2pro/).
 
 :::tip[Check the sale end date]
 November sale prices in our table ran from $100 (Rainmaker) to $1,200 (Mevo+) below the regular price. If a sale is about to end, compare the regular prices too: at $699.99, the MLM2PRO's 3-year total becomes $1,229.97 and drops behind five rivals in the table.
