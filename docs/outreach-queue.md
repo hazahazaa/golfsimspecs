@@ -373,80 +373,8 @@ Could fit next to your buying factors. Thanks either way.
 
 GolfSimSpecs Editors
 
-## 2026-12-08 (ready)
-
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked). Cap 5 for golf; 4 items below, all to never-contacted domains, 0 follow-ups. Housekeeping: Sand Trap (#29) expired_unsent and removed from the older sections. No follow-up due today: NCG (#24) was already prepared on 12-07 (send it only if it is still a draft, and then it takes slot 5). If 12-07 items #33 Rogue Engineer or #34 Breaking Eighty are still unsent drafts/tabs, they are today's last chance (2-day rule): send them first and drop #4 then #3 below to stay at 5. Golfer Geeks (#31) follow-up is due 12-09. MX unchecked for all (no DNS in cloud).
-
-### 1. pitch — GolfBlogger (golfblogger.com, CSV #35)
-To: editor@golfblogger.com
-Subject: Guest article idea for GolfBlogger's offseason readers
-
-Hi,
-
-Your post on why the offseason is the best time to buy equipment fits a question Michigan golfers ask every December: can I fit a simulator at home? GolfBlogger has no piece on that yet. We would like to write one, free, three ideas:
-
-1. Ceiling height by golfer height, measured to the lowest joist
-2. A launch monitor's real 3-year cost once the subscription is added
-3. Garage sims in winter: door track clearance and room depth
-
-Original, sourced to maker specs, one link to our data, e.g.:
-https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height/
-
-GolfSimSpecs Editors
-golfsimspecs.com
-
-### 2. form — Plugged In Golf (pluggedingolf.com, CSV #36)
-Form: https://pluggedingolf.com/contact-us/contact-form/
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Room size for your MLM2XPRO review readers | message=below (leave the "If you are human, leave this field blank" field empty)
-
-Hi Matt,
-
-Your MLM2XPRO review mentions hitting a few balls in the garage. That is when readers ask how much room they need, and the review gives no distances. Rapsodo has not published XPRO figures yet; for the MLM2PRO it is 6.5 to 8.5 ft behind the ball plus 8 ft of ball flight.
-
-Our free chart lists published space needs for 23 launch monitors, including the MLM2PRO, Mevo Gen2 and GCQuad you have reviewed, each sourced:
-https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
-
-Thanks either way.
-
-GolfSimSpecs Editors
-
-### 3. pitch — Fairways Golf (fairwaysgolf.ca, CSV #37)
-To: info@fairwaysgolf.ca
-Subject: Guest article idea: a home simulator room plan for Canadian winters
-
-Hi,
-
-Your Shot Scope LM1 review covers the launch monitor, but Canadian readers who buy one for winter hit a second question: will it fit in the basement? We would like to write a free article for Fairways, three ideas:
-
-1. Ceiling height by golfer height, in feet and metres
-2. Basement vs garage: room depth each launch monitor needs
-3. A launch monitor's real 3-year cost with subscription
-
-Original, sourced to maker specs, one link to our free calculator:
-https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
-
-GolfSimSpecs Editors
-golfsimspecs.com
-
-### 4. form — Golf Span (golfspan.com, CSV #38)
-Form: https://www.golfspan.com/contact
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | message=below (no subject field; simple math check, owner answers it)
-
-Hi Matt,
-
-Readers of your best golf simulators guide get room sizes for the SkyTrak, R10 and Mevo picks, then a FAQ that suggests about 7 ft of ceiling for irons. Most makers and retailers plan on 9 to 10 ft for a full swing, so readers may want to check against their own height.
-
-Our free calculator checks ceiling, width and depth by golfer height and launch monitor, with sources:
-https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
-
-Could fit next to your room size FAQ. Thanks either way.
-
-GolfSimSpecs Editors
-
-### Décisions pour Lucas
-- Toujours en attente : Local Golf Sims (EJ Groff) propose de lier notre calculateur contre un lien retour (échange de liens) : pas de réponse tant que Lucas n'a pas décidé.
-
-BATCH 2026-12-08 (~18:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-08, Lucas clicks Send/Submit. See docs/outreach.csv for per-row status.
+## 2026-12-08 (ready): CLOSED 2026-12-11
+Items removed (2-day rule). #35 GolfBlogger sent 12-09 then dead (asked payment); #36 Plugged In Golf and #38 Golf Span form tabs unverifiable -> dead, no re-contact; #37 Fairways hard bounce -> dead. Local Golf Sims link-exchange decision still open (see today's section).
 
 ## 2026-12-09 (ready)
 
@@ -595,3 +523,42 @@ Could fit next to your launch monitor section. Thanks either way.
 GolfSimSpecs Editors
 
 BATCH 2026-12-10 (~15:00 UTC, Mac RC, Triumph): DRAFTED 2026-12-10 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-09 email items confirmed SENT 2026-12-10 (forms unverifiable). See docs/outreach.csv.
+
+## 2026-12-11 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 5 for golf: 2 items, both forms to never-contacted domains, 0 follow-ups. Follow-up due today: WiscoGolf #32 only, cancelled (it already got the pitch twice on 12-06) -> dead. Contacts marked dead today: 5 (#32 WiscoGolf, #33 Rogue Engineer replied without link, #36 Plugged In Golf and #38 Golf Span old form tabs, #43 Golf Leap bounce). Pool: 21 "new" after refill (12 rejected, 11 added). Slots 3-5 left free: today's candidates were retailers, AI review farms, sites already contacted or rejected earlier (Independent Golf Reviews, The Golf Wire), or had no published contact. 12-10 drafts #44 Adam Young and #45 American Golfer stay valid until 12-12 if still unsent. Next follow-up: Breaking Eighty #34 on 12-12.
+
+### 1. form — ThePricer (thepricer.org, CSV #47)
+Form: https://www.thepricer.org/contact-us/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Launch monitor app plans for your golf simulator cost guide | message=below
+
+Hi Alec,
+
+Your golf simulator cost guide does a good job on software over five and ten years (GSPro, Trackman Home). One cost readers still miss is the launch monitor's own app plan: Rapsodo, Garmin, SkyTrak and Bushnell all charge one, from $0 to about $600 over three years.
+
+We added up listed prices plus three years of each brand's plan for 10 home launch monitors, with the method and every source listed:
+https://golfsimspecs.com/launch-monitors/launch-monitor-true-cost-study/
+
+Free to cite if it helps your launch monitor section. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 2. form — Critical Golf (criticalgolf.com, CSV #48)
+Form: https://criticalgolf.com/contact-us
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=(no subject field: paste the first line below as the start of the message) | message=below
+
+Subject: A current reference for your portable launch monitor section
+
+Hi Tyler,
+
+Readers landing on your Simulators / portable launch monitors page find four reviews from October 2014 (ES12, ES14, SC100 and the original SkyTrak). Many now ask how today's $200 to $2,000 units compare before they buy.
+
+Our free table lists 30 current launch monitors with listed price, radar or camera, placement, how spin is measured and yearly plans, every row sourced to the maker or a retailer:
+https://golfsimspecs.com/launch-monitors/launch-monitor-comparison-table/
+
+Could work as a pointer at the top of that page. Thanks either way.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Toujours en attente : Local Golf Sims (EJ Groff) propose de lier notre calculateur contre un lien retour (échange de liens) : pas de réponse tant que Lucas n'a pas décidé.
