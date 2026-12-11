@@ -562,3 +562,5 @@ GolfSimSpecs Editors
 
 ### Décisions pour Lucas
 - Aucune. (Local Golf Sims : échange accepté par Lucas le 2026-12-09, notre lien est en ligne ; vérifier son lien vers le calculateur vers le 12-16.)
+
+BATCH 2026-12-11 (~15:10 UTC, Mac RC, Triumph): DRAFTED 2026-12-11 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-10 email items confirmed SENT (12-10/12-11). See docs/outreach.csv.
