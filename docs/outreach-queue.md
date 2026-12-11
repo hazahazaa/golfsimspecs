@@ -374,7 +374,7 @@ Could fit next to your buying factors. Thanks either way.
 GolfSimSpecs Editors
 
 ## 2026-12-08 (ready): CLOSED 2026-12-11
-Items removed (2-day rule). #35 GolfBlogger sent 12-09 then dead (asked payment); #36 Plugged In Golf and #38 Golf Span form tabs unverifiable -> dead, no re-contact; #37 Fairways hard bounce -> dead. Local Golf Sims link-exchange decision still open (see today's section).
+Items removed (2-day rule). #35 GolfBlogger sent 12-09 then dead (asked payment); #36 Plugged In Golf and #38 Golf Span form tabs unverifiable -> dead, no re-contact; #37 Fairways hard bounce -> dead. Local Golf Sims link exchange: approved by Lucas 2026-12-09.
 
 ## 2026-12-09 (ready)
 
@@ -561,4 +561,4 @@ Could work as a pointer at the top of that page. Thanks either way.
 GolfSimSpecs Editors
 
 ### Décisions pour Lucas
-- Toujours en attente : Local Golf Sims (EJ Groff) propose de lier notre calculateur contre un lien retour (échange de liens) : pas de réponse tant que Lucas n'a pas décidé.
+- Aucune. (Local Golf Sims : échange accepté par Lucas le 2026-12-09, notre lien est en ligne ; vérifier son lien vers le calculateur vers le 12-16.)
