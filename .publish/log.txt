@@ -11,3 +11,4 @@
 2026-12-09 best-golf-simulator-package
 2026-12-10 garmin-r50-vs-skytrak-plus
 2026-12-11 golf-simulator-soundproofing
+2026-12-12 skytrak-plus-vs-garmin-r10
