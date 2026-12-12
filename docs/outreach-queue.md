@@ -376,87 +376,8 @@ GolfSimSpecs Editors
 ## 2026-12-08 (ready): CLOSED 2026-12-11
 Items removed (2-day rule). #35 GolfBlogger sent 12-09 then dead (asked payment); #36 Plugged In Golf and #38 Golf Span form tabs unverifiable -> dead, no re-contact; #37 Fairways hard bounce -> dead. Local Golf Sims link exchange: approved by Lucas 2026-12-09.
 
-## 2026-12-09 (ready)
-
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked). Cap 5 for golf: 4 to never-contacted domains + 1 follow-up (Golfer Geeks, the only one due today). Contacts marked dead today: 0 (WiscoGolf #32 got a duplicate on 12-06: no follow-up, ever). Pool: 26 "new" after refill. MX unchecked for all (no DNS in cloud). The 12-08 drafts (#35-38) stay valid until 2026-12-10; send those first if still unsent, then these.
-
-### 1. follow-up — Golfer Geeks (golfergeeks.com, CSV #31)
-To: info@golfergeeks.com
-Subject: Reply in thread: Guest article ideas for Golfer Geeks (home simulator setup)
-
-Hi Jamie, just bumping this in case it got buried. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 2. pitch — TwinCitiesGolf.com (twincitiesgolf.com, CSV #39)
-To: info@twincitiesgolf.com
-Subject: A written room check for your home simulator specs page
-
-Hi TwinCitiesGolf team,
-
-Your home indoor golf simulator page has the Pioneer Golf video, but no written numbers to check a basement against while measuring. With Minnesota winters, that is the first question readers have.
-
-Our free calculator checks ceiling height, width and depth against the golfer's height, handedness and each launch monitor's published space needs, with sources:
-https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
-
-Could sit under the video as a quick self-check. Thanks either way.
-
-GolfSimSpecs Editors
-golfsimspecs.com
-
-### 3. pitch — Smart Home Perfected (smarthomeperfected.com, CSV #40)
-To: info@smarthomeperfected.com
-Subject: Throw distances for two picks in your golf simulator projector guide
-
-Hi Sophia,
-
-Your golf simulator projector guide works out the distance for a 10 ft screen for the Optoma and BenQ AH700ST, which is what readers with 8 to 9 ft garage ceilings need. The ViewSonic LS740HD and BenQ AH30ST only get a throw ratio, so readers have to do that math themselves.
-
-Our free throw calculator turns any ratio and screen size into a distance range, and shows the formula:
-https://golfsimspecs.com/sim-setup/golf-simulator-projector-throw-calculator/
-
-Could fit next to those two picks. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 4. pitch — Ceedo (ceedo.com, CSV #41)
-To: support@ceedo.com
-Subject: Missing throw figures in your golf simulator projector list
-
-Hi Sarah,
-
-Readers of your best projectors for golf simulators list get a throw figure for the GT1090HDR, LG HU85LA and GT5600, but none for the BenQ TK710STi, Optoma GT2100HDR or BenQ LK936ST. Those three are the ones most buyers mount behind the hitting area, so distance decides the fit.
-
-Our free throw calculator has the LK936ST preset and takes any other ratio, with the formula shown:
-https://golfsimspecs.com/sim-setup/golf-simulator-projector-throw-calculator/
-
-Could fit in your buying guide's room depth section. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 5. form — Senior Golf Source (seniorgolfsource.com, CSV #42)
-Form: https://www.seniorgolfsource.com/contact/
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=(none, form has Name, Email, Comment or Message) | message=below
-
-Hi,
-
-Your senior golfer spotlights show how many readers want to keep playing for decades. Winter is where many lose their swing, and Senior Golf Source has nothing yet on practicing at home. We would like to write one free article, three ideas:
-
-1. Ceiling height and room size for a home setup, by golfer height
-2. Low-cost launch monitors and what they really cost over 3 years
-3. A safe indoor practice corner: mat, net and clearance checklist
-
-Original, sourced to maker specs, one link to our guide, e.g.:
-https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height/
-
-GolfSimSpecs Editors
-golfsimspecs.com
-
-### Décisions pour Lucas
-- Toujours en attente : Local Golf Sims (EJ Groff) propose de lier notre calculateur contre un lien retour (échange de liens) : pas de réponse tant que Lucas n'a pas décidé.
-
-BATCH 2026-12-09 (~15:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-09 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-08 email items confirmed SENT 2026-12-09. See docs/outreach.csv.
-BATCH 2026-12-09: CSV #37 fairwaysgolf.ca hard bounce (550 No Such User) -> dead.
+## 2026-12-09 (ready): CLOSED 2026-12-12
+Items removed (2-day rule). #31 Golfer Geeks follow-up, #39 TwinCitiesGolf, #40 Smart Home Perfected, #41 Ceedo: sent 12-10. #42 Senior Golf Source form tab (12-09): submission unverifiable, past 2-day window -> dead, no re-contact.
 
 ## 2026-12-10 (ready)
 
@@ -564,3 +485,53 @@ GolfSimSpecs Editors
 - Aucune. (Local Golf Sims : échange accepté par Lucas le 2026-12-09, notre lien est en ligne ; vérifier son lien vers le calculateur vers le 12-16.)
 
 BATCH 2026-12-11 (~15:10 UTC, Mac RC, Triumph): DRAFTED 2026-12-11 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-10 email items confirmed SENT (12-10/12-11). See docs/outreach.csv.
+
+## 2026-12-12 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 5 for golf (7 from tomorrow): 3 items = 2 forms to never-contacted domains + 1 follow-up (Breaking Eighty #34, the only one due today). Contacts marked dead today: 1 (#42 Senior Golf Source, old form tab). Pool: 20 "new" after refill (8 rejected, 2 used, 9 added). Slots 4-5 left free: today's candidates were big media without a published author email (Popular Science, InsideHook, House Digest), a big UK title with little overlap (Golf Monthly), AI/listicle farms, a coaching venue, or sites that would not load from the cloud (Fourteen40, Tee Time Tales, One More Roll, CDA Press: retry later). Still valid if unsent: 12-10 form #46 The Left Rough (last day today), 12-11 forms #47 ThePricer and #48 Critical Golf (until 12-13).
+Note for the writer routine (not a decision): the ceiling height guide and the room size calculator pitched today do not link to the hub's buying/cost guide; add a descriptive link (e.g. to best-golf-simulator-for-home once live 12-15, or the cost calculator).
+
+### 1. follow-up — Breaking Eighty (breakingeighty.com, CSV #34)
+To: sean@breakingeighty.com
+Subject: Reply in thread: Room size for the launch monitors on your indoor list
+
+Hi Sean, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 2. form — Swing Yard (swingyard.com, CSV #49)
+Form: https://swingyard.com/contact/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=(no subject field: paste the first line below as the start of the message) | message=below
+(Form fields seen: Name (first, last), Email, Comment or Message. Captcha not confirmed from the cloud.)
+
+Subject: Room fit by golfer height for your best golf simulators guide
+
+Hi Tim,
+
+Your best golf simulators for home guide gives a minimum room for five of the six packages, but none for the Trackman 4, and the same minimum for a 5 ft 6 in golfer as for a 6 ft 3 in one. Taller golfers are the ones who hit the ceiling.
+
+Our free calculator checks ceiling, width and depth against the golfer's height, handedness and each launch monitor's published space needs, sources listed:
+https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
+
+Could fit next to your FAQ on room size. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 3. form — Elkstone Basements (elkstonebasements.com, CSV #50)
+Form: https://elkstonebasements.com/contact-us/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=(if asked) Ceiling height by golfer height for your basement golf room guide | message=below
+(Contractor contact form: if it requires a phone number or a project address, skip this item and set CSV #50 to dead.)
+
+Hi Elkstone team,
+
+Your basement golf simulator room size guide gives clear compact, comfortable and premium ranges (9 ft 6 in to 12 ft ceilings). The one thing homeowners still ask is how high their own swing goes, since a 6 ft 3 in golfer needs more than a 5 ft 6 in one.
+
+Our free guide estimates the clear height needed by golfer height, with the formula and assumptions shown:
+https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height/
+
+Could help readers in your ceiling height section. Thanks either way.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Aucune.
