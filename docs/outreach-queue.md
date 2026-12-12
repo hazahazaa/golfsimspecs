@@ -535,3 +535,5 @@ GolfSimSpecs Editors
 
 ### Décisions pour Lucas
 - Aucune.
+
+BATCH 2026-12-12 (~15:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-12 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-11 email items confirmed SENT 2026-12-12 (f/u 12-17). See docs/outreach.csv. #3 Elkstone SKIPPED (form needs phone + reCAPTCHA) -> dead.
