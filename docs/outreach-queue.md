@@ -379,71 +379,8 @@ Items removed (2-day rule). #35 GolfBlogger sent 12-09 then dead (asked payment)
 ## 2026-12-09 (ready): CLOSED 2026-12-12
 Items removed (2-day rule). #31 Golfer Geeks follow-up, #39 TwinCitiesGolf, #40 Smart Home Perfected, #41 Ceedo: sent 12-10. #42 Senior Golf Source form tab (12-09): submission unverifiable, past 2-day window -> dead, no re-contact.
 
-## 2026-12-10 (ready)
-
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked). Cap 5 for golf: 4 items, all to never-contacted domains, 0 follow-ups (none due: WiscoGolf #32 gets none, Breaking Eighty #34 due 12-12, GolfBlogger #35 due 12-14; Golfer Geeks #31 follow-up already drafted 12-09). Contacts marked dead today: 0. Pool: 22 "new" after refill (12 rejected today, 11 added from Feedspot coaching/equipment lists). Slot 5 left free: no other prospect passed the fit/contact check (retailers, AI review farms, no published contact). Reminders for the sender: Rogue Engineer form #33 (12-07/12-08) expires after today; 12-08 form tabs #36 Plugged In Golf and #38 Golf Span expire 12-11 if not submitted; 12-09 drafts #39-42 stay valid until 12-11.
-
-### 1. pitch — Golf Leap (golfleap.com, CSV #43)
-To: info@golfleap.com
-Subject: Current prices and plans for your budget launch monitor list
-
-Hi Golf Leap team,
-
-Your best budget launch monitors guide is a good start for beginners, but it was last updated in January 2024 and gives no prices, subscription costs or room needs for the R10, MLM2PRO, SC300i or Mevo.
-
-Our free comparison table lists 30 launch monitors with current listed prices, yearly plans, how spin is measured and where each one sits (when published), every row sourced to the maker or a retailer:
-https://golfsimspecs.com/launch-monitors/launch-monitor-comparison-table/
-
-Could help your Indoor Practice section. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 2. pitch — Adam Young Golf (adamyounggolf.com, CSV #44)
-To: adam@adamyounggolf.com
-Subject: Measured vs calculated spin, for your wedge study readers
-
-Hi Adam,
-
-Your tight vs perfect lies wedge study shows how much a mat can change launch monitor numbers. Readers copying it at home will ask which monitors actually measure spin and which estimate it, since that decides whether their own wedge data means anything.
-
-Our free table shows, for 30 launch monitors, how each one gets spin (measured, special balls needed, or not listed), with sources:
-https://golfsimspecs.com/launch-monitors/launch-monitor-comparison-table/
-
-Might be a useful footnote to the study. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 3. pitch — American Golfer (americangolfer.blogspot.com, CSV #45)
-To: neohiogolf@yahoo.com
-Subject: Data: what 10 launch monitors really cost over 3 years
-
-Hi American Golfer team,
-
-With launch monitors on many holiday lists, your equipment readers may like this: we added up listed prices and three years of each brand's app plan for 10 home launch monitors. Plans add $0 to $600, and the cheapest unit at checkout ranks only 4th once its plan is paid. Rapsodo's MLM2PRO plan alone costs $599.97 over three years.
-
-Full table, method and sources (free to cite with a link):
-https://golfsimspecs.com/launch-monitors/launch-monitor-true-cost-study/
-
-GolfSimSpecs Editors
-golfsimspecs.com
-
-### 4. form — The Left Rough (theleftrough.com, CSV #46)
-Form: https://theleftrough.com/contact-us/
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Sourced room figures for your golf simulator dimensions guide | message=below
-(The page showed a bot check from the cloud; if no form appears after it, skip this item and set CSV #46 to dead.)
-
-Hi Charlie,
-
-Your golf simulator room dimensions guide gives solid numbers for Trackman and the Mevo+, but the SkyTrak figures come from user reports, and most other launch monitors are not covered.
-
-Our free chart lists the published space needs (distance behind or beside the ball, ball flight, ceiling) for 23 launch monitors, each sourced to the maker or a retailer, including the SkyTrak ST MAX user guide:
-https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
-
-Could fit next to your launch monitor section. Thanks either way.
-
-GolfSimSpecs Editors
-
-BATCH 2026-12-10 (~15:00 UTC, Mac RC, Triumph): DRAFTED 2026-12-10 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-09 email items confirmed SENT 2026-12-10 (forms unverifiable). See docs/outreach.csv.
+## 2026-12-10 (ready): CLOSED 2026-12-13
+Items removed (2-day rule). #43 Golf Leap bounced (dead), #44 Adam Young and #45 American Golfer sent (f/u 12-16). #46 The Left Rough form tab (12-10): submission unverifiable, past 2-day window -> dead, no re-contact.
 
 ## 2026-12-11 (ready)
 
@@ -537,3 +474,56 @@ GolfSimSpecs Editors
 - Aucune.
 
 BATCH 2026-12-12 (~15:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-12 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-11 email items confirmed SENT 2026-12-12 (f/u 12-17). See docs/outreach.csv. #3 Elkstone SKIPPED (form needs phone + reCAPTCHA) -> dead.
+
+## 2026-12-13 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf from today: 3 items, all to never-contacted domains (2 emails, 1 form), 0 follow-ups (none due: next are #39-41 on 12-15, #44-45 on 12-16). Contacts marked dead today: 1 (#46 The Left Rough, old form tab); #26 Practical Golf expired_unsent (queued since 12-02). Pool: 21 "new" after refill (17 rejected/used, 16 added). Slots 4-7 left free: today's candidates were already contacted (Projector Central, Home Theater HiFi, Smart Home Hookup, Tom's Guide, Golf Link, Active), AI/listicle farms, venues, or had no published contact (GearBrain, Golf One Daily, Basement Golf, The Mulligan, Talk of the House, Pojo). Still valid if unsent: 12-11 forms #47 ThePricer and #48 Critical Golf (last day today), 12-12 form #49 Swing Yard (until 12-14).
+
+### 1. pitch — The Gentleman's Journal (thegentlemansjournal.com, CSV #51)
+To: contact@thegentlemansjournal.com
+Subject: Space figures for your best golf simulators guide
+
+Hi Rupert,
+
+Your best golf simulators guide gives room depth for six of the nine picks, but none for the SkyTrak+, and the Mevo+ appears as 12 ft in the comparison but 6 to 8 ft behind the ball in its review.
+
+Our free chart lists the published space needs (distance from the ball, ball flight, ceiling) for 23 launch monitors in feet and meters, each sourced to the maker or a retailer, including FlightScope's own Mevo+ setup sheet:
+https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
+
+Could help readers who measure before they buy. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 2. pitch — Austad's Golf (austads.com, CSV #52)
+To: customerservice@austadgolf.com
+Subject: Ceiling height by golfer height for your DIY simulator checklist
+
+Hi Austad's team (for Brady H.),
+
+Your DIY golf simulator checklist gives clear room ranges, from 8 ft net-only setups to 10 ft or more for drivers. The question many buyers still ask is how high their own swing goes, since a 6 ft 3 in golfer needs more clearance than a 5 ft 6 in one.
+
+Our free guide estimates the clear height needed by golfer height, with the formula and assumptions shown:
+https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height/
+
+Could fit next to your ceiling height line. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 3. form — Golficity (golficity.com, CSV #53)
+Form: https://golficity.com/contact-us/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Three-year plan costs for your budget launch monitor comparison | message=below
+(Form has an image anti-spam captcha: the owner answers it before submitting.)
+
+Hi Frank,
+
+Your budget launch monitor comparison explains each brand's plan well (Rapsodo Premium, Square credits, Mevo Gen 2 packages). Readers weighing the R10 against the MLM2PRO may also want the totals: over three years Rapsodo Premium adds about $600 and Garmin Golf about $300, so the cheapest unit at checkout ranks 4th of 10 once plans are paid.
+
+Our free study lists price plus three years of each brand's plan, with method and sources:
+https://golfsimspecs.com/launch-monitors/launch-monitor-true-cost-study/
+
+Free to cite if it helps. Thanks either way.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Aucune.
