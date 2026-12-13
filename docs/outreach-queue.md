@@ -428,7 +428,7 @@ BATCH 2026-12-11 (~15:10 UTC, Mac RC, Triumph): DRAFTED 2026-12-11 (emails as Tr
 Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 5 for golf (7 from tomorrow): 3 items = 2 forms to never-contacted domains + 1 follow-up (Breaking Eighty #34, the only one due today). Contacts marked dead today: 1 (#42 Senior Golf Source, old form tab). Pool: 20 "new" after refill (8 rejected, 2 used, 9 added). Slots 4-5 left free: today's candidates were big media without a published author email (Popular Science, InsideHook, House Digest), a big UK title with little overlap (Golf Monthly), AI/listicle farms, a coaching venue, or sites that would not load from the cloud (Fourteen40, Tee Time Tales, One More Roll, CDA Press: retry later). Still valid if unsent: 12-10 form #46 The Left Rough (last day today), 12-11 forms #47 ThePricer and #48 Critical Golf (until 12-13).
 Note for the writer routine (not a decision): the ceiling height guide and the room size calculator pitched today do not link to the hub's buying/cost guide; add a descriptive link (e.g. to best-golf-simulator-for-home once live 12-15, or the cost calculator).
 
-### 1. follow-up — Breaking Eighty (breakingeighty.com, CSV #34)
+### 1. follow-up — Breaking Eighty (breakingeighty.com, CSV #34) (SENT 2026-12-12)
 To: sean@breakingeighty.com
 Subject: Reply in thread: Room size for the launch monitors on your indoor list
 
@@ -479,7 +479,7 @@ BATCH 2026-12-12 (~15:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-12 (emails as Tr
 
 Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf from today: 3 items, all to never-contacted domains (2 emails, 1 form), 0 follow-ups (none due: next are #39-41 on 12-15, #44-45 on 12-16). Contacts marked dead today: 1 (#46 The Left Rough, old form tab); #26 Practical Golf expired_unsent (queued since 12-02). Pool: 21 "new" after refill (17 rejected/used, 16 added). Slots 4-7 left free: today's candidates were already contacted (Projector Central, Home Theater HiFi, Smart Home Hookup, Tom's Guide, Golf Link, Active), AI/listicle farms, venues, or had no published contact (GearBrain, Golf One Daily, Basement Golf, The Mulligan, Talk of the House, Pojo). Still valid if unsent: 12-11 forms #47 ThePricer and #48 Critical Golf (last day today), 12-12 form #49 Swing Yard (until 12-14).
 
-### 1. pitch — The Gentleman's Journal (thegentlemansjournal.com, CSV #51)
+### 1. pitch — The Gentleman's Journal (thegentlemansjournal.com, CSV #51) (DRAFTED 2026-12-13)
 To: contact@thegentlemansjournal.com
 Subject: Space figures for your best golf simulators guide
 
@@ -494,7 +494,7 @@ Could help readers who measure before they buy. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 2. pitch — Austad's Golf (austads.com, CSV #52)
+### 2. pitch — Austad's Golf (austads.com, CSV #52) (DRAFTED 2026-12-13)
 To: customerservice@austadgolf.com
 Subject: Ceiling height by golfer height for your DIY simulator checklist
 
@@ -509,7 +509,7 @@ Could fit next to your ceiling height line. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 3. form — Golficity (golficity.com, CSV #53)
+### 3. form — Golficity (golficity.com, CSV #53) (DRAFTED 2026-12-13)
 Form: https://golficity.com/contact-us/
 Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Three-year plan costs for your budget launch monitor comparison | message=below
 (Form has an image anti-spam captcha: the owner answers it before submitting.)
