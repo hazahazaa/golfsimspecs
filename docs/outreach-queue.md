@@ -382,46 +382,8 @@ Items removed (2-day rule). #31 Golfer Geeks follow-up, #39 TwinCitiesGolf, #40 
 ## 2026-12-10 (ready): CLOSED 2026-12-13
 Items removed (2-day rule). #43 Golf Leap bounced (dead), #44 Adam Young and #45 American Golfer sent (f/u 12-16). #46 The Left Rough form tab (12-10): submission unverifiable, past 2-day window -> dead, no re-contact.
 
-## 2026-12-11 (ready)
-
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 5 for golf: 2 items, both forms to never-contacted domains, 0 follow-ups. Follow-up due today: WiscoGolf #32 only, cancelled (it already got the pitch twice on 12-06) -> dead. Contacts marked dead today: 5 (#32 WiscoGolf, #33 Rogue Engineer replied without link, #36 Plugged In Golf and #38 Golf Span old form tabs, #43 Golf Leap bounce). Pool: 21 "new" after refill (12 rejected, 11 added). Slots 3-5 left free: today's candidates were retailers, AI review farms, sites already contacted or rejected earlier (Independent Golf Reviews, The Golf Wire), or had no published contact. 12-10 drafts #44 Adam Young and #45 American Golfer stay valid until 12-12 if still unsent. Next follow-up: Breaking Eighty #34 on 12-12.
-
-### 1. form — ThePricer (thepricer.org, CSV #47)
-Form: https://www.thepricer.org/contact-us/
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Launch monitor app plans for your golf simulator cost guide | message=below
-
-Hi Alec,
-
-Your golf simulator cost guide does a good job on software over five and ten years (GSPro, Trackman Home). One cost readers still miss is the launch monitor's own app plan: Rapsodo, Garmin, SkyTrak and Bushnell all charge one, from $0 to about $600 over three years.
-
-We added up listed prices plus three years of each brand's plan for 10 home launch monitors, with the method and every source listed:
-https://golfsimspecs.com/launch-monitors/launch-monitor-true-cost-study/
-
-Free to cite if it helps your launch monitor section. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 2. form — Critical Golf (criticalgolf.com, CSV #48)
-Form: https://criticalgolf.com/contact-us
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=(no subject field: paste the first line below as the start of the message) | message=below
-
-Subject: A current reference for your portable launch monitor section
-
-Hi Tyler,
-
-Readers landing on your Simulators / portable launch monitors page find four reviews from October 2014 (ES12, ES14, SC100 and the original SkyTrak). Many now ask how today's $200 to $2,000 units compare before they buy.
-
-Our free table lists 30 current launch monitors with listed price, radar or camera, placement, how spin is measured and yearly plans, every row sourced to the maker or a retailer:
-https://golfsimspecs.com/launch-monitors/launch-monitor-comparison-table/
-
-Could work as a pointer at the top of that page. Thanks either way.
-
-GolfSimSpecs Editors
-
-### Décisions pour Lucas
-- Aucune. (Local Golf Sims : échange accepté par Lucas le 2026-12-09, notre lien est en ligne ; vérifier son lien vers le calculateur vers le 12-16.)
-
-BATCH 2026-12-11 (~15:10 UTC, Mac RC, Triumph): DRAFTED 2026-12-11 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-10 email items confirmed SENT (12-10/12-11). See docs/outreach.csv.
+## 2026-12-11 (ready): CLOSED 2026-12-14
+Items removed (2-day rule). #47 ThePricer and #48 Critical Golf form tabs (12-11): submission unverifiable, past 2-day window -> dead, no re-contact.
 
 ## 2026-12-12 (ready)
 
@@ -522,6 +484,28 @@ Our free study lists price plus three years of each brand's plan, with method an
 https://golfsimspecs.com/launch-monitors/launch-monitor-true-cost-study/
 
 Free to cite if it helps. Thanks either way.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Aucune.
+
+## 2026-12-14 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 1 item, an email to a never-contacted domain, 0 follow-ups (none due: #39-41 on 12-15, #44-45 on 12-16). Contacts marked dead today: 2 (#47 ThePricer, #48 Critical Golf, old form tabs). Pool: 22 "new" after refill (12 pool rows rejected + 6 new finds rejected, 1 used, 14 added: sim YouTubers from Feedspot, PGA of Canada, Titleist forum, Heavy). Slots 2-7 left free: today's candidates were UK/AU outlets, club-facility features, contributor/placed content (Resident, Attire Club, BJJEE, Golf Oklahoma), old trade pieces without a readable email (Residential Systems, HomeCrux), or AI listicle farms. Golf prospects with a published editorial contact are close to exhausted; next pool source = sim YouTubers' published business emails. Still valid if unsent: 12-12 form #49 Swing Yard (last day today), 12-13 items #51-53 (until 12-15).
+
+### 1. pitch — CE Pro (cepro.com, CSV #54)
+To: nicholas.boever@emeraldx.com
+Subject: Throw distance math for golf simulator rooms
+
+Hi Nick,
+
+Your Florida golf simulator project (Sony laser projector with a short-throw lens) shows the call integrators make on every sim room: where the lens can go without hanging over the golfer. Throw distance is throw ratio times image width, so a 0.85 lens on a 12 ft wide image sits about 10.2 ft out, almost above a tee 10 ft from the screen.
+
+Our free calculator runs that math for any ratio and screen width, and shows where the projector lands relative to the tee:
+https://golfsimspecs.com/sim-setup/golf-simulator-projector-throw-calculator/
+
+Could be a handy reference for future sim room projects. Thanks either way.
 
 GolfSimSpecs Editors
 
