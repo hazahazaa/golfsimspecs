@@ -441,7 +441,7 @@ BATCH 2026-12-12 (~15:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-12 (emails as Tr
 
 Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf from today: 3 items, all to never-contacted domains (2 emails, 1 form), 0 follow-ups (none due: next are #39-41 on 12-15, #44-45 on 12-16). Contacts marked dead today: 1 (#46 The Left Rough, old form tab); #26 Practical Golf expired_unsent (queued since 12-02). Pool: 21 "new" after refill (17 rejected/used, 16 added). Slots 4-7 left free: today's candidates were already contacted (Projector Central, Home Theater HiFi, Smart Home Hookup, Tom's Guide, Golf Link, Active), AI/listicle farms, venues, or had no published contact (GearBrain, Golf One Daily, Basement Golf, The Mulligan, Talk of the House, Pojo). Still valid if unsent: 12-11 forms #47 ThePricer and #48 Critical Golf (last day today), 12-12 form #49 Swing Yard (until 12-14).
 
-### 1. pitch — The Gentleman's Journal (thegentlemansjournal.com, CSV #51) (DRAFTED 2026-12-13)
+### 1. pitch — The Gentleman's Journal (thegentlemansjournal.com, CSV #51) (SENT 2026-12-13)
 To: contact@thegentlemansjournal.com
 Subject: Space figures for your best golf simulators guide
 
@@ -456,7 +456,7 @@ Could help readers who measure before they buy. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 2. pitch — Austad's Golf (austads.com, CSV #52) (DRAFTED 2026-12-13)
+### 2. pitch — Austad's Golf (austads.com, CSV #52) (SENT 2026-12-13)
 To: customerservice@austadgolf.com
 Subject: Ceiling height by golfer height for your DIY simulator checklist
 
@@ -494,7 +494,7 @@ GolfSimSpecs Editors
 
 Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 1 item, an email to a never-contacted domain, 0 follow-ups (none due: #39-41 on 12-15, #44-45 on 12-16). Contacts marked dead today: 2 (#47 ThePricer, #48 Critical Golf, old form tabs). Pool: 22 "new" after refill (12 pool rows rejected + 6 new finds rejected, 1 used, 14 added: sim YouTubers from Feedspot, PGA of Canada, Titleist forum, Heavy). Slots 2-7 left free: today's candidates were UK/AU outlets, club-facility features, contributor/placed content (Resident, Attire Club, BJJEE, Golf Oklahoma), old trade pieces without a readable email (Residential Systems, HomeCrux), or AI listicle farms. Golf prospects with a published editorial contact are close to exhausted; next pool source = sim YouTubers' published business emails. Still valid if unsent: 12-12 form #49 Swing Yard (last day today), 12-13 items #51-53 (until 12-15).
 
-### 1. pitch — CE Pro (cepro.com, CSV #54)
+### 1. pitch — CE Pro (cepro.com, CSV #54) (DRAFTED 2026-12-14)
 To: nicholas.boever@emeraldx.com
 Subject: Throw distance math for golf simulator rooms
 
