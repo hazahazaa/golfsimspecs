@@ -385,57 +385,8 @@ Items removed (2-day rule). #43 Golf Leap bounced (dead), #44 Adam Young and #45
 ## 2026-12-11 (ready): CLOSED 2026-12-14
 Items removed (2-day rule). #47 ThePricer and #48 Critical Golf form tabs (12-11): submission unverifiable, past 2-day window -> dead, no re-contact.
 
-## 2026-12-12 (ready)
-
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 5 for golf (7 from tomorrow): 3 items = 2 forms to never-contacted domains + 1 follow-up (Breaking Eighty #34, the only one due today). Contacts marked dead today: 1 (#42 Senior Golf Source, old form tab). Pool: 20 "new" after refill (8 rejected, 2 used, 9 added). Slots 4-5 left free: today's candidates were big media without a published author email (Popular Science, InsideHook, House Digest), a big UK title with little overlap (Golf Monthly), AI/listicle farms, a coaching venue, or sites that would not load from the cloud (Fourteen40, Tee Time Tales, One More Roll, CDA Press: retry later). Still valid if unsent: 12-10 form #46 The Left Rough (last day today), 12-11 forms #47 ThePricer and #48 Critical Golf (until 12-13).
-Note for the writer routine (not a decision): the ceiling height guide and the room size calculator pitched today do not link to the hub's buying/cost guide; add a descriptive link (e.g. to best-golf-simulator-for-home once live 12-15, or the cost calculator).
-
-### 1. follow-up — Breaking Eighty (breakingeighty.com, CSV #34) (SENT 2026-12-12)
-To: sean@breakingeighty.com
-Subject: Reply in thread: Room size for the launch monitors on your indoor list
-
-Hi Sean, just bumping this in case it got buried. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 2. form — Swing Yard (swingyard.com, CSV #49)
-Form: https://swingyard.com/contact/
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=(no subject field: paste the first line below as the start of the message) | message=below
-(Form fields seen: Name (first, last), Email, Comment or Message. Captcha not confirmed from the cloud.)
-
-Subject: Room fit by golfer height for your best golf simulators guide
-
-Hi Tim,
-
-Your best golf simulators for home guide gives a minimum room for five of the six packages, but none for the Trackman 4, and the same minimum for a 5 ft 6 in golfer as for a 6 ft 3 in one. Taller golfers are the ones who hit the ceiling.
-
-Our free calculator checks ceiling, width and depth against the golfer's height, handedness and each launch monitor's published space needs, sources listed:
-https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
-
-Could fit next to your FAQ on room size. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 3. form — Elkstone Basements (elkstonebasements.com, CSV #50)
-Form: https://elkstonebasements.com/contact-us/
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=(if asked) Ceiling height by golfer height for your basement golf room guide | message=below
-(Contractor contact form: if it requires a phone number or a project address, skip this item and set CSV #50 to dead.)
-
-Hi Elkstone team,
-
-Your basement golf simulator room size guide gives clear compact, comfortable and premium ranges (9 ft 6 in to 12 ft ceilings). The one thing homeowners still ask is how high their own swing goes, since a 6 ft 3 in golfer needs more than a 5 ft 6 in one.
-
-Our free guide estimates the clear height needed by golfer height, with the formula and assumptions shown:
-https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height/
-
-Could help readers in your ceiling height section. Thanks either way.
-
-GolfSimSpecs Editors
-
-### Décisions pour Lucas
-- Aucune.
-
-BATCH 2026-12-12 (~15:30 UTC, Mac RC, Triumph): DRAFTED 2026-12-12 (emails as Triumph drafts, follow-ups as replies in thread, forms as filled tabs), Lucas clicks Send/Submit. 2026-12-11 email items confirmed SENT 2026-12-12 (f/u 12-17). See docs/outreach.csv. #3 Elkstone SKIPPED (form needs phone + reCAPTCHA) -> dead.
+## 2026-12-12 (ready): CLOSED 2026-12-15
+Items removed (2-day rule). #34 Breaking Eighty follow-up sent 12-12 (last email). #49 Swing Yard form tab (12-12): submission unverifiable, past 2-day window -> dead, no re-contact. #50 Elkstone skipped (dead).
 
 ## 2026-12-13 (ready)
 
@@ -511,3 +462,19 @@ GolfSimSpecs Editors
 
 ### Décisions pour Lucas
 - Aucune.
+
+## 2026-12-15 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 1 item = 1 follow-up (#39 TwinCitiesGolf, oldest due), 0 new domains. Follow-ups #40 Smart Home Perfected and #41 Ceedo cancelled (fresh-contact rule, dead). Contacts marked dead today: 3 (#40, #41, #49 Swing Yard old form tab). Pool: 22 "new" after refill (4 rejected, 2 new finds rejected, 4 added), but most "new" rows are forums (need an owner account) or YouTubers (business email only visible when signed in to YouTube). Slots 2-7 left free: every candidate today was already contacted, a retailer/manufacturer, an AI listicle farm (digitalnpq, foliumbiosciences, abramsartists, peggyomara...), sponsored content (KSL), or had no published contact (Golf Post, Golferhive, Heavy). Still valid if unsent: 12-13 form #53 Golficity (last day today), 12-14 email #54 CE Pro (until 12-16).
+
+### 1. follow-up — TwinCitiesGolf (twincitiesgolf.com, CSV #39)
+To: info@twincitiesgolf.com
+Subject: Reply in thread: A written room check for your home simulator specs page
+
+Hi, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Prospects golf avec contact publié quasi épuisés (0 neuf aujourd'hui, 1 à 3/jour depuis le 11/12). Options gratuites qui demandent Lucas : (a) afficher les e-mails pro des chaînes YouTube sim du pool (bouton « Afficher l'adresse e-mail » sur YouTube, connecté + captcha), (b) créer des comptes forum (golfsimulatorforum, tigerdroppings, Team Titleist) pour les réponses utiles avec lien. Sans ça, la file golf restera à 0-2 envois/jour.
+
