@@ -467,7 +467,7 @@ GolfSimSpecs Editors
 
 Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 1 item = 1 follow-up (#39 TwinCitiesGolf, oldest due), 0 new domains. Follow-ups #40 Smart Home Perfected and #41 Ceedo cancelled (fresh-contact rule, dead). Contacts marked dead today: 3 (#40, #41, #49 Swing Yard old form tab). Pool: 22 "new" after refill (4 rejected, 2 new finds rejected, 4 added), but most "new" rows are forums (need an owner account) or YouTubers (business email only visible when signed in to YouTube). Slots 2-7 left free: every candidate today was already contacted, a retailer/manufacturer, an AI listicle farm (digitalnpq, foliumbiosciences, abramsartists, peggyomara...), sponsored content (KSL), or had no published contact (Golf Post, Golferhive, Heavy). Still valid if unsent: 12-13 form #53 Golficity (last day today), 12-14 email #54 CE Pro (until 12-16).
 
-### 1. follow-up — TwinCitiesGolf (twincitiesgolf.com, CSV #39)
+### 1. follow-up — TwinCitiesGolf (twincitiesgolf.com, CSV #39) (DRAFTED 2026-12-15)
 To: info@twincitiesgolf.com
 Subject: Reply in thread: A written room check for your home simulator specs page
 
