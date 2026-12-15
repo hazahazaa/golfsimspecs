@@ -12,28 +12,31 @@ import { unsplash, srcset } from '../../lib/img';
 const INTROS: Record<string, { title: string; h1: string; description: string; intro: string[]; tools: { name: string; href: string; dek: string; image?: { id: string; alt: string } }[] }> = {
   'golf-simulators': {
     title: 'Home Golf Simulator Guides: Room Size, Setups & Costs',
-    h1: 'Golf simulators',
+    h1: 'Home golf simulator guides',
     description: 'Spec-driven home golf simulator guides: room size and ceiling height, enclosure and package costs, and what each budget buys, with the math shown.',
     intro: [
       'A home golf simulator is a room project before it is a gadget. These guides start with the numbers that decide fit: ceiling height for a full driver swing, room width and depth, where the launch monitor and projector go, and what a complete setup costs.',
+      'New here? Start with the <a href="/golf-simulators/golf-simulator-room-size/">room size guide</a>, check your swing with the <a href="/golf-simulators/golf-simulator-ceiling-height/">ceiling height chart</a>, then price it in the <a href="/golf-simulators/golf-simulator-cost/">golf simulator cost guide</a>.',
     ],
     tools: [], // tools live in src/data/tools.ts
   },
   'launch-monitors': {
     title: 'Launch Monitor Guides: Radar vs Camera, Space & Data',
-    h1: 'Launch monitors',
+    h1: 'Launch monitor guides',
     description: 'Independent launch monitor guides: radar vs photometric, which ball and club data each measures, the space it needs indoors, and subscription costs.',
     intro: [
       'Launch monitor marketing leads with accuracy claims. What decides whether one works in your room is the technology (radar or camera), how far behind or beside the ball it must sit, which data it measures directly, and what the software subscription costs every year.',
+      'New here? Read <a href="/launch-monitors/radar-vs-photometric-launch-monitor/">radar vs photometric</a>, check <a href="/launch-monitors/launch-monitor-space-requirements/">launch monitor space requirements</a>, then compare plans in <a href="/launch-monitors/launch-monitor-subscription-costs/">subscription costs</a>.',
     ],
     tools: [],
   },
   'sim-setup': {
     title: 'Golf Simulator Projectors, Screens & Mats: The Specs',
-    h1: 'Projectors, screens & mats',
+    h1: 'Golf simulator projectors, screens & mats',
     description: 'Golf simulator setup guides built on specs: projector throw ratio and lumens, impact screen size, hitting mats, turf and enclosures, for any room.',
     intro: [
       'The parts around the launch monitor decide how a simulator looks and feels. These guides cover projector throw ratio and placement, brightness for your room, impact screen size and aspect ratio, and the hitting mat that protects your joints.',
+      'New here? Size the picture with the <a href="/sim-setup/golf-impact-screen-size-guide/">impact screen size guide</a>, place the projector with the <a href="/sim-setup/golf-simulator-projector-throw/">throw distance chart</a>, then pick a surface in the <a href="/sim-setup/golf-hitting-mat-buying-guide/">hitting mat buying guide</a>.',
     ],
     tools: [],
   },
@@ -46,6 +49,11 @@ export async function getStaticPaths() {
 const { hub } = Astro.props;
 const info = { ...INTROS[hub.slug], tools: [...INTROS[hub.slug].tools, ...TOOLS.filter((t) => t.hub === hub.slug)] };
 const guides = (await liveGuides()).filter((g) => g.data.hub === hub.slug);
+// Buying guides and comparisons first (hub.shortlist order), then every other guide.
+const money = hub.shortlist.map((s) => guides.find((g) => g.id === s)).filter(Boolean) as typeof guides;
+const extraMoney = guides.filter((g) => !money.includes(g) && g.data.kind === 'buying-guide');
+const shop = [...money, ...extraMoney].slice(0, 3);
+const rest = guides.filter((g) => !shop.includes(g));
 const path = `/${hub.slug}/`;
 const crumbs = [{ name: hub.name, href: path }];
 const items = [...guides.map((g) => ({ name: g.data.h1, url: abs(guideUrl(g)) })), ...info.tools.map((t) => ({ name: t.name, url: abs(t.href) }))];
@@ -68,15 +76,26 @@ const kindLabel = (k: string) => (k === 'comparison' ? 'Comparison' : k === 'buy
     <div class="wrap">
       <Crumbs items={crumbs} />
       <h1>{info.h1}</h1>
-      {info.intro.map((p) => <p>{p}</p>)}
+      {info.intro.map((p) => <p set:html={p} />)}
     </div>
   </header>
   <div class="wrap">
-    {(guides.length > 0 || info.tools.length > 0) && <section class="section">
-      <div class="section-head"><h2>All {hub.short.toLowerCase()} guides</h2></div>
+    {shop.length > 0 && <section class="section">
+      <div class="section-head"><h2>Start here: buying guides</h2></div>
+      <div class="cards">
+        {shop.map((g) => <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} date={g.data.updated} dek={g.data.description} kicker={kindLabel(g.data.kind)} accent={hub.accent} image={g.data.image} />)}
+      </div>
+    </section>}
+    {info.tools.length > 0 && <section class="section">
+      <div class="section-head"><h2>Free tools and data</h2><a href="/tools/">All tools <span aria-hidden="true">→</span></a></div>
       <div class="cards">
         {info.tools.map((t) => <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker={t.label ?? "Calculator"} accent={hub.accent} image={t.image} />)}
-        {guides.map((g) => <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} date={g.data.published} dek={g.data.description} kicker={kindLabel(g.data.kind)} accent={hub.accent} image={g.data.image} />)}
+      </div>
+    </section>}
+    {rest.length > 0 && <section class="section">
+      <div class="section-head"><h2>All {hub.short.toLowerCase()} guides</h2></div>
+      <div class="cards">
+        {rest.map((g) => <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} date={g.data.published} dek={g.data.description} kicker={kindLabel(g.data.kind)} accent={hub.accent} image={g.data.image} />)}
       </div>
     </section>}
     <section class="section">

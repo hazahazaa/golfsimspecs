@@ -65,6 +65,32 @@ for (const file of pages) {
   seen.set(t, urlOf(file));
 }
 
+// Affiliate links: every /go/ link must be declared in public/_redirects and carry rel="sponsored";
+// every active program in src/data/affiliates.mjs needs its /go/ line.
+const { AFFILIATES } = await import('../src/data/affiliates.mjs');
+const redirects = fs.existsSync('public/_redirects') ? fs.readFileSync('public/_redirects', 'utf8') : '';
+const goKeys = new Set([...redirects.matchAll(/^\/go\/([\w-]+)\s+\S+/gm)].map((m) => m[1]));
+for (const [key, a] of Object.entries(AFFILIATES)) if (a.active && !goKeys.has(key)) errors.push(`affiliate ${key} is active but /go/${key} is missing from public/_redirects`);
+for (const file of pages) {
+  const html = fs.readFileSync(file, 'utf8');
+  for (const m of html.matchAll(/<a\b[^>]*href="\/go\/([\w-]+)[^"]*"[^>]*>/g)) {
+    if (!goKeys.has(m[1])) errors.push(`${urlOf(file)}: /go/${m[1]} not declared in public/_redirects`);
+    if (!/rel="[^"]*sponsored/.test(m[0])) errors.push(`${urlOf(file)}: /go/${m[1]} link without rel="sponsored"`);
+  }
+}
+
+// Internal linking: warn when a live guide gets fewer than 2 contextual links from other guides' body text.
+const guideDir = 'src/content/guides';
+const liveIds = new Set(pages.map(urlOf).filter((u) => u.split('/').length === 4).map((u) => u.split('/')[2]));
+const inbound = {};
+for (const f of fs.readdirSync(guideDir).filter((f) => f.endsWith('.md'))) {
+  const id = f.replace(/\.md$/, '');
+  if (!liveIds.has(id)) continue;
+  const body = fs.readFileSync(path.join(guideDir, f), 'utf8').split(/^---$/m).slice(2).join('---');
+  for (const t of new Set([...body.matchAll(/\]\(\/[\w-]+\/([\w-]+)\/?[#)]/g)].map((m) => m[1]))) if (t !== id) inbound[t] = (inbound[t] || 0) + 1;
+}
+for (const id of liveIds) if (fs.existsSync(path.join(guideDir, id + '.md')) && (inbound[id] || 0) < 2) warnings.push(`/${id}/: only ${inbound[id] || 0} contextual link(s) from other guides`);
+
 console.log(`Checked ${pages.length} pages.`);
 warnings.forEach((w) => console.log('WARN ', w));
 errors.forEach((e) => console.log('ERROR', e));

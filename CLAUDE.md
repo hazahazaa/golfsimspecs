@@ -66,6 +66,8 @@ Voice: talk to one reader ("you"), plain US English, confident verdicts, verbs o
 ## Affiliate programs (status in docs/affiliate-programs.md)
 - Golf retailers first: Shop Indoor Golf (Affiliatly/CJ), Carl's Place (AvantLink, may need the US LLC), Rain or Shine Golf, SkyTrak (CJ), Rapsodo (direct), Mileseey (Awin). Amazon Associates for accessories once there is traffic (3 sales in 180 days).
 - Footer and /affiliate-disclosure/ carry the FTC disclosure and the mandatory Amazon Associates sentence.
+- Buy buttons: write `::buy{brand="skytrak" label="Check price at SkyTrak"}` in selling pages (keys in `src/data/affiliates.mjs`). It renders nothing while the program is pending, so pre-place them. When a program is approved: set `active: true` there AND add the `/go/<key>` line to `public/_redirects` (seo-check fails if one is missing). GA4 logs `affiliate_click` and `cta_click` events.
+- Conversion path: every guide shows a "Shortlist" box with its hub's money pages (`HUBS[].shortlist` + `HUBS[].tool` in `src/data/site.ts`). Add each new selling page's slug to its hub's `shortlist`.
 
 ## Avoid (Google spam policies 2024–2026)
 Scaled content abuse (many thin near-duplicate pages), keyword stuffing, doorway pages, fake authors/reviews, AI-generic intros ("In today's fast-paced world…"), publishing in bulk bursts.
@@ -74,7 +76,7 @@ Scaled content abuse (many thin near-duplicate pages), keyword stuffing, doorway
 - Light and dark themes (toggle in the header, saved in localStorage). Use the CSS variables in `src/styles/global.css` (`--paper`, `--card`, `--mist`, `--text`, `--ink`, `--rule`…); never hard-code `#fff` or other colours in pages, or dark mode breaks.
 - Look: editorial and photo-led (owner request 2026-11-28: nothing that looks AI-generated). Neutral graphite/paper, **one** muted turf-green accent (`--track`, `--track-ink`) for buttons, links and small highlights. No colour-coded sections, no coloured top bars on cards, no red/blue accents, no decorative SVG doodles (tracer arcs, stripes). The `tone="turf|tracer|screen"` classes still exist but all map to the same accent. Red (`--ember`) only for genuine warnings/cons.
 - Every card shows a photo (Unsplash), rounded 10–16px; upcoming guides show their hero photo with a "Coming <date>" badge. Card headlines use `cardTitle()` (SEO title without the year), not the long h1. Hubs have a photo header (`HUBS[].image` in `src/data/site.ts`). Kickers are small uppercase grey labels without dots.
-- Never reuse the same photo on two cards of one page; avoid photos with visible brand logos (e.g. Topgolf bays).
+- Never reuse the same photo on two cards of one page (also tool images in `src/data/tools.ts` vs guide heroes; `check-images.yml` now verifies ids in guides, data and pages); avoid photos with visible brand logos (e.g. Topgolf bays).
 - Amber (`.btn-cta`) is reserved for affiliate buy buttons only; `.btn-tool` (green) for tools.
 - Fonts: Archivo Variable (display, wide, 800–900), Inter Tight Variable (text).
 - Logo: graphite tile with white ball + lime tracer arc + turf strip, then GOLFSIM (ink) / SPECS (turf; lime on dark), Archivo 125% width, weight 900, uppercase. Sources `brand/logo-wordmark.svg`, `brand/favicon-tile.svg`. Components: `Logo.astro`, `Mark.astro`. Never a single-letter monogram.

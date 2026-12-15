@@ -124,7 +124,7 @@ The LK936ST and TK700STi are native 16:9 (3840 × 2160). Throw a 16:9 image onto
 
 ## Where should you mount a golf simulator projector safely?
 
-Mount it **outside your swing arc and out of the ball's path**. With a short throw lens on a 12–14 ft image, the math often puts the projector on the ceiling close to the tee, right where a driver's backswing or follow-through can reach on a 9–10 ft ceiling. Before you drill, stand at the tee and make a slow, full driver swing under the planned spot.
+Mount it **outside your swing arc and out of the ball's path**. With a short throw lens on a 12–14 ft image, the math often puts the projector on the ceiling close to the tee, right where a driver's backswing or follow-through can reach on a 9–10 ft ceiling. Before you drill, stand at the tee and make a slow, full driver swing under the planned spot. Our [golf simulator projector mount guide](/sim-setup/golf-simulator-projector-mount/) works out mount height, lens offset and cable runs.
 
 Work through these in order:
 

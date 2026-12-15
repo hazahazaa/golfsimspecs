@@ -205,7 +205,7 @@ The MLM2PRO's spin depends on RPT balls, and indoor R10 users often switch to RC
 
 ## The verdict
 
-Pick the **Garmin R10** if you want the cheapest box to own, play at the range as well as at home, and don't want ball rules: it costs $799.96 over three years with Garmin Golf, or nothing extra if you only use GSPro or the free app. Pick the **Rapsodo MLM2PRO** if measured spin and impact video are worth about $280 more over three years and you'll stick to RPT balls. In a room under 15 ft deep, neither fits; look at a camera unit beside the ball in our [under $1,000 comparison](/launch-monitors/launch-monitor-under-1000/).
+Pick the **Garmin R10** if you want the cheapest box to own, play at the range as well as at home, and don't want ball rules: it costs $799.96 over three years with Garmin Golf, or nothing extra if you only use GSPro or the free app. Pick the **Rapsodo MLM2PRO** if measured spin and impact video are worth about $280 more over three years and you'll stick to RPT balls. In a room under 15 ft deep, neither fits; look at a camera unit beside the ball in our [under $1,000 comparison](/launch-monitors/launch-monitor-under-1000/), or see how the R10 stacks up against a camera unit in [SkyTrak+ vs Garmin R10](/launch-monitors/skytrak-plus-vs-garmin-r10/).
 
 :::next[Your next step]
 Make sure your room fits a unit behind the ball before you choose between them.

@@ -216,7 +216,7 @@ SkyTrak has also launched the ST PRO, a three-camera plus radar unit listed at $
 - Warranty: 2 years (Foresight)
 :::
 
-**Buy if** you want camera-measured club data and plan to keep the unit for years. **Skip if** you need a clear 3-year cost: Foresight doesn't publish the renewal price on the GC3 page. The Bushnell Launch Pro, built on Foresight tech, still lists at $2,495 on Bushnell's site, but Shop Indoor Golf marks it end of life, so we left it out.
+**Buy if** you want camera-measured club data and plan to keep the unit for years. **Skip if** you need a clear 3-year cost: Foresight doesn't publish the renewal price on the GC3 page. The Bushnell Launch Pro, built on Foresight tech, still lists at $2,495 on Bushnell's site, but Shop Indoor Golf marks it end of life, so we left it out. Our [Foresight GC3 vs Bushnell Launch Pro comparison](/launch-monitors/foresight-gc3-vs-bushnell-launch-pro/) lays out both units' plans, warranties and 3-year cost.
 
 ## Best all-in-one without a PC: Garmin Approach R50
 

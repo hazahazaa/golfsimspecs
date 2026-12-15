@@ -423,7 +423,7 @@ Rapsodo's $599.99 lifetime Premium matches three yearly payments ($599.97), so i
 :::
 ::::
 
-Our [package vs DIY guide](/golf-simulators/golf-simulator-package-vs-diy/) lays four packages side by side, line by line.
+Our [package vs DIY guide](/golf-simulators/golf-simulator-package-vs-diy/) lays four packages side by side, line by line. If you'd rather start from finished setups, our [best golf simulator for home](/golf-simulators/best-golf-simulator-for-home/) picks six, from a $499.99 launch monitor bay to a $13,995 unit, by room fit and 3-year cost.
 
 ## How do you choose your budget?
 

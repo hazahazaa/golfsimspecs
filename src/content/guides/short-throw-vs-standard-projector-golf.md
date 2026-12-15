@@ -107,7 +107,7 @@ BenQ ranks cart mounts as the highest shadow risk, especially when right- and le
 
 ## Where should a short throw projector be mounted?
 
-On the ceiling, **slightly behind or above the hitting area**, which is BenQ's most common setup. With a 0.8 lens and a 14 ft image, that's 11.2 ft from the screen, so with the tee at 10 ft the projector hangs about a foot behind the ball. That spot is close to your backswing, so the mount needs a swing check.
+On the ceiling, **slightly behind or above the hitting area**, which is BenQ's most common setup. With a 0.8 lens and a 14 ft image, that's 11.2 ft from the screen, so with the tee at 10 ft the projector hangs about a foot behind the ball. That spot is close to your backswing, so the mount needs a swing check. For drop height, offset and ball-strike protection, see our [projector mount guide](/sim-setup/golf-simulator-projector-mount/).
 
 1. **Mark the throw distance** on the ceiling from the spec sheet ratio and your image width.
 2. **Swing under it.** Slow, full driver swings, finish included. If the club gets close, move toward the screen and pick a lower ratio.

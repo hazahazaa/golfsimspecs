@@ -2,6 +2,8 @@
 import '../styles/global.css';
 import { SITE, HUBS } from '../data/site';
 import Logo from '../components/Logo.astro';
+import { TOOLS } from '../data/tools';
+import { liveGuides, guideUrl, cardTitle } from '../lib/content';
 
 interface Props {
   title: string;
@@ -12,9 +14,10 @@ interface Props {
   published?: string;
   modified?: string;
   image?: string;
+  imageAlt?: string;
 }
 
-const { title, description, type = 'website', schema, noindex = false, published, modified, image } = Astro.props;
+const { title, description, type = 'website', schema, noindex = false, published, modified, image, imageAlt } = Astro.props;
 // Widget mode: /widget/<tool-slug>/ is a bare copy of a tool page for other sites to iframe.
 const toolFiles = Object.keys(import.meta.glob('../pages/{golf-simulators,launch-monitors,sim-setup}/*.astro'));
 const widgetSlug = Astro.url.pathname.match(/^\/widget\/([\w-]+)\/$/)?.[1];
@@ -26,6 +29,8 @@ const ogImage = image ?? new URL('/og-default.png', SITE.url).toString();
 const schemas = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 const path = Astro.url.pathname;
 const year = new Date().getFullYear();
+// Footer: live buying guides (money pages) for sitewide internal links.
+const buying = widgetOf ? [] : (await liveGuides()).filter((g) => g.data.kind === 'buying-guide').slice(0, 6);
 // JSON-LD: escape "@" in e-mail addresses so Cloudflare e-mail obfuscation leaves them alone.
 const ld = (s: unknown) => JSON.stringify(s).replace(/@(?=[a-z0-9-]+\.[a-z]{2,}")/gi, "\\u0040");
 ---
@@ -62,9 +67,11 @@ const ld = (s: unknown) => JSON.stringify(s).replace(/@(?=[a-z0-9-]+\.[a-z]{2,}"
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content={image ? "675" : "630"} />
-    <meta property="og:image:alt" content={image ? title : "GolfSimSpecs: spec-driven golf simulator guides"} />
+    <meta property="og:image:alt" content={image ? (imageAlt ?? title) : "GolfSimSpecs: spec-driven golf simulator guides"} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:description" content={description} />
     <link rel="alternate" type="application/rss+xml" title="GolfSimSpecs guides" href="/rss.xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     {published && <meta property="article:published_time" content={published} />}
@@ -107,6 +114,7 @@ const ld = (s: unknown) => JSON.stringify(s).replace(/@(?=[a-z0-9-]+\.[a-z]{2,}"
           {HUBS.map((h) => (
             <a href={`/${h.slug}/`} aria-current={path.startsWith(`/${h.slug}/`) ? 'page' : undefined}>{h.short}</a>
           ))}
+          <a href="/tools/" aria-current={path.startsWith('/tools/') ? 'page' : undefined}>Tools</a>
           <a href="/about/" aria-current={path.startsWith('/about/') ? 'page' : undefined}>About</a>
         </nav>
         <button class="theme-toggle" type="button" id="theme-toggle" aria-label="Switch to dark mode" title="Dark mode">
@@ -139,6 +147,19 @@ const ld = (s: unknown) => JSON.stringify(s).replace(/@(?=[a-z0-9-]+\.[a-z]{2,}"
             <h2>Guides</h2>
             <ul>
               {HUBS.map((h) => <li><a href={`/${h.slug}/`}>{h.name}</a></li>)}
+            </ul>
+          </div>
+          <div>
+            <h2>Buying guides</h2>
+            <ul>
+              {buying.map((g) => <li><a href={guideUrl(g)}>{cardTitle(g)}</a></li>)}
+            </ul>
+          </div>
+          <div>
+            <h2>Free tools</h2>
+            <ul>
+              {TOOLS.slice(0, 6).map((t) => <li><a href={t.href}>{t.name}</a></li>)}
+              <li><a href="/tools/">All tools</a></li>
             </ul>
           </div>
           <div>
@@ -183,6 +204,18 @@ const ld = (s: unknown) => JSON.stringify(s).replace(/@(?=[a-z0-9-]+\.[a-z]{2,}"
         });
         sync();
       })();
+    </script>
+    <script is:inline>
+      // GA4: count affiliate clicks (links marked rel=sponsored) and clicks on our own buying-path links.
+      document.addEventListener('click', function (e) {
+        var a = e.target.closest && e.target.closest('a');
+        if (!a || typeof window.gtag !== 'function') return;
+        if ((a.getAttribute('rel') || '').indexOf('sponsored') > -1) {
+          window.gtag('event', 'affiliate_click', { brand: a.getAttribute('data-aff') || a.hostname, link_url: a.href, page_path: location.pathname, transport_type: 'beacon' });
+        } else if (a.hasAttribute('data-cta')) {
+          window.gtag('event', 'cta_click', { cta: a.getAttribute('data-cta'), link_url: a.href, page_path: location.pathname });
+        }
+      });
     </script>
     <Fragment set:html={"<!--/email_off-->"} />
   </body>

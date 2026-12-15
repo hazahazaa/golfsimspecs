@@ -1,0 +1,37 @@
+---
+// "Ready to choose?" box shown on every guide: sends readers from info guides to the hub's
+// buying guides / comparisons (the pages that carry the /go/ buttons) and to the hub's decision tool.
+import { HUBS } from '../data/site';
+import { liveGuides, guideUrl, cardTitle } from '../lib/content';
+import { unsplash } from '../lib/img';
+interface Props { hub: string; current: string; exclude?: string[] }
+const { hub: hubSlug, current, exclude = [] } = Astro.props;
+const hub = HUBS.find((h) => h.slug === hubSlug)!;
+const all = await liveGuides();
+const picks = hub.shortlist
+  .filter((s) => s !== current && !exclude.includes(s))
+  .map((s) => all.find((g) => g.id === s))
+  .filter(Boolean)
+  .slice(0, 3) as typeof all;
+const firstSentence = (t: string) => t.split(/(?<=[.!?])\s+(?=[A-Z])/)[0];
+const heading = { 'golf-simulators': 'Ready to pick a setup?', 'launch-monitors': 'Ready to pick a launch monitor?', 'sim-setup': 'Ready to pick your gear?' }[hubSlug] ?? 'Ready to choose?';
+---
+{picks.length > 0 && (
+  <aside class="shortlist" aria-labelledby={`sl-${current}`}>
+    <p class="sl-kicker">Shortlist</p>
+    <h2 id={`sl-${current}`} class="sl-title">{heading}</h2>
+    <ol>
+      {picks.map((g) => (
+        <li>
+          <a href={guideUrl(g)} data-cta="shortlist">
+            {g.data.image && <img src={unsplash(g.data.image.id, 200, 200)} alt="" width="80" height="80" loading="lazy" decoding="async" />}
+            <span><strong>{cardTitle(g)}</strong><span>{firstSentence(g.data.description)}</span></span>
+          </a>
+        </li>
+      ))}
+    </ol>
+    {hub.tool && hub.tool.href !== Astro.url.pathname && (
+      <p class="sl-tool"><a class="btn-tool" href={hub.tool.href} data-cta="shortlist-tool">{hub.tool.name}</a><span>{hub.tool.dek}</span></p>
+    )}
+  </aside>
+)}

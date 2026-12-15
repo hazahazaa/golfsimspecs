@@ -325,7 +325,7 @@ Enclosure size is the part you can't change later. Pick it for your room first. 
 
 ## The verdict
 
-If you're starting from nothing, **buy a package**: the ones we priced cost within a few percent of the same parts bought new, and you get matched sizes, a mount and one support line. Time it to a sale code and it's usually cheaper outright. If you already own a launch monitor or projector, **build DIY with a kit** at about $1,205 plus your own parts; that's where the real savings are. Skip the $616 scratch screen unless you're sure about tension and edges. Either way, compare year-one totals with every line filled in.
+If you're starting from nothing, **buy a package**: the ones we priced cost within a few percent of the same parts bought new, and you get matched sizes, a mount and one support line. Time it to a sale code and it's usually cheaper outright. If you already own a launch monitor or projector, **build DIY with a kit** at about $1,205 plus your own parts; that's where the real savings are. Skip the $616 scratch screen unless you're sure about tension and edges. Either way, compare year-one totals with every line filled in. For six finished setups ranked by room fit and 3-year cost, see our [best golf simulator for home](/golf-simulators/best-golf-simulator-for-home/).
 
 :::next[Your next step]
 See what each budget buys, component by component.

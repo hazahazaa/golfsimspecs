@@ -118,7 +118,7 @@ In a low room, cut the foam out where the mat goes so the mat sits in the subflo
 
 ## How much does golf simulator flooring cost?
 
-**For a 12 × 15 ft (3.66 × 4.57 m) bay, foam subfloor alone runs about $420 to $1,400** at listed prices seen in November 2026, before turf and mat. Prices change, so treat these as a starting estimate.
+**For a 12 × 15 ft (3.66 × 4.57 m) bay, foam subfloor alone runs about $420 to $1,400** at listed prices seen in November 2026, before turf and mat. Prices change, so treat these as a starting estimate. A dense rubber layer under the mat also cuts impact noise through the floor; our [golf simulator soundproofing guide](/golf-simulators/golf-simulator-soundproofing/) prices that fix.
 
 Floor area: 12 × 15 = **180 sq ft**. Shop Indoor Golf sells EVA tiles in 6-tile sets that cover **24 sq ft**, so you need 180 ÷ 24 = 7.5, rounded up to **8 sets**.
 

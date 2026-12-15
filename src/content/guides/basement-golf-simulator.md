@@ -137,6 +137,8 @@ Every inch of flooring comes off your ceiling. A 1 in foam layer plus a 1.5 in m
 
 Moisture comes first. Carl's Place and GolferHive both recommend a **dehumidifier** to protect turf, screen and electronics, plus airflow to prevent mold. Fix any water on the slab before you lay foam over it.
 
+If people sleep or work above the bay, plan for strike noise too: our [golf simulator soundproofing guide](/golf-simulators/golf-simulator-soundproofing/) shows which fixes come first, starting with a rubber layer under the hitting mat.
+
 ## Does a basement golf room need an egress window?
 
 Possibly. Codes based on the International Residential Code require at least one emergency escape opening in basements and in every sleeping room. Minnesota's handout on its IRC-based code lists exceptions, including basements used only for mechanical equipment up to 200 sq ft and some sprinklered homes.

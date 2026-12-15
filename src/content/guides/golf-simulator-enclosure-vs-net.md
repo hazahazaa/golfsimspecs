@@ -120,7 +120,7 @@ Nets we checked listed from **$295 to $1,599**, and enclosures from **$999.95 to
 | Carl's Place Pro, 10.5 ft wide | Enclosure | 10.5 x 8 x 5 ft | $3,409.95 |
 | Carl's Place Pro, 15.5 ft wide | Enclosure | 15.5 x 10 x 15 ft | $5,104.95 |
 
-Net Return prices are from Shop Indoor Golf; Carl's Place Pro prices are from Rain or Shine Golf with the Premium screen, and the High-Contrast Gray screen costs more. Rain or Shine notes the Pro kit's 1 in EMT framing pipe is not included either, so budget for conduit from a hardware store.
+Net Return prices are from Shop Indoor Golf; Carl's Place Pro prices are from Rain or Shine Golf with the Premium screen, and the High-Contrast Gray screen costs more. Rain or Shine notes the Pro kit's 1 in EMT framing pipe is not included either, so budget for conduit from a hardware store. The screen fabric is the other big price lever; see our [impact screen materials guide](/sim-setup/impact-screen-materials/) for cost per square foot by type.
 
 The bigger gap is what comes after. An enclosure is only worth it with a projector and a computer or tablet to drive it, which our [golf simulator cost breakdown](/golf-simulators/golf-simulator-cost/) treats as separate line items. A net works with the screen you already own.
 

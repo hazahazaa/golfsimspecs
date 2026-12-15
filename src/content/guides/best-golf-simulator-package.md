@@ -282,7 +282,7 @@ Shop Indoor Golf shows what its packages would cost as separate parts, $5,592.96
 
 ## The verdict
 
-For a **playable bay in one order under $4,000**, PlayBetter's SkyTrak ST MAX SimStudio Complete at $3,995 includes the most. If **GSPro and the lowest price** matter more, Shop Indoor Golf's Garmin R10 SIG10 at $3,089.99 plus a projector is the cheaper path, provided your room is deep enough for radar. Choose the **Mevo+ SIG10** to avoid plans, **Carl's Mevo Gen2** for a 4K projector option, and the **Garmin R50 SwingBay** if you want a turnkey camera setup and the budget allows. Not set on the launch monitor yet? Start with our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/).
+For a **playable bay in one order under $4,000**, PlayBetter's SkyTrak ST MAX SimStudio Complete at $3,995 includes the most. If **GSPro and the lowest price** matter more, Shop Indoor Golf's Garmin R10 SIG10 at $3,089.99 plus a projector is the cheaper path, provided your room is deep enough for radar. Choose the **Mevo+ SIG10** to avoid plans, **Carl's Mevo Gen2** for a 4K projector option, and the **Garmin R50 SwingBay** if you want a turnkey camera setup and the budget allows. Not set on the launch monitor yet? Start with our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/). Want to compare bundles with self-built bays too? Our [best golf simulator for home](/golf-simulators/best-golf-simulator-for-home/) picks six complete setups by room depth, ceiling and 3-year cost.
 
 :::next[Your next step]
 Price the package you're leaning toward with every add-on before you order.

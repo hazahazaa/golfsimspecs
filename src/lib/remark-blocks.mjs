@@ -1,7 +1,8 @@
 // Turns ::: directives in guides into styled blocks.
 // Containers: picks > pick{tone badge}, proscons > pros/cons, stats, tip, warn, checklist, next
-// Leaf: ::photo{id="unsplash-id" alt="..."}
+// Leaf: ::photo{id="unsplash-id" alt="..."}, ::buy{brand="key" label="..."} (renders only for active programs)
 import { visit } from 'unist-util-visit';
+import { AFFILIATES, goHref, isActive } from '../data/affiliates.mjs';
 
 const CONTAINERS = new Set(['lead', 'picks', 'pick', 'proscons', 'pros', 'cons', 'stats', 'tip', 'warn', 'checklist', 'next']);
 const img = (id, w, h) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=70`;
@@ -33,6 +34,17 @@ export default function remarkBlocks() {
               { type: 'element', tagName: 'a', properties: { href: `https://unsplash.com/photos/${id}`, rel: 'nofollow noopener', target: '_blank' }, children: [{ type: 'text', value: 'Unsplash' }] },
             ] },
           ],
+        };
+        node.children = [];
+        return;
+      }
+      if (node.type === 'leafDirective' && node.name === 'buy') {
+        const { brand = '', label } = node.attributes || {};
+        if (!isActive(brand)) { parent.children.splice(index, 1); return index; }
+        node.data = {
+          hName: 'p',
+          hProperties: { className: ['rs-buy'] },
+          hChildren: [{ type: 'element', tagName: 'a', properties: { className: ['btn-cta'], href: goHref(brand), rel: 'sponsored nofollow', 'data-aff': brand }, children: [{ type: 'text', value: label || `Check price at ${AFFILIATES[brand].name}` }] }],
         };
         node.children = [];
         return;

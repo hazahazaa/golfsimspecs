@@ -39,7 +39,8 @@ export function articleSchema(opts: {
   published: Date;
   updated: Date;
   section?: string;
-  image?: string;
+  image?: string | string[];
+  wordCount?: number;
 }) {
   return {
     '@context': 'https://schema.org',
@@ -53,6 +54,7 @@ export function articleSchema(opts: {
     publisher: orgSchema,
     image: opts.image ?? abs('/og-default.png'),
     ...(opts.section ? { articleSection: opts.section } : {}),
+    ...(opts.wordCount ? { wordCount: opts.wordCount } : {}),
     inLanguage: 'en-US',
   };
 }

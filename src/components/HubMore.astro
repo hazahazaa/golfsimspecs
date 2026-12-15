@@ -1,0 +1,16 @@
+---
+// Plain-text list of more guides from the same hub (crawl depth + next read). Skips pages already linked as related.
+import { HUBS } from '../data/site';
+import { liveGuides, guideUrl, cardTitle } from '../lib/content';
+interface Props { hub: string; exclude: string[] }
+const { hub: hubSlug, exclude } = Astro.props;
+const hub = HUBS.find((h) => h.slug === hubSlug)!;
+const items = (await liveGuides()).filter((g) => g.data.hub === hubSlug && !exclude.includes(g.id)).slice(0, 8);
+---
+{items.length > 0 && (
+  <nav class="hub-more" aria-label={`More ${hub.name} guides`}>
+    <h2>More in {hub.name}</h2>
+    <ul>{items.map((g) => <li><a href={guideUrl(g)}>{cardTitle(g)}</a></li>)}</ul>
+    <p><a href={`/${hub.slug}/`}>All {hub.short.toLowerCase()} guides and tools <span aria-hidden="true">→</span></a></p>
+  </nav>
+)}

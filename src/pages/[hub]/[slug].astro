@@ -5,6 +5,8 @@ import Crumbs from '../../components/Crumbs.astro';
 import AuthorBox from '../../components/AuthorBox.astro';
 import Disclosure from '../../components/Disclosure.astro';
 import Story from '../../components/Story.astro';
+import Shortlist from '../../components/Shortlist.astro';
+import HubMore from '../../components/HubMore.astro';
 import { HUBS, EDITORIAL } from '../../data/site';
 import Mark from '../../components/Mark.astro';
 import { articleSchema, breadcrumbSchema, faqSchema } from '../../lib/schema';
@@ -27,17 +29,24 @@ const minutes = Math.max(3, Math.round((entry.body ?? '').split(/\s+/).length / 
 const all = await liveGuides();
 const related = d.related.map((id) => all.find((g) => g.id === id)).filter(Boolean) as typeof all;
 const toc = headings.filter((h) => h.depth === 2);
+// Photos must not repeat on one page: related[0] gets the inline box, the shortlist shows money pages,
+// so "Keep reading" takes the other related guides, topped up with same-hub guides.
+const shortIds = hub.shortlist.filter((s) => s !== entry.id && !d.related.includes(s)).filter((s) => all.some((g) => g.id === s)).slice(0, 3) as string[];
+const used = new Set([entry.id, ...(related[0] ? [related[0].id] : []), ...shortIds]);
+const keep = [...related.slice(1), ...all.filter((g) => g.data.hub === d.hub && !d.related.includes(g.id))].filter((g) => !used.has(g.id) && (used.add(g.id), true)).slice(0, 3);
 const hero = d.image ? unsplash(d.image.id, 1200, 675) : undefined;
+// Google recommends 16:9, 4:3 and 1:1 article images for rich results / Discover.
+const heroSet = d.image ? [hero!, unsplash(d.image.id, 1200, 900), unsplash(d.image.id, 1200, 1200)] : undefined;
 const hasPicks = (entry.body ?? '').includes('::::picks');
 const showAnswer = d.takeaways.length > 0 && !hasPicks;
 const kindLabel = d.kind === 'comparison' ? 'Comparison' : d.kind === 'buying-guide' ? 'Buying guide' : 'Guide';
 const schema = [
-  articleSchema({ title: d.h1, description: d.description, path, published: d.published, updated: d.updated, section: hub.name, image: hero }),
+  articleSchema({ title: d.h1, description: d.description, path, published: d.published, updated: d.updated, section: hub.name, image: heroSet, wordCount: (entry.body ?? '').split(/\s+/).length }),
   breadcrumbSchema(crumbs),
   ...(d.faqs.length ? [faqSchema(d.faqs)] : []),
 ];
 ---
-<Base title={d.title} description={d.description} type="article" schema={schema} published={d.published.toISOString()} modified={d.updated.toISOString()} image={hero}>
+<Base title={d.title} description={d.description} type="article" schema={schema} published={d.published.toISOString()} modified={d.updated.toISOString()} image={hero} imageAlt={d.image?.alt}>
   <div class="progress" aria-hidden="true"><span id="progress-bar"></span></div>
   <div class={`wrap ${hub.accent}`}>
     <Crumbs items={crumbs} />
@@ -84,6 +93,7 @@ const schema = [
             </a>
           </aside>
         )}
+        <Shortlist hub={d.hub} current={entry.id} exclude={d.related} />
         {d.faqs.length > 0 && (
           <section class="faq">
             <h2 id="faq">Frequently asked questions</h2>
@@ -108,17 +118,18 @@ const schema = [
         </nav>
       )}
     </div>
-    {related.length > 0 && (
+    {keep.length > 0 && (
       <section class="section more">
         <div class="section-head"><h2>Keep reading</h2></div>
         <div class="cards">
-          {related.map((r) => {
+          {keep.map((r) => {
             const rh = HUBS.find((h) => h.slug === r.data.hub)!;
             return <Story variant="card" href={guideUrl(r)} title={r.data.h1} dek={r.data.description} kicker={rh.name} kickerHref={`/${rh.slug}/`} accent={rh.accent} image={r.data.image} />;
           })}
         </div>
       </section>
     )}
+    <HubMore hub={d.hub} exclude={[entry.id, ...d.related, ...keep.map((g) => g.id)]} />
   </div>
   <script is:inline>
     (function () {

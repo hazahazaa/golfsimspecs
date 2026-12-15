@@ -10,7 +10,9 @@ import { TOOLS } from '../data/tools';
 
 const guides = await liveGuides();
 const lead = guides.find((g) => g.data.featured) ?? guides[0];
-const latest = guides.filter((g) => g !== lead).slice(0, 4);
+// Buying guides row: the first live money page of each hub (HUBS[].shortlist order).
+const buying = HUBS.map((h) => h.shortlist.map((id) => guides.find((g) => g.id === id && g !== lead)).find(Boolean)).filter(Boolean) as typeof guides;
+const latest = guides.filter((g) => g !== lead && !buying.includes(g)).slice(0, 4);
 const queued = (await getCollection('guides')).filter((g) => !g.data.draft && !isLive(g)).sort((a, b) => a.data.published.valueOf() - b.data.published.valueOf());
 const fmt = (d: Date) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 const hubOf = (slug: string) => HUBS.find((h) => h.slug === slug)!;
@@ -72,6 +74,17 @@ const schema = [
       </div>
     </section>
 
+    {buying.length > 0 && (
+      <section class="section" aria-labelledby="sec-buy">
+        <div class="section-head"><h2 id="sec-buy">Buying guides</h2><a href="/tools/">Free tools <span aria-hidden="true">→</span></a></div>
+        <div class="cards">
+          {buying.map((g) => (
+            <Story variant="card" href={guideUrl(g)} title={cardTitle(g)} date={g.data.updated} dek={g.data.description} kicker={hubOf(g.data.hub).name} kickerHref={`/${g.data.hub}/`} accent={hubOf(g.data.hub).accent} image={g.data.image} />
+          ))}
+        </div>
+      </section>
+    )}
+
     {answers.length > 0 && (
       <section class="section" aria-labelledby="sec-qa">
         <div class="section-head"><h2 id="sec-qa">Quick answers</h2><a href="/how-we-research/">How we get the numbers <span aria-hidden="true">→</span></a></div>
@@ -115,7 +128,7 @@ const schema = [
   <div class="wrap">
     {HUBS.map((h) => {
       const tools = TOOLS.filter((t) => t.hub === h.slug).slice(0, 1);
-      const items = guides.filter((g) => g.data.hub === h.slug && g !== lead).slice(0, 3 - tools.length);
+      const items = guides.filter((g) => g.data.hub === h.slug && g !== lead && !buying.includes(g) && !latest.includes(g)).slice(0, 3 - tools.length);
       const next = queued.filter((g) => g.data.hub === h.slug).map((g) => ({ t: cardTitle(g), d: `Coming ${fmt(g.data.published)}`, image: g.data.image, dek: g.data.description }));
       const pool = next.length ? next : h.coming.map((t) => ({ t, d: 'In research', image: undefined, dek: undefined }));
       const fill = pool.slice(0, Math.max(0, 3 - items.length - tools.length));

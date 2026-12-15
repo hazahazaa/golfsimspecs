@@ -200,7 +200,7 @@ The "30 times" figure is Garmin's own claim. Factor ball cost into your budget i
 
 **Swing Caddie SC4 Pro ($449.99 on sale, $599.99 MSRP).** Three Doppler radars, with spin rate measured and spin axis and side spin shown in the app, per Voice Caddie. It's E6-compatible (not on Android) but not on GSPro's list, and the Home Golf app price after the free-trial promo wasn't on the page we read.
 
-**Garmin Approach R10 ($499.99 at Academy, $599.99 at 2021 launch).** The broadest software support in the group: GSPro, Awesome Golf and Garmin's own Home Tee Hero, with E6 naming Garmin too. It needs no special ball, and Garmin says RCT balls improve spin. Garmin Golf runs about $99.99 a year for course play, per MyGolfSpy.
+**Garmin Approach R10 ($499.99 at Academy, $599.99 at 2021 launch).** The broadest software support in the group: GSPro, Awesome Golf and Garmin's own Home Tee Hero, with E6 naming Garmin too. It needs no special ball, and Garmin says RCT balls improve spin. Garmin Golf runs about $99.99 a year for course play, per MyGolfSpy. Weighing it against a camera unit beside the ball? See [SkyTrak+ vs Garmin R10](/launch-monitors/skytrak-plus-vs-garmin-r10/).
 
 **Blue Tees Rainmaker ($499.99 on sale, $599.99 regular).** The shortest setback of the radar units at 5 ft, and the lowest ongoing fee: 12 months of the app included, then $79 a year that Blue Tees calls optional. It connects to GSPro through the LAUNCH app and to E6 over Bluetooth on Windows. Blue Tees describes its radar as both Doppler and phased array on the same page.
 

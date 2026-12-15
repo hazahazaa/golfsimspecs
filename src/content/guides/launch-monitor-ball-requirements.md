@@ -138,7 +138,7 @@ Dot a dozen balls before the session and keep them in their own bucket. Lining u
 
 Mostly not. Camera units image the ball at launch and read spin from its dimples or printing. Uneekor says its EYE line reads any standard white ball, logos included, and that only the QED needs marked balls. SkyTrak and Garmin suggest turning the logo toward the lens to help.
 
-Bushnell adds a different tip: premium balls lock more reliably in its cameras. Rapsodo, for its part, says range balls generate less spin than premium ones, so a worn range ball can give you a number that is correct for that ball but wrong for your game.
+Bushnell adds a different tip: premium balls lock more reliably in its cameras. Rapsodo, for its part, says range balls generate less spin than premium ones, so a worn range ball can give you a number that is correct for that ball but wrong for your game. Taking a unit between the bay and the range changes more than the ball; our [indoor vs outdoor launch monitor guide](/launch-monitors/launch-monitor-indoor-vs-outdoor/) covers what each technology loses indoors.
 
 Club stickers are a separate question. The Garmin R50 manual says a club sticker must be applied to track club data, and the Foresight GC3 and Bushnell Launch Pro also need club markers for club data. Budget for replacements: Garmin says to swap worn or dirty stickers.
 

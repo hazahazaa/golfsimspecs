@@ -169,7 +169,7 @@ Shop Indoor Golf's guide puts it plainly: match the screen to the projector's na
 
 ## How much room do you need around the screen?
 
-Plan the space behind and in front of the screen before the size. Carl's Place calls for **12–16 in** between the back wall and the screen so the ball can push the fabric without hitting the wall, and says to stand at least **10–12 ft** away. Its premium screen is rated for balls up to 250 mph, but the bounce-back still comes your way.
+Plan the space behind and in front of the screen before the size. Carl's Place calls for **12–16 in** between the back wall and the screen so the ball can push the fabric without hitting the wall, and says to stand at least **10–12 ft** away. Its premium screen is rated for balls up to 250 mph, but the bounce-back still comes your way. How much depends on the fabric: our [impact screen materials guide](/sim-setup/impact-screen-materials/) compares single-layer, three-layer and gray screens on noise, bounce-back and price per square foot.
 
 That depth adds up fast: about 1 ft behind the screen, 10–12 ft of ball flight, then your stance and swing. Our [golf simulator room size guide](/golf-simulators/golf-simulator-room-size/) walks through the full depth math, and the [ceiling height guide](/golf-simulators/golf-simulator-ceiling-height/) covers the swing check that matters more than screen height.
 

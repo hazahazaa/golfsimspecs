@@ -109,7 +109,7 @@ Most brands charge **about $100 to $600 a year**, and FlightScope charges nothin
 | Foresight GC3 | First year of Foresight+ Silver with Course Pass included "for a limited time" | Then auto-renews at the regular price | Renewal price not on the GC3 page |
 | Uneekor EYE MINI | Player Package included; Pro $199, Pro+ $299 (GSPro included), Champion $399, Ultimate $599 per year | Uneekor's FAQ says a software package is required; third-party software from Pro, GSPro bundled from Pro+ | Prices found Dec 2026 |
 
-Bushnell also sells Course Pass ($295 a year, 35 courses) and Course Pass Pro ($595 a year, 111 courses), and both require Silver or Gold. GSPro is listed at $250 a year for Launch Pro owners and needs Gold.
+Bushnell also sells Course Pass ($295 a year, 35 courses) and Course Pass Pro ($595 a year, 111 courses), and both require Silver or Gold. GSPro is listed at $250 a year for Launch Pro owners and needs Gold. Our [Foresight GC3 vs Bushnell Launch Pro comparison](/launch-monitors/foresight-gc3-vs-bushnell-launch-pro/) works these plans into a 3-year total for each unit, and the [launch monitor true cost study](/launch-monitors/launch-monitor-true-cost-study/) does the same for 10 models.
 
 ## What do you lose without a subscription?
 

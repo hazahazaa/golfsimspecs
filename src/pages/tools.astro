@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import Story from '../components/Story.astro';
+import { HUBS } from '../data/site';
+import { TOOLS } from '../data/tools';
+import { breadcrumbSchema, abs } from '../lib/schema';
+
+const crumbs = [{ name: 'Tools', href: '/tools/' }];
+const schema = [
+  breadcrumbSchema(crumbs),
+  { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Golf simulator calculators and data', url: abs('/tools/'),
+    mainEntity: { '@type': 'ItemList', itemListElement: TOOLS.map((t, i) => ({ '@type': 'ListItem', position: i + 1, name: t.name, url: abs(t.href) })) } },
+];
+---
+<Base title="Golf Simulator Calculators, Charts & Data Tables" description={`${TOOLS.length} free golf simulator tools: room size and projector throw calculators, a cost calculator, launch monitor space, price and comparison tables, and a quiz.`} schema={schema}>
+  <div class="wrap">
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <h1>Golf simulator calculators and data</h1>
+      <p class="dek">Free tools built from manufacturer spec sheets and listed prices. Enter your own room, swing and budget; every formula and source is on the page.</p>
+    </header>
+    {HUBS.map((h) => {
+      const list = TOOLS.filter((t) => t.hub === h.slug);
+      return list.length > 0 && (
+        <section class="section">
+          <div class="section-head"><h2>{h.name}</h2><a href={`/${h.slug}/`}>{h.short} guides <span aria-hidden="true">→</span></a></div>
+          <div class="cards">
+            {list.map((t) => <Story variant="card" href={t.href} title={t.name} dek={t.dek} kicker={t.label ?? 'Calculator'} accent={h.accent} image={t.image} />)}
+          </div>
+        </section>
+      );
+    })}
+  </div>
+</Base>
