@@ -210,7 +210,7 @@ Many launch monitors include a starter E6 license (Mevo+, X3C, Full Swing KIT), 
 
 ## The verdict
 
-If you have a **Windows gaming PC and a supported launch monitor**, GSPro is the better value: $250 a year for a library that dwarfs E6's, $750 over three years. If you play on an **iPad**, own a **SkyTrak**, or got an **E6 license with your unit**, E6 Connect is the practical choice, and Basic at $300 a year is enough to start. Want more options, including Awesome Golf at $119.99 a year? Our [golf simulator software guide](/golf-simulators/golf-simulator-software-guide/) compares four programs.
+If you have a **Windows gaming PC and a supported launch monitor**, GSPro is the better value: $250 a year for a library that dwarfs E6's, $750 over three years. If you play on an **iPad**, own a **SkyTrak**, or got an **E6 license with your unit**, E6 Connect is the practical choice, and Basic at $300 a year is enough to start. Want more options, including Awesome Golf at $119.99 a year? Our [golf simulator software guide](/golf-simulators/golf-simulator-software-guide/) compares four programs. Software support also splits the bundles: GSPro doesn't list SkyTrak, which matters for the ST MAX package in our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/).
 
 :::next[Your next step]
 Price the whole setup, software included, before you subscribe.

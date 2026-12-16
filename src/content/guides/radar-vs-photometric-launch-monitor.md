@@ -181,7 +181,7 @@ Count metrics only after you check the conditions. A list of 15 or 20 numbers ca
 
 For a dedicated indoor bay, **photometric wins on space**: it fits the 15 to 17 ft rooms common in basements and garages and reads spin without marked balls on models like the EYE MINI. Radar makes sense when you have 18 ft or more and want one unit for home and the range.
 
-If you're in between, a hybrid such as the SkyTrak ST MAX gives you a side-mounted unit for less: a retailer listed it at $1,695 on sale in November 2026, below the camera units in the table. Whatever you pick, plan the whole room first with our [golf simulator room size guide](/golf-simulators/golf-simulator-room-size/), and do a slow driver swing where the tee will go to check ceiling and wall clearance before you buy.
+If you're in between, a hybrid such as the SkyTrak ST MAX gives you a side-mounted unit for less: a retailer listed it at $1,695 on sale in November 2026, below the camera units in the table. Whatever you pick, plan the whole room first with our [golf simulator room size guide](/golf-simulators/golf-simulator-room-size/), and do a slow driver swing where the tee will go to check ceiling and wall clearance before you buy. Then compare models in our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/).
 
 :::next[Your next step]
 Check the exact distance your shortlisted unit needs behind or beside the ball.

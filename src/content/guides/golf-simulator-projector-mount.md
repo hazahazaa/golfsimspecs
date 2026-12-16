@@ -195,7 +195,7 @@ Keep the run simple. BenQ suggests sending the PC and other sources into an AV r
 
 ## The verdict
 
-For most home simulators, hang a short throw projector on an **adjustable-length ceiling mount** above and behind the ball, at the height your offset math gives. Pick a lens with **100–112% offset** if your ceiling is around 9 ft, or one with lens shift so you never lean on keystone. Use a floor enclosure only when the ceiling is very high or the setup moves, and guard it. Check the screen size first with our [impact screen size guide](/sim-setup/golf-impact-screen-size-guide/), because the image height drives every number here. Specs come from BenQ's and Carl's Place's published pages (desk research, see [how we research](/how-we-research/)).
+For most home simulators, hang a short throw projector on an **adjustable-length ceiling mount** above and behind the ball, at the height your offset math gives. Pick a lens with **100–112% offset** if your ceiling is around 9 ft, or one with lens shift so you never lean on keystone. Use a floor enclosure only when the ceiling is very high or the setup moves, and guard it. Check the screen size first with our [impact screen size guide](/sim-setup/golf-impact-screen-size-guide/), because the image height drives every number here. Specs come from BenQ's and Carl's Place's published pages (desk research, see [how we research](/how-we-research/)). Buying a bundle instead? Our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/) shows which packages include a projector and which leave it out.
 
 :::next[Your next step]
 Confirm your throw distance before you drill.

@@ -218,7 +218,7 @@ The cheapest SkyTrak plan has no course play. If you want to play full rounds, c
 
 ## The verdict
 
-Buy the **Garmin R50** if you want a turnkey camera bay with no PC, full club data and GSPro support, and $4,999.99 is in budget. Buy the **SkyTrak ST MAX**, not a SkyTrak+, if value matters most: it's $1,695 on sale, needs no stickers and costs about $2,600 over three years with course play. Skip a used **SkyTrak+** unless it's cheap and the plan transfers. Still choosing between brands? See all six picks in our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/).
+Buy the **Garmin R50** if you want a turnkey camera bay with no PC, full club data and GSPro support, and $4,999.99 is in budget. Buy the **SkyTrak ST MAX**, not a SkyTrak+, if value matters most: it's $1,695 on sale, needs no stickers and costs about $2,600 over three years with course play. Skip a used **SkyTrak+** unless it's cheap and the plan transfers. Still choosing between brands? See all six picks in our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/). If the R50 is out of budget, our [SkyTrak+ vs Garmin R10 comparison](/launch-monitors/skytrak-plus-vs-garmin-r10/) puts the ST MAX against Garmin's $499.99 radar unit.
 
 :::next[Your next step]
 Make sure either unit fits your room before you compare plans.

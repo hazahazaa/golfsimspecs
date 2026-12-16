@@ -169,7 +169,7 @@ Look for the word "measured" next to each metric, and for which metrics need an 
 
 ## The verdict
 
-Trust a launch monitor's **ball launch numbers** first: they are measured on every serious unit and they drive everything the simulator shows. Treat **carry, apex and total** as model outputs that are only as good as those inputs and your settings. If you want to fix your swing, not just play, pick a unit that **measures club data from the face** and confirm those metrics aren't locked behind a subscription.
+Trust a launch monitor's **ball launch numbers** first: they are measured on every serious unit and they drive everything the simulator shows. Treat **carry, apex and total** as model outputs that are only as good as those inputs and your settings. If you want to fix your swing, not just play, pick a unit that **measures club data from the face** and confirm those metrics aren't locked behind a subscription. Our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/) names the best pick for club data and prices the picks over three years.
 
 :::next[Your next step]
 See how each technology reads the ball before you compare models.

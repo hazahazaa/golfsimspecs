@@ -174,7 +174,7 @@ Even if only right-handers play today, a centered tee and a behind-the-ball or o
 
 ## The verdict
 
-If right- and left-handed golfers share the room, build around a centered tee and about 14 ft of width, then pick a radar unit behind the ball or an overhead unit so nobody moves hardware between shots. If only one handedness plays and the room is 10–12 ft wide, offset the tee and a side-mounted camera unit works well. For the full width, depth and ceiling picture, start with our [golf simulator room size guide](/golf-simulators/golf-simulator-room-size/).
+If right- and left-handed golfers share the room, build around a centered tee and about 14 ft of width, then pick a radar unit behind the ball or an overhead unit so nobody moves hardware between shots. If only one handedness plays and the room is 10–12 ft wide, offset the tee and a side-mounted camera unit works well. For the full width, depth and ceiling picture, start with our [golf simulator room size guide](/golf-simulators/golf-simulator-room-size/). Once the layout is set, our [best golf simulator for home](/golf-simulators/best-golf-simulator-for-home/) picks match complete setups to room depth and ceiling.
 
 :::next[Your next step]
 Test a centered and an offset layout against your room's real width.

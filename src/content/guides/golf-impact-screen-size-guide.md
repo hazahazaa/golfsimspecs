@@ -195,7 +195,7 @@ Pick the screen first, then use our [projector throw distance chart](/sim-setup/
 
 ## The verdict
 
-Under 11 ft of wall, look at square 1:1 screens. Between about 11 and 13 ft, a **4:3** screen gives the biggest picture and fits Carl's Place's stock sizes. At **14 ft and wider**, 16:10 or 16:9 wins, and 16:9 keeps every pixel of a native 16:9 4K projector. Run the two subtractions with your own tape measure, then check the spec sheet's overall size before you order. Sizes here come from Carl's Place and Shop Indoor Golf's published pages (desk research, see [how we research](/how-we-research/)).
+Under 11 ft of wall, look at square 1:1 screens. Between about 11 and 13 ft, a **4:3** screen gives the biggest picture and fits Carl's Place's stock sizes. At **14 ft and wider**, 16:10 or 16:9 wins, and 16:9 keeps every pixel of a native 16:9 4K projector. Run the two subtractions with your own tape measure, then check the spec sheet's overall size before you order. Sizes here come from Carl's Place and Shop Indoor Golf's published pages (desk research, see [how we research](/how-we-research/)). Package enclosures fix the screen size for you (the SIG10 frame is 10 ft 10 in wide), so check each one against your wall in our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/).
 
 :::next[Your next step]
 Make sure your projector can fill the screen you picked.

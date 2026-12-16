@@ -8,7 +8,7 @@ image:
   id: "1526323610139-381ca0f77a12"
   alt: "Basket full of golf balls sitting on green grass"
 published: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-16
 takeaways:
   - "<strong>Best complete under $4,000:</strong> PlayBetter's SkyTrak ST MAX SimStudio Complete, <strong>$3,995</strong> (listed down from $7,495), with an Optoma ZW351ST projector and side barriers in the box."
   - "<strong>Cheapest entry:</strong> Shop Indoor Golf's Garmin R10 SIG10 at <strong>$3,089.99</strong>, but add a projector (from about $500) to play: <strong>$3,689.98</strong> in year one with Garmin Golf."
@@ -25,6 +25,8 @@ faqs:
     a: "Packages often cost less than buying the same parts separately during sales. Shop Indoor Golf lists $5,592.96 for the Mevo+ SIG10 parts bought separately against $3,999.99 for the package. A fully DIY frame and screen can cost far less, about $616 in Carl's Place's parts list, if you're willing to build it. Our package vs DIY guide has the math."
   - q: "How much room do I need for a golf simulator package?"
     a: "The enclosures here are 8 to 10 ft 10 in wide and about 8 ft tall, with room behind them for the hitting area. The SIG10 frame measures 8 ft 4 in high by 10 ft 10 in wide by 5 ft deep. Add the launch monitor's space: radar units sit 6 to 9 ft behind you, so check your room depth before you order."
+  - q: "Can you return a golf simulator package?"
+    a: "Usually yes within 30 days, but rarely for free. In December 2026 Shop Indoor Golf charged 15% on opened items, Rain or Shine 20% on all returns, and PlayBetter about 15% on SimStudio packages, and you pay the return freight at all three. Activated software is final at most stores, and Foresight units are final sale at Rain or Shine and Carl's Place."
 sources:
   - title: "PlayBetter: SkyTrak ST MAX with PlayBetter SimStudio COMPLETE package"
     url: "https://www.playbetter.com/products/skytrak-st-max-with-playbetter-simstudio-complete-package"
@@ -58,6 +60,14 @@ sources:
     url: "https://gsprogolf.com/"
   - title: "Shop Indoor Golf: Launch monitor placement (unit distances, room sizes)"
     url: "https://help.shopindoorgolf.com/en-US/launch-monitor-placement-1148576"
+  - title: "Shop Indoor Golf: What's your return policy? (window, restocking fee)"
+    url: "https://support.shopindoorgolf.com/en-US/what%E2%80%99s-your-return-policy-1097850"
+  - title: "PlayBetter: Return policy (windows, restocking fees, free labels)"
+    url: "https://www.playbetter.com/pages/return-policy"
+  - title: "Rain or Shine Golf: Returns (window, restocking fee, final-sale items)"
+    url: "https://rainorshinegolf.com/pages/we-accept-returns"
+  - title: "Carl's Place: Shipping and returns (windows, restocking fees, brand exceptions)"
+    url: "https://www.carlofet.com/shipping-and-returns"
 related:
   - golf-simulator-package-vs-diy
   - golf-simulator-cost
@@ -243,6 +253,25 @@ Garmin Golf is optional if you use GSPro instead; GSPro is $250 a year, first ye
 
 :::tip[Watch for the parts-separately figure]
 Shop Indoor Golf shows what its packages would cost as separate parts, $5,592.96 for the Mevo+ SIG10. That's the best quick check on whether a "sale" price is real, and it's why packages often beat piece-by-piece buying during holiday sales.
+:::
+
+## Which retailer has the friendliest return policy for a golf simulator package?
+
+**None of the four big sim retailers takes a big package back without a fee: expect 15 to 30% in restocking (up to 50% on some custom orders) plus return freight.** On a $4,000 package that is $600 to $1,200 before shipping, so the return policy belongs in your price comparison. Activated software is final at PlayBetter, Rain or Shine and Carl's Place. We read each policy page in December 2026.
+
+| Retailer | Return window | Restocking fee | Return shipping | Final sale |
+|---|---|---|---|---|
+| Shop Indoor Golf | 30 days from purchase | 15% on opened or used new items | You pay; original shipping not refunded | Not listed on the policy page |
+| PlayBetter | 30 or 60 days (shown per product); SimStudio 30 days | From 10%; about 15% on SimStudio and other large items (the page says both "minimum" and "up to"); custom Carl's Place packages minimum 30% | Free label on items marked "Free Returns" and on launch monitors bought with a SimStudio; you pay on SimStudio and other large items | Activated software subscriptions |
+| Rain or Shine Golf | 30 days | 20% on all returns; 40% if worn or missing parts | You pay (discounted rate); they pay if defective or wrong | Software, laptops and tablets, used items, Foresight, ProTee and TruGolf units |
+| Carl's Place | 30 days for most items | 15% on manufacturer-direct items (except SkyTrak); up to 20% open-box electronics; 30% if not new; custom-size orders up to 30% (up to 50% for unusual sizes or finishes) | You pay | Software, Foresight and ProTee units, enclosures and screens outside the Build Your Own size range |
+
+*What an opened $4,000 package costs to return (our calculation, before freight): Shop Indoor Golf $600, PlayBetter about $600, Rain or Shine $800, Carl's Place $600 to $1,200 depending on condition.*
+
+Two patterns matter more than the headline window. First, **launch monitor brand rules override the store**: Foresight units are final sale at Rain or Shine and Carl's Place, and Uneekor allows 15 days after license activation or 60 days after delivery, whichever comes first. Second, **custom sizes cost the most to undo**: a made-to-measure enclosure carries the highest fees, so measure with the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) before you order one.
+
+:::tip[Check the pallet before you unpack]
+Shop Indoor Golf's 15% fee starts once a box is opened, and the other three charge a fee on large items either way. Check the pallet against the packing list and photograph any damage before you unpack: PlayBetter asks for transit-damage claims within two business days.
 :::
 
 ::::proscons

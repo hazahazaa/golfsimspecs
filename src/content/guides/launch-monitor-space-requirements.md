@@ -204,7 +204,7 @@ Weigh the trade-off before you pick a model.
 
 ## The verdict
 
-If your room is **under about 17 ft deep**, pick a camera unit that sits beside the ball. If you have **18 ft or more** and want one unit for home and range, a radar unit behind the ball works, as long as you plan for its full setback plus 10 to 13 ft of ball flight. Either way, trust the maker's manual over a retailer table, and leave a foot behind the screen. Our [launch monitor guides](/launch-monitors/) cover the rest of the buying decision, and [how we research](/how-we-research/) explains where these figures come from.
+If your room is **under about 17 ft deep**, pick a camera unit that sits beside the ball. If you have **18 ft or more** and want one unit for home and range, a radar unit behind the ball works, as long as you plan for its full setback plus 10 to 13 ft of ball flight. Either way, trust the maker's manual over a retailer table, and leave a foot behind the screen. Our [launch monitor guides](/launch-monitors/) cover the rest of the buying decision, and [how we research](/how-we-research/) explains where these figures come from. Once you know your depth, our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/) narrows the field to six picks.
 
 :::next[Your next step]
 Check your room against the full width, depth and ceiling numbers before you shop for a launch monitor.

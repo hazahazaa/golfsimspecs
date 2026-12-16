@@ -178,7 +178,7 @@ A unit that reads spin well with dotted or RCT balls may read it poorly with you
 
 ## The verdict
 
-Treat **ball speed and launch angle** as the numbers you can trust on most units, **spin** as conditional on balls and setup, and **club data** as the least certain, which is what both the lab study and editorial comparisons point to. Ignore "tour-level" with no number. Prefer a brand that states a tolerance, a reference and the ball it needs, and expect setup to decide how close you get. Compare the [two sensing technologies](/launch-monitors/radar-vs-photometric-launch-monitor/) before you pick a model.
+Treat **ball speed and launch angle** as the numbers you can trust on most units, **spin** as conditional on balls and setup, and **club data** as the least certain, which is what both the lab study and editorial comparisons point to. Ignore "tour-level" with no number. Prefer a brand that states a tolerance, a reference and the ball it needs, and expect setup to decide how close you get. Compare the [two sensing technologies](/launch-monitors/radar-vs-photometric-launch-monitor/) before you pick a model. Our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/) weighs measured data at 25% when it ranks its six picks.
 
 :::next[Your next step]
 Find out which of your launch monitor's numbers are measured and which are modeled.

@@ -38,7 +38,7 @@ export const HUBS = [
     short: 'Launch Monitors',
     blurb: 'Radar vs camera, the data each one measures, the space it needs behind or beside the ball, and subscription costs.',
     accent: 'tracer',
-    shortlist: ['best-launch-monitor-for-home-simulator', 'launch-monitor-under-1000', 'garmin-r10-alternatives', 'trackman-alternatives', 'skytrak-plus-vs-garmin-r10'],
+    shortlist: ['best-launch-monitor-for-home-simulator', 'launch-monitor-under-1000', 'garmin-r10-alternatives', 'skytrak-st-max-vs-skytrak-plus', 'trackman-alternatives', 'skytrak-plus-vs-garmin-r10'],
     tool: { name: 'Which launch monitor should I buy? Quiz', href: '/launch-monitors/which-launch-monitor-quiz/', dek: 'Six questions, three spec-based matches from 17 models.' },
     coming: ['Radar vs photometric launch monitors', 'Launch monitor space requirements', 'Launch monitor subscription costs'],
     image: { id: '1562204320-31975a5e09ce', alt: 'Close-up of a golf ball on a wooden tee in the grass' } as null | { id: string; alt: string },

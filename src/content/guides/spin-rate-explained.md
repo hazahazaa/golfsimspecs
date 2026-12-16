@@ -183,7 +183,7 @@ Read the ball and spin conditions before the metric count. A spec sheet that lis
 
 ## The verdict
 
-If you want reliable spin from whatever ball is in the bucket, a **camera unit** is the cleaner path indoors: it reads spin at launch and models like Uneekor's EYE line need no marked balls. If you want one unit for the range and home, a **radar unit** works, but plan on dots or RCT balls for the Mevo+ and RPT balls plus a membership for the MLM2PRO. Either way, keep one ball model and judge spin by consistency, not one perfect shot. For how much a few hundred rpm matters to the number on screen, see [launch monitor accuracy explained](/launch-monitors/launch-monitor-accuracy-explained/).
+If you want reliable spin from whatever ball is in the bucket, a **camera unit** is the cleaner path indoors: it reads spin at launch and models like Uneekor's EYE line need no marked balls. If you want one unit for the range and home, a **radar unit** works, but plan on dots or RCT balls for the Mevo+ and RPT balls plus a membership for the MLM2PRO. Either way, keep one ball model and judge spin by consistency, not one perfect shot. For how much a few hundred rpm matters to the number on screen, see [launch monitor accuracy explained](/launch-monitors/launch-monitor-accuracy-explained/). To see which units we'd shortlist with spin in mind, read our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/).
 
 :::next[Your next step]
 See which launch monitors read spin from plain balls, and which need dots, stickers or special balls.

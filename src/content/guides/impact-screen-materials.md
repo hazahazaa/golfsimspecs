@@ -190,7 +190,7 @@ A screen wider than your projector's image wastes fabric, and a smaller one spil
 
 ## The verdict
 
-For a permanent home simulator, buy a three-layer polyester screen: makers list lower noise and bounce-back for it, and it gives the smoothest image. At December 2026 listed prices, the SIGPRO Premium on sale was the cheapest per square foot we found, about $3.97 to $4.20. Choose gray only if light hits the screen. A single-layer screen from $179.95 is fine for a portable or garage setup where you'll accept more bounce and texture.
+For a permanent home simulator, buy a three-layer polyester screen: makers list lower noise and bounce-back for it, and it gives the smoothest image. At December 2026 listed prices, the SIGPRO Premium on sale was the cheapest per square foot we found, about $3.97 to $4.20. Choose gray only if light hits the screen. A single-layer screen from $179.95 is fine for a portable or garage setup where you'll accept more bounce and texture. Buying the screen as part of a bundle? Our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/) lists what each package puts in the box.
 
 :::next[Your next step]
 Pick the screen size your room and projector can fill before you choose the fabric.

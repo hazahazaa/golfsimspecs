@@ -190,7 +190,7 @@ Acoustic foam absorbs echo inside the room but stops little sound from leaving i
 
 ## The verdict
 
-If anyone lives below you, put a dense rubber layer under the hitting mat before you spend anything else: it targets impact noise, the path code-minimum floors handle worst, and one home test logged about 10 dB less. Then seal the door and add impact-rated absorption near the screen. Pick a three-layer impact screen when you buy one, but don't expect it to fix floor noise. Foam alone won't soundproof anything.
+If anyone lives below you, put a dense rubber layer under the hitting mat before you spend anything else: it targets impact noise, the path code-minimum floors handle worst, and one home test logged about 10 dB less. Then seal the door and add impact-rated absorption near the screen. Pick a three-layer impact screen when you buy one, but don't expect it to fix floor noise. Foam alone won't soundproof anything. If you're buying everything at once, check which screen and mat each bundle ships with in our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/).
 
 :::next[Your next step]
 Plan the floor stack and room size together before you order a mat or pad.

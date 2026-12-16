@@ -190,7 +190,7 @@ If the sheet test shows moisture, or the slab ever floods, fix that first. Carl'
 
 ## The verdict
 
-For most home builds, **foam tiles cut to the mat's height, turf on top and the mat set flush** is the best value floor. Do the subtraction first, test a slab for moisture, and choose a thinner mat if your ceiling is tight. If you're building below grade, our [basement golf simulator guide](/golf-simulators/basement-golf-simulator/) covers posts and egress; for a garage, see the [garage guide](/golf-simulators/garage-golf-simulator/). Figures are from retailer and trade pages, desk research only; [how we research](/how-we-research/) explains the method.
+For most home builds, **foam tiles cut to the mat's height, turf on top and the mat set flush** is the best value floor. Do the subtraction first, test a slab for moisture, and choose a thinner mat if your ceiling is tight. If you're building below grade, our [basement golf simulator guide](/golf-simulators/basement-golf-simulator/) covers posts and egress; for a garage, see the [garage guide](/golf-simulators/garage-golf-simulator/). Figures are from retailer and trade pages, desk research only; [how we research](/how-we-research/) explains the method. To see complete setups that fit on that floor, compare our [best golf simulator for home](/golf-simulators/best-golf-simulator-for-home/) picks.
 
 :::next[Your next step]
 Check your room's width and depth before you order flooring for it.

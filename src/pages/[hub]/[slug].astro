@@ -12,6 +12,7 @@ import Mark from '../../components/Mark.astro';
 import { articleSchema, breadcrumbSchema, faqSchema } from '../../lib/schema';
 import { liveGuides, guideUrl } from '../../lib/content';
 import { unsplash, srcset, photoPage } from '../../lib/img';
+import { rankNext } from '../../lib/semantic';
 
 export async function getStaticPaths() {
   const guides = await liveGuides();
@@ -30,10 +31,11 @@ const all = await liveGuides();
 const related = d.related.map((id) => all.find((g) => g.id === id)).filter(Boolean) as typeof all;
 const toc = headings.filter((h) => h.depth === 2);
 // Photos must not repeat on one page: related[0] gets the inline box, the shortlist shows money pages,
-// so "Keep reading" takes the other related guides, topped up with same-hub guides.
+// so "Keep reading" takes the other related guides, topped up by semantic rank.
 const shortIds = hub.shortlist.filter((s) => s !== entry.id && !d.related.includes(s)).filter((s) => all.some((g) => g.id === s)).slice(0, 3) as string[];
 const used = new Set([entry.id, ...(related[0] ? [related[0].id] : []), ...shortIds]);
-const keep = [...related.slice(1), ...all.filter((g) => g.data.hub === d.hub && !d.related.includes(g.id))].filter((g) => !used.has(g.id) && (used.add(g.id), true)).slice(0, 3);
+// "Keep reading" = the other manual related guides, then guides ranked by semantic proximity + buying path (src/lib/semantic.ts).
+const keep = [...related.slice(1), ...rankNext(entry, all).map((r) => r.guide).filter((g) => !d.related.includes(g.id))].filter((g) => !used.has(g.id) && (used.add(g.id), true)).slice(0, 3);
 const hero = d.image ? unsplash(d.image.id, 1200, 675) : undefined;
 // Google recommends 16:9, 4:3 and 1:1 article images for rich results / Discover.
 const heroSet = d.image ? [hero!, unsplash(d.image.id, 1200, 900), unsplash(d.image.id, 1200, 1200)] : undefined;

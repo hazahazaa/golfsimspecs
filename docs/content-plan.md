@@ -16,12 +16,14 @@ Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current
 | 12-18 | [ ] best-golf-hitting-mat | best golf hitting mat | golf retailers |
 | 12-21 | [ ] garmin-r10-alternatives | garmin r10 alternatives | Mileseey, SkyTrak (pending) |
 | 12-24 | [ ] best-golf-simulator-projector | best projector for golf simulator | golf retailers |
-| 12-27 | [ ] skytrak-plus-vs-bushnell-launch-pro | skytrak vs bushnell launch pro | SkyTrak, Bushnell |
+| 12-27 | [ ] skytrak-st-max-vs-skytrak-plus | skytrak st max vs skytrak plus | SkyTrak (pending), retailers |
 | 12-30 | [ ] best-golf-impact-screen | best golf impact screen | golf retailers |
 | 01-02 | [ ] best-golf-simulator-enclosure | best golf simulator enclosure | golf retailers |
 | 01-05 | [ ] uneekor-eye-mini-vs-foresight-gc3 | uneekor eye mini vs gc3 | Uneekor |
 | 01-08 | [ ] best-golf-simulator-under-10000 | best golf simulator under $10,000 | golf retailers |
 | 01-11 | [ ] trackman-alternatives | trackman alternatives | Uneekor, Bushnell, SkyTrak |
+
+**Method 12 steps (2026-12-16, docs/method-12/):** 12-27 changed from skytrak-plus-vs-bushnell-launch-pro (SkyTrak+ is discontinued) to skytrak-st-max-vs-skytrak-plus: ST MAX is SkyTrak's current product and the SkyTrak program's real revenue query. Include the full membership tier table (Essential $99.99, Core Foresight $299.99, Core TrackMan $349.99, Elite $599.99 on skytrakgolf.com/membership, read 2026-12-16), room size, GSPro status, 3-year cost, used SkyTrak+ checklist. Next commercial gaps to write in January (phase-1 slots): golf-simulator-vs-driving-range-cost, golf-simulator-financing, launch-monitor-club-data, used-launch-monitor-buying-guide. Before writing any guide: add it to src/data/cocoon.ts, link its cluster's money page in the body, and run `node scripts/link-suggest.mjs` to pick 3–6 in-body links and 1–2 older guides to link back from.
 
 Pending cross-link (weekly writer, run of 2026-12-17): link best-launch-monitor-for-home-simulator to trackman-vs-foresight-for-home (live 2026-12-17) plus one more related guide, then clear any seo-check "fewer than 2 contextual links" warning, money pages first.
 

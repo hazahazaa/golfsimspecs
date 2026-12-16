@@ -187,7 +187,7 @@ Trackman also lists low, mid and high mounting positions for iO within that rang
 
 ## The verdict
 
-If you have **10 ft (3.05 m)**, stop worrying: nearly every golfer in our chart clears it. At **9 ft**, most golfers under about 6 ft 2 in with a typical swing will be fine, but measure first. Below **8.5 ft**, only shorter golfers with flatter swings should plan on a full driver. Then check the rest of your [golf simulator room size](/golf-simulators/golf-simulator-room-size/), because width and depth come next.
+If you have **10 ft (3.05 m)**, stop worrying: nearly every golfer in our chart clears it. At **9 ft**, most golfers under about 6 ft 2 in with a typical swing will be fine, but measure first. Below **8.5 ft**, only shorter golfers with flatter swings should plan on a full driver. Then check the rest of your [golf simulator room size](/golf-simulators/golf-simulator-room-size/), because width and depth come next. When the room checks out, our [best golf simulator for home](/golf-simulators/best-golf-simulator-for-home/) picks match six setups to your room depth.
 
 :::next[Your next step]
 Check whether the rest of your room fits, then pick a launch monitor.

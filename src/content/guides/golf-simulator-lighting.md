@@ -184,7 +184,7 @@ Set your lights with the sim software running and a bright fairway on screen. Ra
 
 ## The verdict
 
-Light the ball, not the screen. Put dimmable track lights or spots above and slightly behind the hitting area, add sconces or LED strips for room light, and block every source that reaches the screen. Then size the projector at 3,000 lumens for a dark room or 4,000 to 6,000 for big screens and daylight. If you're still planning the room, start with its size: our [room size guide](/golf-simulators/golf-simulator-room-size/) and [garage simulator guide](/golf-simulators/garage-golf-simulator/) cover the shell the lights go into.
+Light the ball, not the screen. Put dimmable track lights or spots above and slightly behind the hitting area, add sconces or LED strips for room light, and block every source that reaches the screen. Then size the projector at 3,000 lumens for a dark room or 4,000 to 6,000 for big screens and daylight. If you're still planning the room, start with its size: our [room size guide](/golf-simulators/golf-simulator-room-size/) and [garage simulator guide](/golf-simulators/garage-golf-simulator/) cover the shell the lights go into. Ready to pick the hardware itself? Our [best home golf simulator picks](/golf-simulators/best-golf-simulator-for-home/) compare six setups by room depth, ceiling and 3-year cost.
 
 :::next[Your next step]
 Match the projector to your room light before you buy fixtures.

@@ -199,7 +199,7 @@ A dim 4K image in a room with stray light looks worse than a bright 1080p one. S
 
 ## The verdict
 
-If your image is **12 ft wide or more**, you stand at the tee about 10 to 12 ft away and your software renders 4K, buy **4K UHD**: each pixel is half as wide, and BenQ's own viewing distances put you squarely where it shows. On a **10 ft screen**, a tight budget or a PC below RTX 3080 class, a bright **1080p** short throw is the smarter spend. Either way, set the throw first with our [short-throw vs standard guide](/sim-setup/short-throw-vs-standard-projector-golf/).
+If your image is **12 ft wide or more**, you stand at the tee about 10 to 12 ft away and your software renders 4K, buy **4K UHD**: each pixel is half as wide, and BenQ's own viewing distances put you squarely where it shows. On a **10 ft screen**, a tight budget or a PC below RTX 3080 class, a bright **1080p** short throw is the smarter spend. Either way, set the throw first with our [short-throw vs standard guide](/sim-setup/short-throw-vs-standard-projector-golf/). Two of the five bundles in our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/) ship without a projector, so there you choose the resolution yourself.
 
 :::next[Your next step]
 Work out where your projector goes before you choose its resolution.

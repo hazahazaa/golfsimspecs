@@ -162,7 +162,7 @@ A fixed 0.5 lens has exactly one correct spot for each screen width. A 0.79–1.
 
 ## The verdict
 
-Buy a **short throw projector in the 0.69–0.89 range** for almost any home golf room: it lands near the tee, throws over your head and fits 15–20 ft rooms. Pick a **zoom lens** if your mount position is uncertain. Consider **standard throw** only if you have a long, tall room where the shadow check passes with your club raised. Measure the room first with our [room size guide](/golf-simulators/golf-simulator-room-size/).
+Buy a **short throw projector in the 0.69–0.89 range** for almost any home golf room: it lands near the tee, throws over your head and fits 15–20 ft rooms. Pick a **zoom lens** if your mount position is uncertain. Consider **standard throw** only if you have a long, tall room where the shadow check passes with your club raised. Measure the room first with our [room size guide](/golf-simulators/golf-simulator-room-size/). PlayBetter's SkyTrak ST MAX SimStudio bundle, for example, ships with a short throw Optoma ZW351ST; our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/) shows what the other bundles include.
 
 :::next[Your next step]
 Turn your screen width into an exact mount distance.

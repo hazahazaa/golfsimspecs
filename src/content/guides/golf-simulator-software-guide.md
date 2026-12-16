@@ -212,7 +212,7 @@ Awesome Golf offers 14 days free. Run it on the device you already own before yo
 
 ## The verdict
 
-For a tight budget or no gaming PC, **start with Awesome Golf** on hardware you own. For realistic course play on a Windows PC, **GSPro at $250 a year** is the value pick if your monitor is on its list. Choose E6 Connect or TGC 2019 when your launch monitor brand bundles or favors them. These are desk-research figures from the makers' pages; [how we research](/how-we-research/) explains the method.
+For a tight budget or no gaming PC, **start with Awesome Golf** on hardware you own. For realistic course play on a Windows PC, **GSPro at $250 a year** is the value pick if your monitor is on its list. Choose E6 Connect or TGC 2019 when your launch monitor brand bundles or favors them. These are desk-research figures from the makers' pages; [how we research](/how-we-research/) explains the method. To see which software each bundle supports, check our [best golf simulator packages](/golf-simulators/best-golf-simulator-package/).
 
 :::next[Your next step]
 Check what your launch monitor's own plan costs before you add software on top.

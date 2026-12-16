@@ -164,7 +164,7 @@ A 6,000-lumen laser projector costs far more than blackout curtains. If daylight
 
 ## The verdict
 
-For a dark basement and an image about **12 ft wide**, **3,000–4,000 lumens** is plenty. For a **14–16 ft** image, or a garage you can't fully black out, buy **4,000–6,000 lumens**, as BenQ recommends. Before you pay for the top band, block the windows and move the lights to the side: room light control does more for the picture than the last thousand lumens. Choosing between 1080p and 4K next? See [golf simulator projector resolution](/sim-setup/golf-simulator-projector-resolution/).
+For a dark basement and an image about **12 ft wide**, **3,000–4,000 lumens** is plenty. For a **14–16 ft** image, or a garage you can't fully black out, buy **4,000–6,000 lumens**, as BenQ recommends. Before you pay for the top band, block the windows and move the lights to the side: room light control does more for the picture than the last thousand lumens. Choosing between 1080p and 4K next? See [golf simulator projector resolution](/sim-setup/golf-simulator-projector-resolution/). If you're buying a package, check its default projector first: our [best golf simulator packages](/golf-simulators/best-golf-simulator-package/) list which bundles include one.
 
 :::next[Your next step]
 Work out your image width and mount distance before you compare brightness.

@@ -175,7 +175,7 @@ Awesome Golf runs on iPadOS 15 or later and on Windows laptops with integrated g
 
 ## The verdict
 
-For most home simulators, **build to GSPro's 1080p recommended tier**: an RTX 3070 or 3060 Ti, 16GB of RAM and a recent Intel Core i5 or i7 on Windows 11. That meets or beats every other program's 1080p minimum in the table; Foresight's recommended tier asks for an RTX 3070 Ti or better. Go to an RTX 3080 and 32GB only if your projector is truly 4K. The PC is one line in the total; the [golf simulator cost guide](/golf-simulators/golf-simulator-cost/) shows the rest. These are makers' published specs, gathered by desk research; [how we research](/how-we-research/) explains the method.
+For most home simulators, **build to GSPro's 1080p recommended tier**: an RTX 3070 or 3060 Ti, 16GB of RAM and a recent Intel Core i5 or i7 on Windows 11. That meets or beats every other program's 1080p minimum in the table; Foresight's recommended tier asks for an RTX 3070 Ti or better. Go to an RTX 3080 and 32GB only if your projector is truly 4K. The PC is one line in the total; the [golf simulator cost guide](/golf-simulators/golf-simulator-cost/) shows the rest. These are makers' published specs, gathered by desk research; [how we research](/how-we-research/) explains the method. Most packages leave the PC out (Rain or Shine lists gaming PCs from $2,999), as our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/) shows.
 
 :::next[Your next step]
 Pick your software first, then buy the PC that runs it.
