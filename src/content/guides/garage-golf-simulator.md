@@ -164,7 +164,7 @@ A **camera unit beside the ball** suits most garages, because it adds almost no 
 
 ## The verdict
 
-If your garage gives you **9 ft of clear height under the door hardware, 10 ft of width and 14 ft of depth**, a simulator fits. One bay of a two-car garage suits a single right-hander with a side-mounted camera unit, and the car can stay in the other bay behind netting. Want both hands or a radar unit behind the ball? Plan on the full garage. Before you spend anything, swing under the track, measure the cold, and keep the launch monitor's charger indoors.
+If your garage gives you **9 ft of clear height under the door hardware, 10 ft of width and 14 ft of depth**, a simulator fits. One bay of a two-car garage suits a single right-hander with a side-mounted camera unit, and the car can stay in the other bay behind netting. Want both hands or a radar unit behind the ball? Plan on the full garage. Before you spend anything, swing under the track, measure the cold, and keep the launch monitor's charger indoors. Then match a full setup to your numbers with our [best golf simulator for home picks by room depth and ceiling](/golf-simulators/best-golf-simulator-for-home/).
 
 :::next[Your next step]
 Run your garage's width, depth and height through the full room plan.

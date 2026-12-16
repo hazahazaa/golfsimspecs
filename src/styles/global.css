@@ -322,7 +322,7 @@ a.kicker:hover { color: var(--ink); }
 .rs-photo figcaption { font-family: var(--ui); font-size: 13px; color: var(--text-3); margin-top: 8px; }
 .rs-photo figcaption a { color: var(--text-3); }
 .prose .lead { font-size: 1.25rem; line-height: 1.6; color: var(--ink); }
-@media (max-width: 640px) { .rs-picks, .rs-proscons { grid-template-columns: minmax(0, 1fr); } .rs-stats li strong { font-size: 1.6rem; } }
+@media (max-width: 640px) { .rs-picks, .rs-proscons { grid-template-columns: minmax(0, 1fr); } .rs-stats li { min-width: 0; } .rs-stats li strong { font-size: 1.45rem; white-space: normal; overflow-wrap: anywhere; } }
 
 /* ---------- Dark theme ---------- */
 :root { color-scheme: light; }

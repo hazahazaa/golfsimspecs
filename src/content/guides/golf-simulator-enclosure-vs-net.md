@@ -125,7 +125,7 @@ Net Return prices are from Shop Indoor Golf; Carl's Place Pro prices are from Ra
 The bigger gap is what comes after. An enclosure is only worth it with a projector and a computer or tablet to drive it, which our [golf simulator cost breakdown](/golf-simulators/golf-simulator-cost/) treats as separate line items. A net works with the screen you already own.
 
 :::tip[Price the whole bay, not the frame]
-Before you compare an enclosure with a net, add the extras each one needs: side barriers for the net; projector, mount and any foam or baffles for the enclosure. Packages sometimes bundle these, which our [package vs DIY math](/golf-simulators/golf-simulator-package-vs-diy/) walks through.
+Before you compare an enclosure with a net, add the extras each one needs: side barriers for the net; projector, mount and any foam or baffles for the enclosure. Packages sometimes bundle these, which our [package vs DIY math](/golf-simulators/golf-simulator-package-vs-diy/) walks through, and our [best golf simulator package comparison](/golf-simulators/best-golf-simulator-package/) lists what five bundles include and leave out.
 :::
 
 ## Does a net save room depth?

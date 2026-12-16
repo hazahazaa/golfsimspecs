@@ -172,7 +172,7 @@ Here's the math with our assumption of 100 balls per session:
 | 3 | 15,600 | about 3.5 years | about 19 years |
 | 5 | 26,000 | about 2.1 years | about 11.5 years |
 
-Formula: **years = shot rating ÷ (balls per session × sessions per week × 52)**. A heavy user wears out a 55,000-shot strip in about two years, which is why a cheap replacement strip can matter more than the mat's launch price. Treat makers' shot ratings as claims, not lab results.
+Formula: **years = shot rating ÷ (balls per session × sessions per week × 52)**. A heavy user wears out a 55,000-shot strip in about two years, which is why a cheap replacement strip can matter more than the mat's launch price. Our [hitting mat vs hitting strip comparison](/sim-setup/hitting-mat-vs-hitting-strip/) works out when a replaceable strip beats buying a new mat. Treat makers' shot ratings as claims, not lab results.
 
 :::warn[Don't forget the mat raises you]
 A 2.5 in mat lifts your feet, and your club's arc, by 2.5 in. In an 8–9 ft room that can be the difference between clearing the ceiling and clipping it. Stand on the mat you plan to buy (or on a stack of boards the same height) and make a slow driver swing before you commit. Our [ceiling height guide](/golf-simulators/golf-simulator-ceiling-height/) shows the full check, and the [golf simulator room size calculator](/golf-simulators/golf-simulator-room-size-calculator/) takes your mat thickness as an input.

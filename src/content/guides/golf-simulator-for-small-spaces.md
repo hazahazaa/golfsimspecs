@@ -181,7 +181,7 @@ Before you buy, stand where the tee will go and make slow, full swings with each
 
 ## The verdict
 
-A small room can run a real golf simulator if you size the plan to it: a side-mounted camera unit, an offset tee for one handedness, and an honest club list. With about 9 ft of ceiling and 10 ft of width, most golfers get close to the full bag. At 8–8.5 ft, treat it as an iron and wedge station and you'll get far more out of it. If you're still deciding between a net and an enclosure for a tight room, our [enclosure vs net comparison](/golf-simulators/golf-simulator-enclosure-vs-net/) shows the widths and costs side by side.
+A small room can run a real golf simulator if you size the plan to it: a side-mounted camera unit, an offset tee for one handedness, and an honest club list. With about 9 ft of ceiling and 10 ft of width, most golfers get close to the full bag. At 8–8.5 ft, treat it as an iron and wedge station and you'll get far more out of it. Our [best home golf simulator guide](/golf-simulators/best-golf-simulator-for-home/) includes a pick built for short rooms. If you're still deciding between a net and an enclosure for a tight room, our [enclosure vs net comparison](/golf-simulators/golf-simulator-enclosure-vs-net/) shows the widths and costs side by side.
 
 :::next[Your next step]
 Put your room's width, depth and ceiling into the calculator to see which setups fit.

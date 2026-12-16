@@ -185,7 +185,7 @@ Enclosure makers publish their own room minimums, and they run bigger than the f
 | SkyTrak 12' Studio | 12 ft x 5 ft 4 in x 8 ft 6 in | 13 x 16 x 9 ft (ideal 14–16 x 17–20 x 9–10 ft) | SkyTrak |
 | SkyTrak 13' Deep Studio | 13 ft x 10 ft x 10 ft | 14 x 17 x 10 ft 6 in (ideal 15–17 x 18–20 x 11 ft+) | SkyTrak |
 
-Shop Indoor Golf adds one more line worth copying: with a Garmin R10, the 6–8 ft the unit sits behind the ball comes on top of those depths. In short, the enclosure sets your width; the launch monitor sets your depth. Choosing between an enclosure and a cheaper net? Our [enclosure vs net guide](/golf-simulators/golf-simulator-enclosure-vs-net/) compares footprints and prices.
+Shop Indoor Golf adds one more line worth copying: with a Garmin R10, the 6–8 ft the unit sits behind the ball comes on top of those depths. In short, the enclosure sets your width; the launch monitor sets your depth. Some of these frames ship inside complete bundles, compared in our [best golf simulator package guide](/golf-simulators/best-golf-simulator-package/). Choosing between an enclosure and a cheaper net? Our [enclosure vs net guide](/golf-simulators/golf-simulator-enclosure-vs-net/) compares footprints and prices.
 
 ## How wide should a golf simulator room be?
 

@@ -171,7 +171,7 @@ The typical opening size in that handout: **5.7 sq ft** net clear (5 sq ft at gr
 
 ## The verdict
 
-If you have **9 ft of clear height in one strip** of your basement, you can build there: put the tee in that strip, use a camera unit beside the ball, a low mat, and a projector mounted outside your swing. Between 8 and 9 ft, test your driver before you buy, and plan on irons if it's tight. Only dig if you're renovating anyway, with an engineer. For the depth and width math, see our [room size guide](/golf-simulators/golf-simulator-room-size/), and compare with a [garage build](/golf-simulators/garage-golf-simulator/) if you have both options. Short on floor space too? See the [small-space simulator guide](/golf-simulators/golf-simulator-for-small-spaces/).
+If you have **9 ft of clear height in one strip** of your basement, you can build there: put the tee in that strip, use a camera unit beside the ball, a low mat, and a projector mounted outside your swing. Between 8 and 9 ft, test your driver before you buy, and plan on irons if it's tight. Only dig if you're renovating anyway, with an engineer. For the depth and width math, see our [room size guide](/golf-simulators/golf-simulator-room-size/), and compare with a [garage build](/golf-simulators/garage-golf-simulator/) if you have both options. Short on floor space too? See the [small-space simulator guide](/golf-simulators/golf-simulator-for-small-spaces/). Buying the bay as one box? Check the room depth each bundle needs in our [golf simulator package picks](/golf-simulators/best-golf-simulator-package/).
 
 :::next[Your next step]
 Check how high your club really goes before you measure the basement again.

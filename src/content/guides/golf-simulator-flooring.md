@@ -81,7 +81,7 @@ Golf simulator flooring is the part nobody photographs, yet you stand on it for 
 
 ## What layers make up a golf simulator floor?
 
-**Four, from the bottom up: moisture barrier, subfloor, turf, hitting mat.** The barrier only matters on concrete. The subfloor cushions your feet, levels the room and lifts the turf to the mat's height. The turf covers the hitting bay and the area under the screen.
+**Four, from the bottom up: moisture barrier, subfloor, turf, hitting mat.** The barrier only matters on concrete. The subfloor cushions your feet, levels the room and lifts the turf to the mat's height. The turf covers the hitting bay and the area under the screen. The mat on top wears fastest at the strike spot, which is why some mats take a replaceable strip; our [hitting mat vs hitting strip comparison](/sim-setup/hitting-mat-vs-hitting-strip/) prices both routes.
 
 | Layer | Typical product | Listed thickness | Job |
 |---|---|---|---|

@@ -1,6 +1,15 @@
 # Outreach playbook (GolfSimSpecs)
 
 
+## STRATEGY ADD-ON 2026-12-16: ADJACENT NICHES (golf editorial contacts nearly exhausted; adds to 2026-12-07b, same rules)
+
+Since 2026-12-11 the golf pool yields 0-2 usable prospects a day: golf blogs and magazines with a published contact are mostly used up. When fewer than 3 golf-editorial prospects qualify on a day, fill the free slots from these adjacent audiences, which write about the rooms a simulator goes into (same fit checks, published contact only, one link, never paid):
+- Home theater, projector and AV integrator sites and trade press (the CE Pro pitch fit well): pitch the projector throw calculator or the projector lumens/resolution guides.
+- Basement finishing, garage conversion and remodeling contractors' blogs, and home-improvement writers (Elkstone-type room guides): pitch the ceiling height guide or the room size calculator.
+- Garage gym and home gym blogs with a garage build series: pitch the garage golf simulator guide or the room size calculator.
+- US regional golf associations, state golf magazines and club newsletters with a public editor email: pitch the true-cost study or the space chart.
+Avoid: retailers and manufacturers, AI list farms, sponsored-content-only sites, UK/AU outlets.
+
 ## STRATEGY ADD-ON 2026-12-07b: FRESH CONTACTS + QUICK WINS (owner request 2026-12-07; OVERRIDES every older section of this playbook and the routine prompt where they differ)
 
 Owner feedback: the routines kept re-contacting the same people (follow-ups, carried-over items) and zero links are won so far. From now on:
