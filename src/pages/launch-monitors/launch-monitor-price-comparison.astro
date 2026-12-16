@@ -16,9 +16,9 @@ const path = '/launch-monitors/launch-monitor-price-comparison/';
 const h1 = 'Launch Monitor Price Comparison: Unit Price Plus 3 Years of Plans, 14 Models';
 const title = 'Launch Monitor Price Comparison: 3-Year Cost (2026)';
 const description =
-  'Listed prices and 3-year cost with the brand plan for 14 launch monitors, from $658 (Blue Tees Rainmaker) to $5,300 (Garmin R50). Sortable, sourced, Nov 2026.';
+  'Listed prices and 3-year cost with the brand plan for 14 launch monitors, from $658 (Blue Tees Rainmaker) to $5,300 (Garmin R50). Sortable, sourced, Dec 2026.';
 const published = new Date('2026-11-30');
-const updated = new Date('2026-11-30');
+const updated = new Date('2026-12-16');
 const crumbs = [
   { name: 'Launch Monitors', href: '/launch-monitors/' },
   { name: 'Launch monitor price comparison', href: path },
@@ -29,20 +29,20 @@ const live = await liveGuides();
 const related = RELATED.map((s) => live.find((g) => g.id === s)).filter(Boolean) as typeof live;
 
 interface Row { model: string; tech: string; price: number; priceNote: string; regular: string; place: string; plan: string; yearly: number | null; three: number | null; threeNote?: string }
-// Listed prices seen November 2026 (sales included). 3-year = unit + 3 × the brand plan shown (null = plan price not published).
+// Listed prices re-checked December 2026 (FlightScope seen November 2026; sales included). 3-year = unit + 3 × the brand plan shown (null = plan price not published).
 const ROWS: Row[] = [
   { model: 'Blue Tees Rainmaker', tech: 'Radar', price: 499.99, priceNote: 'sale', regular: '$599.99', place: '5 ft behind', plan: '12 months included, then $79/yr (optional)', yearly: 79, three: 657.99 },
   { model: 'Square Golf', tech: 'Camera', price: 699.99, priceNote: 'retailers', regular: '—', place: '16.53 in beside', plan: 'No annual fee (retailer)', yearly: 0, three: 699.99 },
   { model: 'Garmin Approach R10', tech: 'Radar', price: 499.99, priceNote: 'Academy', regular: '$599.99 (2021 MSRP)', place: '6–8 ft behind', plan: 'Garmin Golf about $99.99/yr (MyGolfSpy)', yearly: 99.99, three: 799.96 },
-  { model: 'Rapsodo MLM2PRO', tech: 'Radar + 2 cameras', price: 399.99, priceNote: 'sale', regular: '$699.99', place: '6.5–8.5 ft behind', plan: 'Premium $199.99/yr (needed for spin)', yearly: 199.99, three: 999.96 },
   { model: 'FlightScope Mevo+', tech: 'Radar + imaging', price: 1099, priceNote: 'sale', regular: '$2,299', place: '7–9 ft behind', plan: '$0 for data and updates', yearly: 0, three: 1099 },
   { model: 'FlightScope Mevo Gen2', tech: 'Radar + imaging', price: 1149, priceNote: 'sale', regular: '$1,299', place: '7–9 ft behind', plan: 'No recurring fees (maker)', yearly: 0, three: 1149 },
+  { model: 'Rapsodo MLM2PRO', tech: 'Radar + 2 cameras', price: 549.99, priceNote: 'sale', regular: '$699.99', place: '6.5–8.5 ft behind', plan: 'Premium $199.99/yr (needed for spin)', yearly: 199.99, three: 1149.96 },
   { model: 'Rapsodo MLM2XPRO', tech: 'Radar + 2 cameras', price: 899.99, priceNote: 'listed', regular: '—', place: 'Behind (distance not confirmed)', plan: 'Core $199.99/yr (MyGolfSpy)', yearly: 199.99, three: 1499.96 },
   { model: 'SkyTrak ST MAX', tech: 'Camera', price: 1695, priceNote: 'retailer sale', regular: '$2,995', place: 'Beside', plan: 'Essential $99.99/yr (basic plan free)', yearly: 99.99, three: 1994.97 },
   { model: 'Bushnell Launch Pro', tech: 'Camera', price: 2495, priceNote: 'listed', regular: '$2,999.99', place: 'Beside', plan: 'Silver $199/yr (club data)', yearly: 199, three: 3092 },
   { model: 'Garmin Approach R50', tech: 'Camera', price: 4999.99, priceNote: 'suggested retail', regular: '—', place: 'Beside', plan: 'Garmin Golf about $99.99/yr', yearly: 99.99, three: 5299.96 },
   { model: 'Voice Caddie SC300i', tech: 'Doppler radar', price: 399.99, priceNote: 'MSRP', regular: '—', place: 'Not stated', plan: 'Not stated', yearly: null, three: null },
-  { model: 'Swing Caddie SC4 Pro', tech: '3-Doppler radar', price: 449.99, priceNote: 'sale', regular: '$599.99', place: 'Behind', plan: 'Home Golf app: 1-year free trial, price not listed', yearly: null, three: null },
+  { model: 'Swing Caddie SC4 Pro', tech: '3-Doppler radar', price: 499.99, priceNote: 'sale', regular: '$599.99', place: 'Behind', plan: 'Home Golf app: 1-year free trial, price not listed', yearly: null, three: null },
   { model: 'Uneekor EYE MINI', tech: 'Camera', price: 1999, priceNote: 'out of stock', regular: '$4,500', place: 'Beside', plan: 'Player Package included; paid plan prices not found', yearly: null, three: null },
   { model: 'Foresight GC3', tech: 'Camera', price: 3999, priceNote: 'starting at', regular: '$6,999 shown', place: 'Beside', plan: 'First year included; renewal price not published', yearly: null, three: null },
 ];
@@ -51,7 +51,7 @@ const money = (v: number) => '$' + v.toLocaleString('en-US', { minimumFractionDi
 const faqs = [
   {
     q: 'Which launch monitor is cheapest to own over three years?',
-    a: 'On listed November 2026 prices, the Blue Tees Rainmaker at about $658 (unit on sale plus two years of its optional $79 app plan), then Square Golf at $699.99 with no annual fee and the Garmin R10 at about $800 with Garmin Golf. The Rapsodo MLM2PRO is the cheapest unit but reaches about $1,000 once Premium is paid for three years.',
+    a: 'On listed December 2026 prices, the Blue Tees Rainmaker at about $658 (unit on sale plus two years of its optional $79 app plan), then Square Golf at $699.99 with no annual fee and the Garmin R10 at about $800 with Garmin Golf. The Rapsodo MLM2PRO is $549.99 on sale but reaches about $1,150 once Premium is paid for three years, more than either FlightScope Mevo.',
   },
   {
     q: 'Do launch monitors require a subscription?',
@@ -91,12 +91,12 @@ const schema = [
       <p class="dek">{description}</p>
       <div class="meta">
         <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
-        <span>Updated <time datetime={updated.toISOString()}>November 30, 2026</time></span>
+        <span>Updated <time datetime={updated.toISOString()}>December 16, 2026</time></span>
         <a href="/how-we-research/">How we research</a>
       </div>
     </header>
     <article class="prose" style="max-width: 980px; margin-top: 28px">
-      <p><strong>Short answer:</strong> the sticker price is misleading. Over three years with each brand's own plan, the cheapest launch monitors here are the <strong>Blue Tees Rainmaker (about $658)</strong>, <strong>Square Golf ($699.99)</strong> and <strong>Garmin R10 (about $800)</strong>. The Rapsodo MLM2PRO starts lowest at $399.99 but passes $1,000 with Premium. Click a column header to sort.</p>
+      <p><strong>Short answer:</strong> the sticker price is misleading. Over three years with each brand's own plan, the cheapest launch monitors here are the <strong>Blue Tees Rainmaker (about $658)</strong>, <strong>Square Golf ($699.99)</strong> and <strong>Garmin R10 (about $800)</strong>. The Rapsodo MLM2PRO is $549.99 on sale but passes $1,100 with Premium. Click a column header to sort.</p>
 
       <div class="table-wrap">
         <table id="lmtable">
@@ -126,11 +126,11 @@ const schema = [
           </tbody>
         </table>
       </div>
-      <p class="note">3-year cost = listed price + 3 × the brand plan shown (Blue Tees: 12 months included, so 2 × $79). Prices seen on maker and retailer pages in November 2026, including temporary sales; check the current price before buying. Third-party sim software, balls and accessories are not included. Desk research, no hands-on testing.</p>
+      <p class="note">3-year cost = listed price + 3 × the brand plan shown (Blue Tees: 12 months included, so 2 × $79). Prices seen on maker and retailer pages in December 2026 (FlightScope in November 2026), including temporary sales; check the current price before buying. Third-party sim software, balls and accessories are not included. Desk research, no hands-on testing.</p>
 
       <h2>What the table tells you</h2>
       <ul>
-        <li><strong>Plans can double the cost of a budget unit.</strong> The MLM2PRO's $399.99 becomes about $1,000 over three years because measured spin sits behind Premium.</li>
+        <li><strong>Plans can double the cost of a budget unit.</strong> The MLM2PRO's $549.99 becomes about $1,150 over three years because measured spin sits behind Premium.</li>
         <li><strong>No-fee units win on total cost.</strong> Square Golf and FlightScope's Mevo models list no recurring fees for their data.</li>
         <li><strong>Placement matters as much as price.</strong> Radar units 6 to 9 ft behind the ball need a deeper room; check yours with our <a href="/golf-simulators/golf-simulator-room-size-calculator/">room size calculator</a> and the <a href="/launch-monitors/launch-monitor-space-chart/">launch monitor space chart</a>.</li>
         <li><strong>See the ranking change.</strong> Our <a href="/launch-monitors/launch-monitor-true-cost-study/">launch monitor true cost study</a> charts checkout rank against three-year rank for the 10 models we could price.</li>

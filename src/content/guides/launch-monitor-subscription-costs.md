@@ -8,7 +8,7 @@ image:
   id: "1591491672853-2210e08a15f5"
   alt: "Smiling golfer sitting in a golf cart next to her bag"
 published: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-16
 takeaways:
   - "Yearly fees seen in November 2026: <strong>$0</strong> for FlightScope Mevo+ data, about <strong>$100</strong> for Garmin Golf (third-party figure), <strong>$199.99</strong> for Rapsodo Premium, <strong>$99.99–$599.99</strong> for SkyTrak, <strong>$199–$599</strong> for Bushnell Launch Pro."
   - "Without a plan you usually lose <strong>course play</strong> and often <strong>spin or club data</strong>: Rapsodo locks measured spin and club path, Bushnell locks club data."
@@ -18,7 +18,7 @@ faqs:
   - q: "Do you need a subscription for a launch monitor?"
     a: "Not always, but most brands lock something behind one. FlightScope says Mevo+ data and updates are free with no subscription. Rapsodo needs Premium for measured spin and club path on the MLM2PRO, Bushnell needs Silver for club data on the Launch Pro, and Garmin needs a Garmin Golf membership for Home Tee Hero course play."
   - q: "How much is the Rapsodo MLM2PRO subscription?"
-    a: "Rapsodo lists Premium at $199.99 for one year, $329.99 for two years or $599.99 for lifetime access, with no monthly option and a 45-day free trial (seen November 2026). Older articles quote $119.99 a year; Rapsodo's own page now shows the higher price, so budget for that."
+    a: "Rapsodo lists Premium at $199.99 for one year, $329.99 for two years or $599.99 for lifetime access, with no monthly option and a 45-day free trial (seen December 2026). Older articles quote $119.99 a year; Rapsodo's own page now shows the higher price, so budget for that."
   - q: "Does the Garmin R10 require a subscription?"
     a: "Garmin requires a Garmin Golf membership for Home Tee Hero course play, multiplayer and weekly tournaments with the R10. MyGolfSpy reports the membership at $99.99 a year; Garmin shows the price in the app rather than on a web page, and the plan auto-renews through the App Store or Google Play. Check the app for what the free tier includes."
   - q: "Which launch monitor has no subscription?"
@@ -131,7 +131,7 @@ Garmin's membership, the Foresight+ year bundled with the GC3, and most app-stor
 
 Add the unit price to **three years of the plan you'd actually use**. On that basis, the cheapest setups here land around **$900 to $1,100** over three years and the dearest pass **$5,000**. Here is the worked math. For units listed below $1,000, our [launch monitors under $1,000 comparison](/launch-monitors/launch-monitor-under-1000/) runs the same 3-year math for seven models.
 
-Assumptions: listed unit prices seen in November 2026 (several are sale prices), three full years of the plan, no tax, no balls, no third-party software unless stated. Trials of 30 to 45 days are ignored. SkyTrak prices assume its membership plans apply to the ST MAX; confirm with SkyTrak. For the software side (GSPro, E6 Connect, Awesome Golf, TGC 2019), see the [golf simulator software cost table](/golf-simulators/golf-simulator-software-cost-table/).
+Assumptions: listed unit prices re-checked in December 2026 (Mevo+ seen in November 2026; several are sale prices), three full years of the plan, no tax, no balls, no third-party software unless stated. Trials of 30 to 45 days are ignored. SkyTrak prices assume its membership plans apply to the ST MAX; confirm with SkyTrak. For the software side (GSPro, E6 Connect, Awesome Golf, TGC 2019), see the [golf simulator software cost table](/golf-simulators/golf-simulator-software-cost-table/).
 
 | Setup | Unit price | 3 years of plan | 3-year total |
 |---|---|---|---|
@@ -197,7 +197,7 @@ Pick by **how long you'll keep the unit and what you'll play**. If you mainly hi
 
 ## The verdict
 
-For the lowest long-term cost, **pick a unit whose core data is free**, like the Mevo+, and add software later. For the lowest entry price, the MLM2PRO with a multi-year Premium plan lands near **$1,080 over three years** at its December 2026 sale price ($549.99; it was $399.99 during Rapsodo's November sale). Before you choose, confirm the unit fits your room with our [space requirements table](/launch-monitors/launch-monitor-space-requirements/) or the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/), and the right technology in our [radar vs photometric guide](/launch-monitors/radar-vs-photometric-launch-monitor/). Our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/) ranks six units with these plan costs built in. These are desk-research figures from brand pages; [how we research](/how-we-research/) explains the method.
+For the lowest long-term cost, **pick a unit whose core data is free**, like the Mevo+, and add software later. For a low entry price with measured spin, the MLM2PRO with a multi-year Premium plan lands near **$1,080 over three years** at its December 2026 sale price ($549.99, regular $699.99). Before you choose, confirm the unit fits your room with our [space requirements table](/launch-monitors/launch-monitor-space-requirements/) or the [room size calculator](/golf-simulators/golf-simulator-room-size-calculator/), and the right technology in our [radar vs photometric guide](/launch-monitors/radar-vs-photometric-launch-monitor/). Our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/) ranks six units with these plan costs built in. These are desk-research figures from brand pages; [how we research](/how-we-research/) explains the method.
 
 :::next[Your next step]
 Make sure your shortlisted unit fits your room before you price its plan.

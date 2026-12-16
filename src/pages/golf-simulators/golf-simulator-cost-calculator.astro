@@ -27,9 +27,9 @@ const RELATED = ['golf-simulator-cost', 'golf-simulator-package-vs-diy', 'launch
 const live = await liveGuides();
 const related = RELATED.map((s) => live.find((g) => g.id === s)).filter(Boolean) as typeof live;
 
-// Prices seen November 2026; sources listed below and in the golf simulator cost guide.
+// Prices seen November 2026 (MLM2PRO, SIGPRO 3D mat and Awesome Golf re-checked 2026-12-16); sources listed below and in the golf simulator cost guide.
 const LM = [
-  { v: 'mlm', label: 'Rapsodo MLM2PRO, $399.99 (sale)', price: 399.99, yearly: 199.99, plan: 'Premium $199.99/yr' },
+  { v: 'mlm', label: 'Rapsodo MLM2PRO, $549.99 (sale)', price: 549.99, yearly: 199.99, plan: 'Premium $199.99/yr' },
   { v: 'r10', label: 'Garmin Approach R10, $499.99 (retailer)', price: 499.99, yearly: 99.99, plan: 'Garmin Golf ~$99.99/yr' },
   { v: 'mevo', label: 'FlightScope Mevo+, $1,099 (sale)', price: 1099, yearly: 0, plan: 'no data plan' },
   { v: 'sky', label: 'SkyTrak ST MAX, $1,695 (retailer sale)', price: 1695, yearly: 99.99, plan: 'Essential $99.99/yr' },
@@ -52,7 +52,7 @@ const PROJ = [
   { v: '6104', label: 'Epson L795SE, 7,000 lm, $6,104 (retailer)', price: 6104 },
 ];
 const MAT = [
-  { v: '397', label: 'SIGPRO 3D mat, 5 × 5 ft, $396.99', price: 396.99 },
+  { v: '397', label: 'SIGPRO 3D mat, 5 × 5 ft, $529.99', price: 529.99 },
   { v: '1399', label: 'Fiberbuilt Player Preferred, 4 × 8 ft, $1,399', price: 1399 },
 ];
 const PC = [
@@ -72,11 +72,11 @@ const DATA = { LM, SCREEN, PROJ, MAT, PC, SOFT };
 const faqs = [
   {
     q: 'How much does a home golf simulator cost in 2026?',
-    a: 'From about $1,350 for a radar launch monitor, a 5 × 5 ft mat and a small net using your own tablet, to about $5,000 for a garage build with an enclosure and short-throw projector, and $11,000 or more for a dedicated room with a camera unit, a Pro enclosure and a gaming PC. Yearly software adds $0 to $850.',
+    a: 'From about $1,630 for a radar launch monitor, a 5 × 5 ft mat and a small net using your own tablet, to about $5,000 for a garage build with an enclosure and short-throw projector, and $11,000 or more for a dedicated room with a camera unit, a Pro enclosure and a gaming PC. Yearly software adds $0 to $850.',
   },
   {
     q: 'What is the most expensive part of a golf simulator?',
-    a: 'Usually the launch monitor: listed prices run from $399.99 for a Rapsodo MLM2PRO on sale to $4,999.99 for a Garmin Approach R50, before subscriptions. In premium builds a 7,000-lumen projector at about $6,100 or a 15.5 ft enclosure at about $5,100 can cost as much as the monitor.',
+    a: 'Usually the launch monitor: listed prices run from $499.99 for a Garmin Approach R10 to $4,999.99 for a Garmin Approach R50, before subscriptions. In premium builds a 7,000-lumen projector at about $6,100 or a 15.5 ft enclosure at about $5,100 can cost as much as the monitor.',
   },
   {
     q: 'Do golf simulators have monthly fees?',
@@ -116,7 +116,7 @@ const schema = [
       </div>
     </header>
     <article class="prose" style="max-width: 820px; margin-top: 28px">
-      <p><strong>Short answer:</strong> a home golf simulator costs about <strong>$1,350</strong> for a starter net setup, about <strong>$5,000</strong> for a garage build with a projector and around <strong>$11,000 to $11,500</strong> for a dedicated room, plus $0 to $850 a year in software. Build your own combination below; every price is one we saw listed in November 2026.</p>
+      <p><strong>Short answer:</strong> a home golf simulator costs about <strong>$1,630</strong> for a starter net setup, about <strong>$5,000</strong> for a garage build with a projector and around <strong>$11,000 to $11,500</strong> for a dedicated room, plus $0 to $850 a year in software. Build your own combination below; every price is one we saw listed in November 2026, with key prices re-checked December 16, 2026.</p>
 
       <form class="calc" id="calc" onsubmit="return false" aria-label="Golf simulator cost calculator">
         <fieldset>

@@ -151,6 +151,8 @@ Desk research only, no hands-on testing. We drew on 39 manufacturer, retailer, m
 
 **About $1,346 for a starter net setup, $4,925 for a projected garage bay, $11,004 for a dedicated room with a PC, and $21,258 for a premium 4K room**, using listed prices seen in November 2026. The launch monitor is only part of it: in the two middle builds it's 10% and 23% of the hardware bill.
 
+**Price check, December 16, 2026:** several Black Friday prices used in these builds have ended. The Rapsodo MLM2PRO is now $549.99 (was $399.99), the SIGPRO 3D mat $529.99 (was $396.99), the SIGPRO Softy mat $999.99 (was $749.99), and 1/2 in EVA tiles about $560 for 180 sq ft (was $415.92). At today's prices the starter build costs about $283 more, the garage build about $444 more (with Awesome Golf at its $349.99 regular lifetime price) and the dedicated room about $250 more; the projectors, enclosures and premium room parts were unchanged. Our [cost calculator](/golf-simulators/golf-simulator-cost-calculator/) uses the December launch monitor and mat prices.
+
 | Tier | What you get | Upfront (our build) | Yearly software | 3-year total |
 |---|---|---|---|---|
 | Starter, about $1,000–$1,500 | Radar unit, 5 x 5 ft mat, 5 ft net, your tablet | **$1,345.98** | $199.99 (Rapsodo Premium) | **$1,875.96** |

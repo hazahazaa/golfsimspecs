@@ -1,22 +1,22 @@
 ---
 title: "Best Launch Monitor Under $1,000: 7 Compared (2026)"
 h1: "Launch Monitors Under $1,000 Compared: Price, Space, Spin, Fees and Sim Software for Every Model"
-description: "Seven launch monitors listed under $1,000 in Nov 2026, from $399.99. Compared on tech, room depth, ball rules, yearly fees and GSPro or E6 support."
+description: "Seven launch monitors listed under $1,000 in Dec 2026, from $399.99. Compared on tech, room depth, ball rules, yearly fees and GSPro or E6 support."
 hub: launch-monitors
 kind: buying-guide
 image:
   id: "1779195405106-49b3df30ba99"
   alt: "Golfer swinging on a green course under a cloudy sky"
 published: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-16
 takeaways:
-  - "Seven units listed under $1,000 in November 2026: <strong>$399.99</strong> MLM2PRO (sale) and SC300i, <strong>$449.99</strong> SC4 Pro, <strong>$499.99</strong> Garmin R10 and Blue Tees Rainmaker, <strong>$699.99</strong> Square Golf, <strong>$899.99</strong> MLM2XPRO. Prices change."
+  - "Seven units listed under $1,000 in December 2026: <strong>$399.99</strong> SC300i, <strong>$499.99</strong> SC4 Pro (sale), Garmin R10 and Blue Tees Rainmaker, <strong>$549.99</strong> MLM2PRO (sale), <strong>$699.99</strong> Square Golf, <strong>$899.99</strong> MLM2XPRO. Prices change."
   - "Six of the seven are <strong>radar boxes behind the ball</strong> (5 to 8.5 ft back). Square Golf is the only camera unit, sitting about <strong>16.5 in beside</strong> the ball."
   - "Lowest 3-year cost with the brand's own plan: <strong>$657.99</strong> Rainmaker, <strong>$699.99</strong> Square Golf, <strong>$799.96</strong> R10. Add <strong>$750</strong> for three years of GSPro."
   - "Only the R10, MLM2PRO, Rainmaker and Square Golf appear on GSPro's supported list. The SC300i has no simulator support at all."
 faqs:
   - q: "What is the best launch monitor under $1,000?"
-    a: "It depends on your room. For a short indoor bay, Square Golf at $699.99 sits beside the ball and charges no annual fee. For range and garage use, the Garmin R10 and Blue Tees Rainmaker at $499.99 are the value radar picks, and both are on GSPro's supported list. The MLM2PRO is cheapest at $399.99 on sale but needs Premium and RPT balls for spin."
+    a: "It depends on your room. For a short indoor bay, Square Golf at $699.99 sits beside the ball and charges no annual fee. For range and garage use, the Garmin R10 and Blue Tees Rainmaker at $499.99 are the value radar picks, and both are on GSPro's supported list. The MLM2PRO is $549.99 on sale but needs Premium and RPT balls for spin."
   - q: "Are cheap launch monitors accurate enough for a simulator?"
     a: "They can be useful, with limits. Most budget units are radar, which sees only a few feet of flight indoors and models the rest. Spin is the weak spot: the MLM2PRO and MLM2XPRO need RPT balls for spin, and Blue Tees recommends RCT balls for steadier indoor spin. Treat carry as a good estimate and focus on consistency between sessions."
   - q: "Do budget launch monitors need a subscription?"
@@ -28,7 +28,7 @@ faqs:
   - q: "How much room do I need for a budget launch monitor?"
     a: "For a radar unit behind the ball, add the unit's setback, the ball flight to the screen and about 1 ft behind the screen. That gives about 15 to 17 ft for the Garmin R10, 15.5 to 17.5 ft for the MLM2PRO and 16 ft for the Rainmaker. Square Golf sits beside the ball, so a tight bay can be about 15 ft."
 sources:
-  - title: "Rapsodo: All products (MLM2PRO and MLM2XPRO listed prices, Cyber Event 11/19–11/30)"
+  - title: "Rapsodo: All products (MLM2PRO and MLM2XPRO listed prices)"
     url: "https://rapsodo.com/collections/all"
   - title: "Rapsodo MLM2PRO page (15 metrics, RPT balls for spin)"
     url: "https://rapsodo.com/pages/golf-mlm2pro"
@@ -83,7 +83,7 @@ related:
 ---
 
 :::lead
-A launch monitor under $1,000 can run a home simulator, but the price tag hides four trade-offs: where the unit sits, how it gets spin, what the app charges each year, and which simulator software it talks to. We compared every model we found listed under $1,000 in November 2026 on all four, then ran the 3-year cost.
+A launch monitor under $1,000 can run a home simulator, but the price tag hides four trade-offs: where the unit sits, how it gets spin, what the app charges each year, and which simulator software it talks to. We compared every model we found listed under $1,000 on all four, re-checked prices in December 2026, then ran the 3-year cost.
 :::
 
 ::::picks
@@ -101,13 +101,13 @@ A launch monitor under $1,000 can run a home simulator, but the price tag hides 
 ::::
 
 :::stats
-- **7** launch monitors listed under $1,000 that we found in November 2026
-- **$399.99** lowest price: Rapsodo MLM2PRO on sale (regular $699.99)
+- **7** launch monitors listed under $1,000 that we found in December 2026
+- **$399.99** lowest price: Voice Caddie SC300i, a practice radar with no sim support
 - **15–17.5 ft** room depth the budget radar units need, by our math
 - **$250/yr** GSPro, on top of any brand plan
 :::
 
-All prices are listed prices seen in November 2026, many of them holiday sales; prices change. This is desk research from maker, retailer and media pages, not a hands-on test, and accuracy claims below are the manufacturers' own.
+All prices are listed prices re-checked in December 2026 (FlightScope's seen in November 2026), several of them sales; prices change. This is desk research from maker, retailer and media pages, not a hands-on test, and accuracy claims below are the manufacturers' own.
 
 :::tip[How we researched this]
 We checked 24 sources (listed below): maker product pages, manuals and comparison pages, retailer listings and guides, GSPro's supported-device list and two MyGolfSpy articles. We counted a unit as "under $1,000" only if a page we read listed it below $1,000. Nothing here is a score or a test result. Our method is on [how we research](/how-we-research/).
@@ -115,21 +115,21 @@ We checked 24 sources (listed below): maker product pages, manuals and compariso
 
 ## Which launch monitors cost under $1,000 in 2026?
 
-**Seven models listed below $1,000 when we checked in November 2026: six radar units and one camera unit.** Prices ran from $399.99 to $899.99. Two FlightScope models sat just over the line on sale, so they're in the table for comparison.
+**Seven models listed below $1,000 when we checked in December 2026: six radar units and one camera unit.** Prices ran from $399.99 to $899.99. Two FlightScope models sat just over the line on sale, so they're in the table for comparison.
 
-| Model | Technology | Listed price (Nov 2026) | Regular / MSRP | Where it sits | Spin needs | Yearly plan |
+| Model | Technology | Listed price (Dec 2026) | Regular / MSRP | Where it sits | Spin needs | Yearly plan |
 |---|---|---|---|---|---|---|
 | Voice Caddie SC300i | Doppler radar | $399.99 MSRP | — | Not stated | Spin rate in app only | Not stated |
-| Rapsodo MLM2PRO | Radar + 2 cameras | $399.99 sale | $699.99 | 6.5–8.5 ft behind | RPT ball + Premium | $199.99 Premium |
-| Swing Caddie SC4 Pro | 3-Doppler radar | $449.99 sale | $599.99 MSRP | Behind (distance not on maker's page) | Spin rate measured; axis and side spin "in app" | Home Golf app: 1-yr free trial promo, price not listed |
+| Swing Caddie SC4 Pro | 3-Doppler radar | $499.99 sale | $599.99 MSRP | Behind (distance not on maker's page) | Spin rate measured; axis and side spin "in app" | Home Golf app: 1-yr free trial promo, price not listed |
 | Garmin Approach R10 | Radar | $499.99 (Academy) | $599.99 at 2021 launch | 6–8 ft behind | No ball rule; RCT supported | About $99.99 (MyGolfSpy) |
 | Blue Tees Rainmaker | Radar | $499.99 sale | $599.99 | 5 ft behind | Standard balls; RCT recommended indoors | 12 months included, then $79, optional |
+| Rapsodo MLM2PRO | Radar + 2 cameras | $549.99 sale | $699.99 | 6.5–8.5 ft behind | RPT ball + Premium | $199.99 Premium |
 | Square Golf | Camera | $699.99 (retailers) | — | 16.53 in beside | Dotted balls improve spin | No annual fee (retailer) |
 | Rapsodo MLM2XPRO | Radar + 2 cameras | $899.99 | — | Behind (distance not confirmed) | RPT balls (12 included) | $199.99 Core (MyGolfSpy) |
-| FlightScope Mevo+ | Radar + imaging | $1,099 sale | $2,299 | 7–9 ft behind | Dots or RCT indoors | None for data |
-| FlightScope Mevo Gen2 | Radar + imaging | $1,149 sale | $1,299 | 7–9 ft behind | Stickers or RCT indoors | None |
+| FlightScope Mevo+ | Radar + imaging | $1,099 sale (Nov) | $2,299 | 7–9 ft behind | Dots or RCT indoors | None for data |
+| FlightScope Mevo Gen2 | Radar + imaging | $1,149 sale (Nov) | $1,299 | 7–9 ft behind | Stickers or RCT indoors | None |
 
-The MLM2PRO price is tied to a Rapsodo sale that the page says runs November 19 to 30, so it may be back at $699.99 when you read this. Voice Caddie (the brand) sells the Swing Caddie line; the SC300i is on its compare page with no simulator support, so treat it as a practice radar, not a sim unit. We left out units above $1,000 such as the Square Golf Omni.
+The MLM2PRO's $549.99 and the SC4 Pro's $499.99 are sale prices, so they may be back at $699.99 and $599.99 when you read this; FlightScope prices are from November 2026. Voice Caddie (the brand) sells the Swing Caddie line; the SC300i is on its compare page with no simulator support, so treat it as a practice radar, not a sim unit. We left out units above $1,000 such as the Square Golf Omni.
 
 ## Which budget launch monitors work with simulator software?
 
@@ -196,17 +196,17 @@ The "30 times" figure is Garmin's own claim. Factor ball cost into your budget i
 
 **Voice Caddie SC300i ($399.99 MSRP).** A practice radar for the range, not a simulator. Voice Caddie lists spin rate in its app only and no 3D simulator or E6 support. Buy it to track carry and speed outdoors; skip it if you want to play courses on a screen.
 
-**Rapsodo MLM2PRO ($399.99 on sale, $699.99 regular).** The cheapest box with a camera on board: Rapsodo pairs radar with two cameras and lists 15 metrics with Premium. The catch is that spin needs both the $199.99-a-year plan and RPT balls, and the unit sits 6.5 to 8.5 ft behind you.
-
-**Swing Caddie SC4 Pro ($449.99 on sale, $599.99 MSRP).** Three Doppler radars, with spin rate measured and spin axis and side spin shown in the app, per Voice Caddie. It's E6-compatible (not on Android) but not on GSPro's list, and the Home Golf app price after the free-trial promo wasn't on the page we read.
+**Swing Caddie SC4 Pro ($499.99 on sale, $599.99 MSRP).** Three Doppler radars, with spin rate measured and spin axis and side spin shown in the app, per Voice Caddie. It's E6-compatible (not on Android) but not on GSPro's list, and the Home Golf app price after the free-trial promo wasn't on the page we read.
 
 **Garmin Approach R10 ($499.99 at Academy, $599.99 at 2021 launch).** The broadest software support in the group: GSPro, Awesome Golf and Garmin's own Home Tee Hero, with E6 naming Garmin too. It needs no special ball, and Garmin says RCT balls improve spin. Garmin Golf runs about $99.99 a year for course play, per MyGolfSpy. Weighing it against a camera unit beside the ball? See [SkyTrak+ vs Garmin R10](/launch-monitors/skytrak-plus-vs-garmin-r10/).
 
 **Blue Tees Rainmaker ($499.99 on sale, $599.99 regular).** The shortest setback of the radar units at 5 ft, and the lowest ongoing fee: 12 months of the app included, then $79 a year that Blue Tees calls optional. It connects to GSPro through the LAUNCH app and to E6 over Bluetooth on Windows. Blue Tees describes its radar as both Doppler and phased array on the same page.
 
+**Rapsodo MLM2PRO ($549.99 on sale, $699.99 regular).** The cheapest box with a camera on board: Rapsodo pairs radar with two cameras and lists 15 metrics with Premium. The catch is that spin needs both the $199.99-a-year plan and RPT balls, and the unit sits 6.5 to 8.5 ft behind you.
+
 **Square Golf ($699.99 at retailers).** The only camera unit under $1,000, sitting 16.53 in beside the ball per Shop Indoor Golf. No annual fee, 1,000 course tokens included and a GSPro listing. The catch: a retailer lists it as indoor only, and you'll want dotted balls for spin and shaft stickers for club data.
 
-**Rapsodo MLM2XPRO ($899.99).** The newer Rapsodo, with radar and dual 240 fps cameras per MyGolfSpy, simulated putting and a first PC app. MyGolfSpy reports 11 metrics with no plan, all 15 with Core at $199.99 a year, and 4K courses on Studios at $399.99. It costs $500 more than the MLM2PRO on sale, so buy it for the new software, not for new hardware data.
+**Rapsodo MLM2XPRO ($899.99).** The newer Rapsodo, with radar and dual 240 fps cameras per MyGolfSpy, simulated putting and a first PC app. MyGolfSpy reports 11 metrics with no plan, all 15 with Core at $199.99 a year, and 4K courses on Studios at $399.99. It costs $350 more than the MLM2PRO on sale, so buy it for the new software, not for new hardware data.
 
 ## What does a budget launch monitor cost over three years?
 
@@ -217,16 +217,16 @@ The "30 times" figure is Garmin's own claim. Factor ball cost into your budget i
 | Blue Tees Rainmaker + LAUNCH app | $499.99 | $499.99 (12 months included) | $499.99 + 2 × $79 = **$657.99** | $1,407.99 |
 | Square Golf | $699.99 | $699.99 | **$699.99** | $1,449.99 |
 | Garmin R10 + Garmin Golf | $499.99 | $599.98 | $499.99 + 3 × $99.99 = **$799.96** | $1,549.96 |
-| MLM2PRO + Premium (2-yr + 1-yr) | $399.99 | $599.98 | $399.99 + $529.98 = **$929.97** | $1,679.97 |
-| Swing Caddie SC4 Pro | $449.99 | $449.99 (trial promo) | Plan price not listed | GSPro not listed |
+| MLM2PRO + Premium (2-yr + 1-yr) | $549.99 | $749.98 | $549.99 + $529.98 = **$1,079.97** | $1,829.97 |
+| Swing Caddie SC4 Pro | $499.99 | $499.99 (trial promo) | Plan price not listed | GSPro not listed |
 | MLM2XPRO + Core | $899.99 | $1,099.98 | $899.99 + 3 × $199.99 = **$1,499.96** | Not confirmed |
 | FlightScope Mevo+ | $1,099 | $1,099 | **$1,099** | $1,849 |
 | FlightScope Mevo Gen2 | $1,149 | $1,149 | **$1,149** | $1,899 |
 
-The cheapest 3-year totals don't belong to the cheapest box. At sale prices, the MLM2PRO's plan makes it $272 dearer than the Rainmaker over three years. The Rainmaker's $79 app fee is optional per Blue Tees, and Square Golf charges one token per hole with 1,000 included, about 55 rounds, per Rain or Shine. Garmin Golf's price comes from MyGolfSpy, and the MLM2XPRO plan price is MyGolfSpy's figure, not Rapsodo's. For every plan, see [launch monitor subscription costs](/launch-monitors/launch-monitor-subscription-costs/), and for the two best sellers head to head, [Garmin R10 vs Rapsodo MLM2PRO](/launch-monitors/garmin-r10-vs-rapsodo-mlm2pro/).
+The cheapest 3-year totals don't belong to the cheapest boxes. At sale prices, the MLM2PRO's plan makes it $422 dearer than the Rainmaker over three years. The Rainmaker's $79 app fee is optional per Blue Tees, and Square Golf charges one token per hole with 1,000 included, about 55 rounds, per Rain or Shine. Garmin Golf's price comes from MyGolfSpy, and the MLM2XPRO plan price is MyGolfSpy's figure, not Rapsodo's. For every plan, see [launch monitor subscription costs](/launch-monitors/launch-monitor-subscription-costs/), and for the two best sellers head to head, [Garmin R10 vs Rapsodo MLM2PRO](/launch-monitors/garmin-r10-vs-rapsodo-mlm2pro/).
 
 :::tip[Check the sale end date]
-November sale prices in our table ran from $100 (Rainmaker) to $1,200 (Mevo+) below the regular price. If a sale is about to end, compare the regular prices too: at $699.99, the MLM2PRO's 3-year total becomes $1,229.97 and drops behind five rivals in the table.
+Sale prices in our table ran from $100 (Rainmaker, SC4 Pro) to $1,200 (Mevo+) below the regular price. If a sale is about to end, compare the regular prices too: at $699.99, the MLM2PRO's 3-year total becomes $1,229.97 and drops behind five rivals in the table.
 :::
 
 ## Which budget launch monitor fits your setup? Three worked scenarios
@@ -237,11 +237,11 @@ November sale prices in our table ran from $100 (Rainmaker) to $1,200 (Mevo+) be
 
 **Scenario 2: basement, 15 ft 6 in (4.72 m) deep, indoor only.** The R10 at its 6 ft minimum needs 15 ft, which fits with 6 in to spare, the MLM2PRO at its 6.5 ft minimum needs exactly 15.5 ft with no margin, and the Rainmaker's 16 ft does not fit. Square Golf needs about 15 ft and sits beside the ball, so nothing is behind you. Verdict: Square Golf at $699.99, with no annual fee. Check the ceiling: take slow swings with your driver where the tee will go.
 
-**Scenario 3: lowest possible cash today, tablet only, no PC.** The MLM2PRO at $399.99 on sale is the cheapest box, but spin needs Premium and RPT balls, so year one is $599.98. The SC4 Pro at $449.99 shows spin rate without a ball rule on its page and connects to E6, but its app price after the trial isn't listed. Verdict: MLM2PRO if you buy before the sale ends and accept the plan; otherwise the R10 or Rainmaker at $499.99 are the safer budgets.
+**Scenario 3: lowest possible cash today, tablet only, no PC.** The SC4 Pro, R10 and Rainmaker all list at $499.99. The SC4 Pro shows spin rate without a ball rule on its page and connects to E6, but its app price after the trial isn't listed. The MLM2PRO at $549.99 on sale costs $50 more, and spin needs Premium and RPT balls, so year one is $749.98. Verdict: the R10 or Rainmaker at $499.99 are the safer budgets, and the Rainmaker's first year of app access is included.
 
 ::::proscons
 :::pros[What we like about the radar picks (R10, Rainmaker, MLM2PRO, SC4 Pro)]
-- Lowest listed prices, from **$399.99**
+- Lowest sim-ready listed prices, from **$499.99**
 - Work at the range as well as at home
 - Mat and screen can stay centered for both hands
 :::
@@ -275,7 +275,7 @@ November sale prices in our table ran from $100 (Rainmaker) to $1,200 (Mevo+) be
 - **Planning on GSPro with the wrong unit.** The SC4 Pro and SC300i aren't on GSPro's list; finding out after the return window means living with the brand app.
 - **Forgetting the PC.** GSPro is Windows-only and asks for at least an RTX 3060; if you don't own one, that costs more than any unit here.
 - **Ignoring the plan.** The MLM2XPRO with Core costs $1,499.96 over three years, more than a Mevo+ with no plan at $1,099.
-- **Buying after the sale ends.** The MLM2PRO's $300 discount is what makes it the cheapest box.
+- **Buying after the sale ends.** The MLM2PRO's $150 discount and the SC4 Pro's $100 discount are temporary; at regular prices the MLM2PRO's 3-year total is $1,229.97.
 
 :::warn[Don't buy a radar unit for a 14 ft room]
 Even the shortest radar setup here, the R10 at its 6 ft minimum, needs about 15 ft (4.57 m) once you add 8 ft of ball flight and 1 ft behind the screen. If you're under that, only a unit beside the ball works. Measure first, and check our [radar vs photometric guide](/launch-monitors/radar-vs-photometric-launch-monitor/) before you choose a type.
@@ -300,7 +300,7 @@ Even the shortest radar setup here, the R10 at its 6 ft minimum, needs about 15 
 
 ## The verdict
 
-If your bay is **indoor and about 15 to 17 ft deep**, Square Golf is the one sub-$1,000 unit that sits beside the ball, and it skips the annual fee. If you want **one unit for the range and a deep garage**, the Garmin R10 or Blue Tees Rainmaker at $499.99 are the value picks, both GSPro-ready; the Rainmaker is cheapest over three years at $657.99. The MLM2PRO is the cheapest box only while the sale lasts, and its plan and RPT balls close the gap. If you can stretch to **$1,099**, the Mevo+ drops the subscription but wants about 23 ft. For the rest of the bay, see our [golf simulator cost guide](/golf-simulators/golf-simulator-cost/).
+If your bay is **indoor and about 15 to 17 ft deep**, Square Golf is the one sub-$1,000 unit that sits beside the ball, and it skips the annual fee. If you want **one unit for the range and a deep garage**, the Garmin R10 or Blue Tees Rainmaker at $499.99 are the value picks, both GSPro-ready; the Rainmaker is cheapest over three years at $657.99. The MLM2PRO, at $549.99 on sale, costs $1,079.97 over three years once Premium is added, and it needs RPT balls for spin. If you can stretch to **$1,099**, the Mevo+ drops the subscription but wants about 23 ft. For the rest of the bay, see our [golf simulator cost guide](/golf-simulators/golf-simulator-cost/).
 
 :::next[Your next step]
 Check that the unit you're leaning toward fits your room before you check out.

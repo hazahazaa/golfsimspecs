@@ -18,11 +18,11 @@ faqs:
   - q: "What is the best golf simulator package?"
     a: "On our spec-based method, PlayBetter's SkyTrak ST MAX SimStudio Complete at $3,995 is the most complete package under $4,000: launch monitor, enclosure, screen, 5x5 mat, side barriers and an Optoma ZW351ST projector. If you want GSPro, the Garmin R10 SIG10 from Shop Indoor Golf is cheaper at $3,089.99, but you add the projector yourself."
   - q: "What do golf simulator packages usually leave out?"
-    a: "Most often the projector, side netting, the PC and a year-two software plan. Shop Indoor Golf's SIG10 packages for the R10 and Mevo+ ship without a projector by default and list side barrier netting as an option at $399.99. Rain or Shine's R50 SwingBay includes a projector and side nets but not a PC, which starts at $2,999 there."
+    a: "Most often the projector, side netting, the PC and a year-two software plan. Shop Indoor Golf's SIG10 packages for the R10 and Mevo+ ship without a projector by default and list side barrier netting as an option at $359.99 (list $399.99). Rain or Shine's R50 SwingBay includes a projector and side nets but not a PC, which starts at $2,999 there."
   - q: "How much does a complete golf simulator package cost?"
     a: "On listed December 2026 prices, a playable package with a projector costs about $3,700 to $4,500 for an entry setup and about $6,000 to $8,000 for a premium camera package. Over three years, add the launch monitor's plan: from $0 for FlightScope to about $100 a year for Garmin Golf or SkyTrak Essential."
   - q: "Is it cheaper to buy a golf simulator package or build it yourself?"
-    a: "Packages often cost less than buying the same parts separately during sales. Shop Indoor Golf lists $5,592.96 for the Mevo+ SIG10 parts bought separately against $3,999.99 for the package. A fully DIY frame and screen can cost far less, about $616 in Carl's Place's parts list, if you're willing to build it. Our package vs DIY guide has the math."
+    a: "Packages often cost less than buying the same parts separately during sales. Shop Indoor Golf lists $4,618.96 for the Mevo+ SIG10 parts bought separately against $3,999.99 for the package (December 16, 2026). A fully DIY frame and screen can cost far less, about $616 in Carl's Place's parts list, if you're willing to build it. Our package vs DIY guide has the math."
   - q: "How much room do I need for a golf simulator package?"
     a: "The enclosures here are 8 to 10 ft 10 in wide and about 8 ft tall, with room behind them for the hitting area. The SIG10 frame measures 8 ft 4 in high by 10 ft 10 in wide by 5 ft deep. Add the launch monitor's space: radar units sit 6 to 9 ft behind you, so check your room depth before you order."
   - q: "Can you return a golf simulator package?"
@@ -108,9 +108,9 @@ This is desk research from retailer and maker package pages read in December 202
 | Package (retailer) | Best for | Listed price (Dec 2026) | Launch monitor | Projector | Side nets | 3-year cost* |
 |---|---|---|---|---|---|---|
 | SkyTrak ST MAX SimStudio Complete (PlayBetter) | Complete under $4,000 | $3,995 (from $7,495) | SkyTrak ST MAX | Optoma ZW351ST | Side barriers included | $4,294.97 |
-| Garmin R10 SIG10 (Shop Indoor Golf) | Cheapest entry | $3,089.99 | Garmin R10 | Not included (+$500) | +$399.99 | $3,889.96 |
-| FlightScope Mevo+ SIG10 (Shop Indoor Golf) | No subscription | $3,999.99 | Mevo+ | Not included (+$500) | +$399.99 | $4,499.99 |
-| Carl's Mevo Gen2 Package (Carl's Place) | 4K option, DIY frame | $5,995 | Mevo Gen2 | BenQ AK700ST (4K) or AH700ST | Not stated | $5,995 |
+| Garmin R10 SIG10 (Shop Indoor Golf) | Cheapest entry | $3,089.99 | Garmin R10 | Not included (+$500) | +$359.99 | $3,889.96 |
+| FlightScope Mevo+ SIG10 (Shop Indoor Golf) | No subscription | $3,999.99 | Mevo+ | Not included (+$500) | +$359.99 | $4,499.99 |
+| Carl's Mevo Gen2 Package (Carl's Place) | 4K option, DIY frame | From $6,285.85 | Mevo Gen2 | BenQ AK700ST (4K) or AH700ST | Not stated | From $6,285.85 |
 | Garmin R50 SwingBay (Rain or Shine Golf) | Turnkey premium | $7,998.99 | Garmin R50 | Optoma ZW350ST | Included | $8,298.99 |
 
 *3-year cost = package + the cheapest projector add-on where none is included + three years of the brand plan for course play (Garmin Golf $99.99 at Shop Indoor Golf or $100 at Rain or Shine; SkyTrak Essential $99.99; FlightScope $0). Side nets, PC, GSPro renewals and shipping extras are not included.
@@ -153,7 +153,7 @@ We left out packages whose launch monitor is end of life (Bushnell Launch Pro SI
 - SIG10 enclosure: 8 ft 4 in H x 10 ft 10 in W x 5 ft D frame
 - SIGPRO Premium screen, 10 ft 1 in x 7 ft 7 in viewable
 - Fairway Series 5 x 5 ft mat
-- Not included: projector, side barrier netting ($399.99 list), PC
+- Not included: projector, side barrier netting ($359.99, list $399.99), PC
 :::
 
 **Buy if** you have the room depth for a radar unit (about 15 to 17 ft) and want GSPro on a budget. **Skip if** your room is shallow; a radar unit behind you is the problem. The page shows $3,089.99 next to $3,599.99 without labels, and SIG8 or SIG12 sizes change the price. Compare it with a full DIY build in our [package vs DIY guide](/golf-simulators/golf-simulator-package-vs-diy/).
@@ -167,16 +167,16 @@ We left out packages whose launch monitor is end of life (Bushnell Launch Pro SI
 - SIG10 enclosure and SIGPRO Premium screen
 - Fairway Series 5 x 5 ft mat
 - FS Golf app, FS PC software and a 12-course E6 Connect pack (retailer)
-- Not included: projector, side nets ($399.99 list), PC
+- Not included: projector, side nets ($359.99, list $399.99), PC
 :::
 
-**Buy if** you have a deep garage or basement and want zero yearly fees. **Skip if** your room is under about 18 ft deep: FlightScope's own figures add up to about 23 ft at full spec. Shop Indoor Golf lists $5,592.96 for the same parts bought separately, a 28% saving it advertises.
+**Buy if** you have a deep garage or basement and want zero yearly fees. **Skip if** your room is under about 18 ft deep: FlightScope's own figures add up to about 23 ft at full spec. Shop Indoor Golf lists $4,618.96 for the same parts bought separately, a saving of about 13% ($619) at December 16 prices.
 
 ::photo{id="1690288505632-bb7f38d663d4" alt="Golf ball sitting next to the head of a golf club on grass"}
 
 ## Best with a 4K projector: Carl's Mevo Gen2 Package
 
-**Carl's Place lists this package at $5,995 with a choice of the 4K BenQ AK700ST or the 1080p AH700ST, plus a ceiling mount.** The Mevo Gen2 has no recurring fees per FlightScope, so the 3-year cost stays at $5,995.
+**Carl's Place lists this package from $6,285.85 (regular $6,616.70, December 16, 2026) with a choice of the 4K BenQ AK700ST or the 1080p AH700ST, plus a ceiling mount.** The Mevo Gen2 has no recurring fees per FlightScope, so the 3-year cost stays at the package price, from $6,285.85.
 
 :::checklist[What's in the box]{tone="screen"}
 - FlightScope Mevo Gen2 launch monitor
@@ -212,7 +212,7 @@ We left out packages whose launch monitor is end of life (Bushnell Launch Pro SI
 | Missing piece | Price seen (Dec 2026) | Where |
 |---|---|---|
 | Projector (entry short throw) | From about $500 | Shop Indoor Golf SIG add-on |
-| Side barrier netting | $399.99 list | Shop Indoor Golf |
+| Side barrier netting | $359.99 (list $399.99) | Shop Indoor Golf |
 | Gaming PC | From $2,999 | Rain or Shine |
 | Garmin Golf membership | $99.99/yr ($9.99/mo) | Shop Indoor Golf |
 | SkyTrak Essential | $99.99/yr | SkyTrak |
@@ -246,13 +246,13 @@ Depth figures are our estimates from each maker's placement distances plus ball 
 | R10 SIG10 | $3,089.99 | Projector $500 | 3 × $99.99 | **$3,889.96** |
 | ST MAX SimStudio Complete | $3,995 | — | 3 × $99.99 | **$4,294.97** |
 | Mevo+ SIG10 | $3,999.99 | Projector $500 | $0 | **$4,499.99** |
-| Carl's Mevo Gen2 | $5,995 | — | $0 | **$5,995** |
+| Carl's Mevo Gen2 | From $6,285.85 | — | $0 | **From $6,285.85** |
 | R50 SwingBay | $7,998.99 | — | 3 × $100 | **$8,298.99** |
 
 Garmin Golf is optional if you use GSPro instead; GSPro is $250 a year, first year included with the SwingBay. Price the rest of your build in the [golf simulator cost calculator](/golf-simulators/golf-simulator-cost-calculator/), or see what each budget tier buys in our [golf simulator cost guide](/golf-simulators/golf-simulator-cost/).
 
 :::tip[Watch for the parts-separately figure]
-Shop Indoor Golf shows what its packages would cost as separate parts, $5,592.96 for the Mevo+ SIG10. That's the best quick check on whether a "sale" price is real, and it's why packages often beat piece-by-piece buying during holiday sales.
+Shop Indoor Golf shows what its packages would cost as separate parts, $4,618.96 for the Mevo+ SIG10 on December 16, 2026 (it showed $5,592.96 in November). That's the best quick check on whether a "sale" price is real, and it's why packages often beat piece-by-piece buying during holiday sales.
 :::
 
 ## Which retailer has the friendliest return policy for a golf simulator package?

@@ -221,7 +221,7 @@ The kit route swaps the fabric, screen, fittings and clips for Carl's Place's **
 
 **Build 1: budget, radar behind the ball.**
 
-- DIY: $1,204.95 kit frame + Rapsodo MLM2PRO $399.99 (sale) + mat $466.99 + projector $1,499 = **$3,570.93**
+- DIY: $1,204.95 kit frame + Rapsodo MLM2PRO $399.99 (Nov 2026 sale; $549.99 in Dec) + mat $466.99 + projector $1,499 = **$3,570.93**
 - Package: Shop Indoor Golf R10 SIG10 $3,089.99 + Optoma ZW351ST-B $500 = **$3,589.99**, including ceiling mount, 25 ft HDMI, landing pad and free shipping
 - Gap: **$19.06**. The package also includes a mount and landing pad the DIY build doesn't. Close to a tie; the package is the easier buy.
 

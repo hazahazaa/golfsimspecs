@@ -8,7 +8,7 @@ image:
   id: "1670254897961-ece7e69b6c9e"
   alt: "Golfer placing a ball on a driving range hitting mat"
 published: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 takeaways:
   - "Pick the size first: <strong>4 x 7 ft</strong> or <strong>5 x 5 ft</strong> for one golfer, <strong>4 x 10 ft</strong> if left- and right-handed players share the room."
   - "Thickness runs from <strong>1.25 in</strong> (SIGPRO Softy LITE) to <strong>2.5 in</strong> (Softy). Thicker mats tend to hold real tees, but every inch comes off your ceiling clearance."
@@ -116,19 +116,19 @@ What you can check on a spec sheet is whether the base lets the club move down i
 
 ## How do popular golf hitting mats compare on paper?
 
-Here are the specs as listed on manufacturer or retailer pages. Prices are listed prices seen November 2026, mostly Black Friday week; prices change. We have not hit off these mats; this is desk research.
+Here are the specs as listed on manufacturer or retailer pages. Prices are listed prices checked December 16, 2026, after the Black Friday sales ended; prices change. We have not hit off these mats; this is desk research.
 
 | Mat | Size | Height | Hitting surface | Base | Real tee | Price seen |
 |---|---|---|---|---|---|---|
-| SIGPRO Softy | 4 x 7 ft | 2.5 in | Teeline turf, replaceable strip | Foam | Yes | $749.99 |
-| SIGPRO Softy LITE | 4 x 7 ft | 1.25 in | Putting turf, replaceable strip | Thin foam | No | $629.99 |
+| SIGPRO Softy | 4 x 7 ft | 2.5 in | Teeline turf, replaceable strip | Foam | Yes | $999.99 |
+| SIGPRO Softy LITE | 4 x 7 ft | 1.25 in | Putting turf, replaceable strip | Thin foam | No | $839.99 |
 | SIGPRO Super Softy | 4 x 9 ft | 2.375 in | Teeline turf, replaceable strip | Heavy rubber | Yes | $1,369.99 |
-| SIGPRO 3D | 5 x 5 ft | 1.6 in | Knitted turf | Foam + elastic fibers | 4 adjustable-tee slots | $396.99 |
+| SIGPRO 3D | 5 x 5 ft | 1.6 in | Knitted turf | Foam + elastic fibers | 4 adjustable-tee slots | $529.99 |
 | Fiberbuilt Grass Series Studio | 4 x 7 ft | 2 in | Performance Turf + 1 x 4 ft strip | Modular rubber | 4 tee holes | $1,199 |
 | Fiberbuilt Player Preferred | 4 x 8 ft | 2 in | Pure Impact Turf | Modular rubber | Fiberbuilt adjustable tees not compatible | $1,399 |
 | TrueStrike Single | 77 x 52 in | 2.375 in | Turf over gel strike section | Interlocking sections | No (per Shop Indoor Golf) | $1,127 (sold out) |
 | SYNLawn Tee Strike | 5 x 5 ft | 1.625 in | 100% nylon | 5/8 in foam pad | Not listed | $639 |
-| Country Club Elite | 5 x 5 ft | Not listed | Not listed | Not listed | Not listed | $479.20 |
+| Country Club Elite | 5 x 5 ft | Not listed | Not listed | Not listed | Not listed | $599 (Rain or Shine) |
 
 Fiberbuilt's Grass Series Studio shows at $1,199 on Carl's Place and $1,249 (from $1,349) on Shop Indoor Golf for a 7 x 4 ft version, so compare sellers. Shop Indoor Golf lists that mat at 141 lb and the TrueStrike Single at 112 lb, against 21 lb for the Softy 4 x 7.
 
@@ -142,7 +142,7 @@ Fiberbuilt's Grass Series Studio shows at $1,199 on Carl's Place and $1,249 (fro
 :::cons[Watch out for: thick foam/rubber mats]
 - 2–2.5 in of lost ceiling height
 - Heavy: 112–141 lb for some models
-- $750–$1,400 at the listed prices we saw
+- $1,000–$1,400 at the listed prices we saw
 :::
 ::::
 
@@ -150,7 +150,7 @@ Fiberbuilt's Grass Series Studio shows at $1,199 on Carl's Place and $1,249 (fro
 :::pros[What we like: low-profile mats]
 - 1.25–1.6 in tall, kinder to low ceilings
 - Light enough to move or store
-- Cheapest entry: $397–$640 at prices seen
+- Cheapest entry: $530–$640 at prices seen
 :::
 
 :::cons[Watch out for: low-profile mats]

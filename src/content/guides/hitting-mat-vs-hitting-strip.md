@@ -1,7 +1,7 @@
 ---
 title: "Hitting Mat vs Hitting Strip: Which to Buy (2026)"
 h1: "Golf Hitting Mat vs Hitting Strip: One-Piece Mat or Replaceable Strip, With the Break-Even Math"
-description: "Replacement hitting strips cost $79.95 to $199.99 vs $396.99+ for a new mat (Dec 2026). A strip mat pays off by the 2nd worn-out hitting area. Math inside."
+description: "Replacement hitting strips cost $79.95 to $269.99 vs $529.99+ for a new mat (Dec 2026). A strip mat pays off by the 2nd worn-out hitting area. Math inside."
 hub: sim-setup
 kind: comparison
 image:
@@ -11,14 +11,14 @@ published: 2026-12-16
 updated: 2026-12-16
 takeaways:
   - "A <strong>hitting strip</strong> is a replaceable 12 x 28 to 30 in insert where you strike the ball; a <strong>one-piece mat</strong> wears out as a whole when its hitting spot does."
-  - "Strips listed at <strong>$79.95 to $199.99</strong> in December 2026; one-piece mats start at <strong>$396.99</strong> for a 5 x 5 ft SIGPRO 3D."
-  - "Our math: a <strong>$749.99</strong> strip mat beats re-buying a <strong>$396.99</strong> one-piece mat from the <strong>second</strong> worn-out hitting area."
+  - "Strips listed at <strong>$79.95 to $269.99</strong> in December 2026; one-piece mats start at <strong>$529.99</strong> for a 5 x 5 ft SIGPRO 3D."
+  - "Our math: a <strong>$999.99</strong> strip mat beats re-buying a <strong>$529.99</strong> one-piece mat from the <strong>second</strong> worn-out hitting area."
   - "Fiberbuilt guarantees its grass panels for <strong>300,000 shots</strong>, about 29 years at 200 shots a week."
 faqs:
   - q: "What is a hitting strip on a golf mat?"
     a: "It's a removable insert, usually about 12 in wide and 28 to 30 in long, that sits in a pocket in the mat where you strike the ball. When the turf wears, you swap the strip instead of the whole mat. Shop Indoor Golf's strips are 2.5 in tall; Carl's Place's are about 1.75 in, so strips only fit mats or floors built for that height."
   - q: "Is a mat with a replaceable hitting strip worth it?"
-    a: "If you hit often, usually yes. On December 2026 prices, a SIGPRO Softy 4 x 7 ft at $749.99 with $186.99 replacement strips costs less than re-buying a $396.99 one-piece mat from the second time the hitting area wears out. If you hit a few times a month, a one-piece mat may never wear enough to matter."
+    a: "If you hit often, usually yes. On December 2026 prices, a SIGPRO Softy 4 x 7 ft at $999.99 with $249.99 replacement strips costs less than re-buying a $529.99 one-piece mat from the second time the hitting area wears out. If you hit a few times a month, a one-piece mat may never wear enough to matter."
   - q: "How long does a golf hitting strip last?"
     a: "Makers rarely give a figure, and it depends on how steeply you hit and how often. Fiberbuilt guarantees its grass panels for 300,000 shots. Shop Indoor Golf covers its strips for one year against defects, not normal wear, and one verified buyer reported heavy wear on a Softy strip in under a year."
   - q: "Can you put a hitting strip in a DIY floor?"
@@ -52,13 +52,13 @@ Every hitting mat wears out in the same 12 by 30 inch patch where you strike the
 
 ::::picks
 :::pick[Go a mat with a replaceable strip if you hit most days…]{tone="turf" badge="For heavy use"}
-- Swap a **$79.95–$199.99** strip, not the mat
+- Swap a **$79.95–$269.99** strip, not the mat
 - Cheaper than a new one-piece mat from the **2nd** wear-out
 - Teeline strips hold a **real tee** (retailer)
 :::
 
 :::pick[Go a one-piece mat if you hit a few times a month…]{tone="screen" badge="For light use"}
-- Lowest entry: **$396.99** for a 5 x 5 ft SIGPRO 3D
+- Lowest entry: **$529.99** for a 5 x 5 ft SIGPRO 3D
 - No pocket edge or height step to worry about
 - Replace it all only when the hitting spot fails
 :::
@@ -67,11 +67,11 @@ Every hitting mat wears out in the same 12 by 30 inch patch where you strike the
 :::stats
 - **12 x 28–30 in** typical strip size
 - **2.5 in** SIGPRO strips vs **1.75 in** Carl's Place strips
-- **$79.95–$199.99** replacement strips, listed Dec 2026
+- **$79.95–$269.99** replacement strips, listed Dec 2026
 - **300,000** shots guaranteed on Fiberbuilt grass panels
 :::
 
-This is desk research from Shop Indoor Golf, Carl's Place, Fiberbuilt and retailer listings, read in December 2026. We haven't hit off these mats ourselves. Prices change, and several are holiday sales.
+This is desk research from Shop Indoor Golf, Carl's Place, Fiberbuilt and retailer listings, read in December 2026. We haven't hit off these mats ourselves. Prices change; these are regular listed prices, checked December 16, 2026.
 
 ## What's the difference between a hitting mat and a hitting strip?
 
@@ -80,7 +80,7 @@ This is desk research from Shop Indoor Golf, Carl's Place, Fiberbuilt and retail
 | Spec | One-piece mat | Mat with replaceable strip | Strip alone |
 |---|---|---|---|
 | Example | SIGPRO 3D, 5 x 5 ft | SIGPRO Softy, 4 x 7 ft | SIGPRO Preferred strip |
-| Listed price (Dec 2026) | $396.99 (from $529.99) | $749.99 (from $999.99) | $89.99 (from $119.99) |
+| Listed price (Dec 2026) | $529.99 | $999.99 | $119.99 |
 | Height | 1.6 in | 2.5 in | 2.5 in |
 | When the hitting spot wears | Replace the mat | Replace the strip | Replace the strip |
 | Real tees | Uses 4 tee inserts | Yes, Teeline strips | Yes, Teeline turf |
@@ -90,16 +90,16 @@ Strips aren't universal. Shop Indoor Golf's are 28 x 12 x 2.5 in; Carl's Place's
 
 ## Which hitting strips can you buy, and what do they cost?
 
-**Replacement strips listed from $79.95 for Carl's Place HotShot strips to $199.99 for a SIGPRO Softy Tour strip in December 2026.** Most are turf over a foam core; Carl's Place also sells foam-divot and gel versions.
+**Replacement strips listed from $79.95 for Carl's Place HotShot strips to $269.99 for a SIGPRO Softy Tour strip in December 2026.** Most are turf over a foam core; Carl's Place also sells foam-divot and gel versions.
 
 | Strip | Size | Build | Fits | Listed price (Dec 2026) |
 |---|---|---|---|---|
 | Carl's Place HotShot (Standard, Foam Divot, Gel) | 30 x 12 x 1.75 in | Turf, foam or gel | HotShot mats; floors 1.75 in tall | $79.95 (Scheels) |
-| SIGPRO Preferred | 28 x 12 x 2.5 in, 6 lb | Teeline turf on foam | SIGPRO mats, SIG8/10/12, DIY cut-outs | $89.99 sale ($119.99) |
-| SIGPRO Softy | 28 x 12 x 2.5 in, 4 lb | 1 in Teeline turf, soft foam core | Softy 4 x 7 and 4 x 10 ft | $186.99 sale ($249.99) |
-| SIGPRO Softy Tour LITE | Not stated | Turf strip | Softy LITE and Tour LITE mats | $179.99 |
-| SIGPRO Softy Tour | Not stated | Turf strip | Softy 4 x 7 and 4 x 10 ft | $199.99 |
-| SIGPRO strip bundle | 3 strips | Mixed | One pocket height | From $379.99 |
+| SIGPRO Preferred | 28 x 12 x 2.5 in, 6 lb | Teeline turf on foam | SIGPRO mats, SIG8/10/12, DIY cut-outs | $119.99 |
+| SIGPRO Softy | 28 x 12 x 2.5 in, 4 lb | 1 in Teeline turf, soft foam core | Softy 4 x 7 and 4 x 10 ft | $249.99 |
+| SIGPRO Softy Tour LITE | Not stated | Turf strip | Softy LITE and Tour LITE mats | $239.99 |
+| SIGPRO Softy Tour | Not stated | Turf strip | Softy 4 x 7 and 4 x 10 ft | $269.99 |
+| SIGPRO strip bundle | 3 strips | Mixed | One pocket height | From $499.99 |
 
 Fiberbuilt takes a different route: its 9 x 4 ft center-hitting mat, $1,499 at Shop Indoor Golf, has a replaceable 1 x 4 ft grass panel guaranteed for 300,000 shots, with no listed panel price.
 
@@ -111,19 +111,19 @@ If your strip or panel is longer than your hitting zone, move your ball position
 
 ## When does a replaceable strip pay for itself?
 
-**From the second worn-out hitting area, on December 2026 prices: a $749.99 Softy mat plus $186.99 strips costs less than re-buying a $396.99 one-piece mat each time.** The extra $353 up front is earned back after about 1.7 replacements.
+**From the second worn-out hitting area, on December 2026 prices: a $999.99 Softy mat plus $249.99 strips costs less than re-buying a $529.99 one-piece mat each time.** The extra $470 up front is earned back after about 1.7 replacements.
 
-The formula: break-even replacements = (strip mat price − one-piece mat price) ÷ (one-piece mat price − strip price). Here: ($749.99 − $396.99) ÷ ($396.99 − $186.99) = $353 ÷ $210 = **1.68**.
+The formula: break-even replacements = (strip mat price − one-piece mat price) ÷ (one-piece mat price − strip price). Here: ($999.99 − $529.99) ÷ ($529.99 − $249.99) = $470 ÷ $280 = **1.68**.
 
 | Hitting areas worn out | One-piece SIGPRO 3D, re-bought | SIGPRO Softy 4 x 7 + new strips | Cheaper |
 |---|---|---|---|
-| 0 (new) | $396.99 | $749.99 | One-piece |
-| 1 | $793.98 | $936.98 | One-piece |
-| 2 | $1,190.97 | $1,123.97 | Strip mat |
-| 3 | $1,587.96 | $1,310.96 | Strip mat |
-| 4 | $1,984.95 | $1,497.95 | Strip mat |
+| 0 (new) | $529.99 | $999.99 | One-piece |
+| 1 | $1,059.98 | $1,249.98 | One-piece |
+| 2 | $1,589.97 | $1,499.97 | Strip mat |
+| 3 | $2,119.96 | $1,749.96 | Strip mat |
+| 4 | $2,649.95 | $1,999.95 | Strip mat |
 
-This compares a 5 x 5 ft mat with a 4 x 7 ft one, so the strip mat also gives you more stance room. It assumes the rest of the mat outlasts the strips; prices are holiday sales.
+This compares a 5 x 5 ft mat with a 4 x 7 ft one, so the strip mat also gives you more stance room. It assumes the rest of the mat outlasts the strips; prices are regular listed prices on December 16, 2026.
 
 ## How long do hitting strips and mats last?
 
@@ -139,13 +139,13 @@ A drop-in strip that sits proud of the floor or the mat makes you hit off a step
 
 ::::proscons
 :::pros[What we like about strip mats]
-- Replace a $79.95–$199.99 strip, not the mat
+- Replace a $79.95–$269.99 strip, not the mat
 - Cheaper from the 2nd wear-out in our math
 - Teeline strips take real tees at any height
 :::
 
 :::cons[Watch out for]
-- Higher entry price: $749.99 for a Softy 4 x 7
+- Higher entry price: $999.99 for a Softy 4 x 7
 - Strips only fit their own pocket height
 - One buyer reported a worn strip within a year
 :::
@@ -153,7 +153,7 @@ A drop-in strip that sits proud of the floor or the mat makes you hit off a step
 
 ::::proscons
 :::pros[What we like about one-piece mats]
-- Lowest entry: $396.99 for 5 x 5 ft
+- Lowest entry: $529.99 for 5 x 5 ft
 - No pocket edge or loose insert
 - Fine if you hit a few times a month
 :::
@@ -177,7 +177,7 @@ A drop-in strip that sits proud of the floor or the mat makes you hit off a step
 
 ## The verdict
 
-If you'll hit more than once a week, buy a mat with a replaceable strip: on December 2026 prices it's cheaper than re-buying a one-piece mat from the second time the hitting spot wears out, and real-tee strips are a bonus. If you hit a few times a month, a one-piece mat from $396.99 is fine and may never wear through. Building a raised floor? A drop-in strip in a matching cut-out is the cleanest setup. Pair it with the right screen: [golf impact screen materials](/sim-setup/impact-screen-materials/).
+If you'll hit more than once a week, buy a mat with a replaceable strip: on December 2026 prices it's cheaper than re-buying a one-piece mat from the second time the hitting spot wears out, and real-tee strips are a bonus. If you hit a few times a month, a one-piece mat from $529.99 is fine and may never wear through. Building a raised floor? A drop-in strip in a matching cut-out is the cleanest setup. Pair it with the right screen: [golf impact screen materials](/sim-setup/impact-screen-materials/).
 
 :::next[Your next step]
 Pick the mat size and turf first, then the strip that fits it.

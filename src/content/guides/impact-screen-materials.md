@@ -1,18 +1,18 @@
 ---
 title: "Golf Impact Screen Materials: Noise, Image, Price (2026)"
 h1: "Golf Impact Screen Materials: Single-Layer vs Three-Layer vs Gray, Compared on Noise, Bounce-Back, Image and Price per Square Foot"
-description: "Three-layer impact screens cost about $4 to $6.40 per sq ft; single-layer start at $179.95 a screen (Dec 2026). Noise, bounce-back, image and wear compared."
+description: "Three-layer impact screens cost $5.30 to $6.40 per sq ft; single-layer start at $179.95 a screen (Dec 2026). Noise, bounce-back, image and wear compared."
 hub: sim-setup
 kind: guide
 image:
   id: "1762952078331-a680492cffe3"
   alt: "Indoor putting green with golf showing on a large screen"
 published: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-16
 takeaways:
   - "Impact screens come in <strong>four material types</strong>: open-weave polyester, tight-knit single layer, <strong>three-layer spacer</strong> fabric and <strong>gray</strong> multilayer for bright rooms."
   - "Only the <strong>multilayer</strong> screens list noise dampening and low bounce-back. Carl's Place rates all its materials for ball speeds up to <strong>250 mph</strong>."
-  - "Price per sq ft, listed Dec 2026: about <strong>$3.97</strong> for a 10 x 10 ft SIGPRO Premium on sale and <strong>$5.80</strong> for a 10 x 10 ft Carl's Premium."
+  - "Price per sq ft, listed Dec 2026: about <strong>$5.30</strong> for a 10 x 10 ft SIGPRO Premium and <strong>$5.80</strong> for a 10 x 10 ft Carl's Premium."
   - "Durability is rarely the problem: MyGolfSpy logged <strong>14,000–20,000 shots</strong> on Carl's screens with both still usable."
 faqs:
   - q: "What is the best material for a golf impact screen?"
@@ -24,7 +24,7 @@ faqs:
   - q: "Why does my golf ball bounce back off the screen?"
     a: "Usually because the screen is single-layer or stretched too tight. Multilayer screens absorb more of the impact, and makers list low bounce-back only for those. Hang the screen loosely enough to flex, with space behind it, and don't let it touch the wall. Bounce-back is a safety issue, so stand clear of the line back to the tee."
   - q: "How much does a golf impact screen cost?"
-    a: "In December 2026, Carl's Place listed screens from $179.95 for its basic materials, and $439.95 to $1,119.95 for its three-layer Premium depending on size and edging. Shop Indoor Golf's three-layer SIGPRO Premium was on a holiday sale from $314.99 for 7 ft 7 in square to $734.99 for 10 x 17 ft 6 in."
+    a: "In December 2026, Carl's Place listed screens from $179.95 for its basic materials, and $439.95 to $1,119.95 for its three-layer Premium depending on size and edging. Shop Indoor Golf's three-layer SIGPRO Premium listed at $529.99 for 10 x 10 ft and $979.99 for 10 x 17 ft 6 in."
 sources:
   - title: "Carl's Place: How to choose a golf impact screen material (ratings table, 250 mph)"
     url: "https://www.carlofet.com/blog/how-to-choose-a-golf-impact-screen-material"
@@ -58,7 +58,7 @@ You've picked a launch monitor and a projector, and now every impact screen list
 :::pick[Go three-layer if it's a permanent home bay…]{tone="screen" badge="For dedicated rooms"}
 - **3 layers** with a spacer middle: listed noise dampening
 - Lowest bounce-back and smoothest image (makers)
-- About **$3.97–$6.39** per sq ft, listed Dec 2026
+- About **$5.30–$6.39** per sq ft, listed Dec 2026
 :::
 
 :::pick[Go single-layer if it's portable or on a budget…]{tone="turf" badge="For garages and portable"}
@@ -75,7 +75,7 @@ You've picked a launch monitor and a projector, and now every impact screen list
 - **14,000–20,000** shots logged on Carl's screens in a long-term test
 :::
 
-This is desk research from screen makers' and retailers' pages and two MyGolfSpy tests, read in December 2026. We haven't hit balls into these screens ourselves. Prices change, and several are holiday sales.
+This is desk research from screen makers' and retailers' pages and two MyGolfSpy tests, read in December 2026. We haven't hit balls into these screens ourselves. Prices change; we rechecked them on December 16, 2026.
 
 ## What are golf impact screens made of?
 
@@ -133,18 +133,18 @@ Warranties are short. Shop Indoor Golf gives the SIGPRO Premium one year for res
 
 ## What does each material cost per square foot?
 
-**Three-layer screens ran about $3.97 to $6.39 per sq ft in December 2026; Carl's basic materials start at $179.95 a screen.** We divided listed prices by screen area; edging options add $15 to $85.
+**Three-layer screens ran about $5.30 to $6.39 per sq ft in December 2026; Carl's basic materials start at $179.95 a screen.** We divided listed prices by screen area; edging options add $15 to $85.
 
 | Screen | Size | Listed price (Dec 2026) | Area | Price per sq ft |
 |---|---|---|---|---|
-| SIGPRO Premium (sale) | 10 x 10 ft | $396.99 | 100 sq ft | **$3.97** |
-| SIGPRO Premium (sale) | 10 x 17 ft 6 in | $734.99 | 175 sq ft | **$4.20** |
+| SIGPRO Premium | 10 x 10 ft | $529.99 | 100 sq ft | **$5.30** |
+| SIGPRO Premium | 10 x 17 ft 6 in | $979.99 | 175 sq ft | **$5.60** |
 | Carl's Premium, Classic | 10 x 10 ft | $579.95 | 100 sq ft | **$5.80** |
 | Carl's Premium, Classic | 9 x 12 ft | $689.95 | 108 sq ft | **$6.39** |
 | Carl's Premium, Classic | 10 x 18 ft | $1,034.95 | 180 sq ft | **$5.75** |
 | Carl's Standard/Preferred | Custom | From $179.95 | Varies | Not calculable |
 
-The SIGPRO prices are a 25% holiday sale. Size first, then material: our [impact screen size guide](/sim-setup/golf-impact-screen-size-guide/) matches aspect ratio to room width.
+The SIGPRO prices are regular list prices; its Black Friday sale has ended. Size first, then material: our [impact screen size guide](/sim-setup/golf-impact-screen-size-guide/) matches aspect ratio to room width.
 
 :::tip[Match screen width to your projector, not the other way round]
 A screen wider than your projector's image wastes fabric, and a smaller one spills light onto the frame. Size the image with the [projector throw calculator](/sim-setup/golf-simulator-projector-throw-calculator/), then pick the closest screen size.
@@ -190,7 +190,7 @@ A screen wider than your projector's image wastes fabric, and a smaller one spil
 
 ## The verdict
 
-For a permanent home simulator, buy a three-layer polyester screen: makers list lower noise and bounce-back for it, and it gives the smoothest image. At December 2026 listed prices, the SIGPRO Premium on sale was the cheapest per square foot we found, about $3.97 to $4.20. Choose gray only if light hits the screen. A single-layer screen from $179.95 is fine for a portable or garage setup where you'll accept more bounce and texture. Buying the screen as part of a bundle? Our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/) lists what each package puts in the box.
+For a permanent home simulator, buy a three-layer polyester screen: makers list lower noise and bounce-back for it, and it gives the smoothest image. At December 2026 listed prices, the SIGPRO Premium was the cheapest per square foot we found, about $5.30 to $5.60. Choose gray only if light hits the screen. A single-layer screen from $179.95 is fine for a portable or garage setup where you'll accept more bounce and texture. Buying the screen as part of a bundle? Our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/) lists what each package puts in the box.
 
 :::next[Your next step]
 Pick the screen size your room and projector can fill before you choose the fabric.

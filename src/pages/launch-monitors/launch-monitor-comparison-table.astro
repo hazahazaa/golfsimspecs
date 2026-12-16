@@ -18,7 +18,7 @@ const title = 'Launch Monitor Comparison Table: 30 Models (2026)';
 const description =
   '30 launch monitors from $279.99 to $14,995 compared on price, radar or camera, how spin is measured, placement, plan and GSPro support. Filter, sort, sourced.';
 const published = new Date('2026-12-03');
-const updated = new Date('2026-12-03');
+const updated = new Date('2026-12-16');
 const crumbs = [
   { name: 'Launch Monitors', href: '/launch-monitors/' },
   { name: 'Launch monitor comparison table', href: path },
@@ -60,14 +60,14 @@ const S = {
 };
 const NP = 'Not published on pages we read';
 
-// Compiled 2026-12-03 from the sources in each row. Desk research, no hands-on testing.
+// Compiled 2026-12-03 from the sources in each row; key prices re-checked 2026-12-16. Desk research, no hands-on testing.
 const ROWS: Row[] = [
   { model: 'Swing Caddie SC200 Plus', price: 279.99, priceNote: 'listed', tech: 'Radar', techNote: 'Doppler radar', spin: 'No spin listed', place: 'Not published', placeNote: NP, plan: 'No app listed', gspro: 'no', gsNote: 'No sim support (maker)', claim: NP, src: [S.vc] },
   { model: 'Voice Caddie SC300i', price: 399.99, priceNote: 'listed', tech: 'Radar', techNote: 'Doppler radar', spin: 'Spin rate, shown in app', place: 'Not published', placeNote: NP, plan: 'MySwingCaddie app; plan not stated', gspro: 'no', gsNote: 'No E6 or 3D sim (maker)', claim: NP, src: [S.vc] },
   { model: 'Garmin Approach R10', price: 499.99, priceNote: 'Academy', tech: 'Radar', techNote: 'Radar', spin: 'Any ball; Garmin says RCT balls make spin up to 30x more accurate', place: 'Behind', placeNote: '6–8 ft (1.8–2.4 m) behind the tee', plan: 'Garmin Golf $99.99/yr, optional', gspro: 'yes', gsNote: 'Supported', claim: 'RCT spin claim only (Garmin)', src: [{ label: 'Academy listing', url: 'https://www.academy.com/p/garmin-approach-r10-portable-golf-launch-monitor' }, { label: 'Garmin R10 manual', url: 'https://www8.garmin.com/manuals/webhelp/GUID-E2BBF6BE-4276-436F-B697-59ABEFD61933/EN-US/Approach_R10_OM_EN-US.pdf' }, { label: 'Garmin blog: RCT', url: 'https://www.garmin.com/en-AU/blog/?p=2674' }, S.gspro] },
   { model: 'Blue Tees Rainmaker', price: 499.99, priceNote: 'sale ($599.99 reg.)', tech: 'Radar', techNote: 'Doppler radar (maker also says phased array)', spin: 'Measured; standard balls work, RCT recommended indoors', place: 'Behind', placeNote: '5 ft (1.5 m) behind; 10 ft min to net', plan: '12 months of app included, then $79/yr', gspro: 'yes', gsNote: 'Via LAUNCH app (Windows)', claim: NP, src: [{ label: 'Blue Tees Rainmaker', url: 'https://blueteesgolf.com/products/rainmaker' }, S.gspro] },
+  { model: 'Swing Caddie SC4 Pro', price: 499.99, priceNote: 'sale ($599.99 MSRP)', tech: 'Radar', techNote: '3 Doppler radars', spin: 'Spin rate and back spin; axis and side spin in app', place: 'Behind', placeNote: 'Distance not stated', plan: 'Home Golf app: 1-year free trial promo', gspro: 'no', gsNote: 'Not listed; E6 supported (not Android)', claim: NP, src: [S.vc, S.gspro] },
   { model: 'Rapsodo MLM2PRO', price: 549.99, priceNote: 'sale ($699.99 reg.)', tech: 'Hybrid', techNote: 'Radar + 2 cameras', spin: 'Measured only with RPT balls and Premium', place: 'Behind', placeNote: '6.5–8.5 ft (2.0–2.6 m) behind the ball', plan: 'Premium $199.99/yr; 45-day trial', gspro: 'cond', gsNote: 'Needs Rapsodo Premium', claim: 'None; MyGolfSpy indoor carry within about 2%', src: [{ label: 'Rapsodo store', url: 'https://rapsodo.com/collections/all' }, { label: 'Rapsodo Premium', url: 'https://rapsodo.com/pages/golf-subscriptions' }, { label: 'Rapsodo FAQ', url: 'https://www.rapsodo.com/faq' }, S.gspro, S.mgs] },
-  { model: 'Swing Caddie SC4 Pro', price: 599.99, priceNote: 'base MSRP', tech: 'Radar', techNote: '3 Doppler radars', spin: 'Spin rate and back spin; axis and side spin in app', place: 'Behind', placeNote: 'Distance not stated', plan: 'Home Golf app: 1-year free trial promo', gspro: 'no', gsNote: 'Not listed; E6 supported (not Android)', claim: NP, src: [S.vc, S.gspro] },
   { model: 'Square Golf', price: 699.99, priceNote: 'retailers', tech: 'Camera', techNote: 'Camera', spin: 'Measured; dotted balls for best spin', place: 'Beside', placeNote: '16.53 in (0.42 m) beside', plan: 'No annual fee; 1,000 course tokens', gspro: 'yes', gsNote: 'Listed as "Square (Home)"', claim: NP, src: [{ label: 'PlayBetter listing', url: 'https://www.playbetter.com/products/square-golf-simulator-launch-monitor' }, { label: 'Rain or Shine Golf', url: 'https://rainorshinegolf.com/products/square-golf-launch-monitor' }, S.sig, S.gspro] },
   { model: 'Rapsodo MLM2XPRO', price: 899.99, priceNote: 'listed', tech: 'Hybrid', techNote: 'Radar + 2 cameras', spin: 'Spin and axis with RPT balls (MyGolfSpy)', place: 'Behind', placeNote: 'Distance not confirmed', plan: 'Core $199.99/yr (MyGolfSpy)', gspro: 'no', gsNote: 'Not named on GSPro list', claim: NP, src: [{ label: 'Rapsodo store', url: 'https://rapsodo.com/collections/all' }, { label: 'MyGolfSpy: MLM2X Pro', url: 'https://mygolfspy.com/news-opinion/the-new-rapsodo-mlm2x-pro-launch-monitor-isnt-perfect-but-at-899-it-doesnt-have-to-be/' }, S.gspro] },
   { model: 'FlightScope Mevo+', price: 1099, priceNote: 'sale ($2,299 reg.)', tech: 'Radar', techNote: 'Radar with built-in camera (Fusion Tracking)', spin: 'Measured; metallic dots or RCT for indoor spin', place: 'Behind', placeNote: '7–9 ft (2.1–2.7 m) behind the tee', plan: 'No fee for data; 12 E6 courses included', gspro: 'yes', gsNote: 'Supported', claim: 'Marketing only, no figures', src: [{ label: 'FlightScope Mevo+', url: 'https://flightscope.com/products/mevo-plus' }, S.gspro] },
@@ -151,7 +151,7 @@ const schema = [
       <p class="dek">{description}</p>
       <div class="meta">
         <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
-        <span>Updated <time datetime={updated.toISOString()}>December 3, 2026</time></span>
+        <span>Updated <time datetime={updated.toISOString()}>December 16, 2026</time></span>
         <a href="/how-we-research/">How we research</a>
       </div>
     </header>
@@ -205,7 +205,7 @@ const schema = [
           </tbody>
         </table>
       </div>
-      <p class="note">Prices are listed prices seen on maker and retailer pages between November 30 and December 3, 2026, many of them holiday sales; check the current price before buying. "Not published on pages we read" means we found no figure; we don't estimate. Accuracy claims are the manufacturers' own unless marked MyGolfSpy. Desk research, no hands-on testing. Data: CC BY 4.0, credit GolfSimSpecs.</p>
+      <p class="note">Prices are listed prices seen on maker and retailer pages between November 30 and December 16, 2026, many of them sales; check the current price before buying. "Not published on pages we read" means we found no figure; we don't estimate. Accuracy claims are the manufacturers' own unless marked MyGolfSpy. Desk research, no hands-on testing. Data: CC BY 4.0, credit GolfSimSpecs.</p>
 
       <h2>What does the table show?</h2>
       <p>The {count} models split into three placement types, and that choice decides your room more than any other spec. Radar units sit 5 to 10 ft behind the ball, camera units 12 to 24 in beside it, and overhead units hang from the ceiling just in front of the tee.</p>
@@ -217,7 +217,7 @@ const schema = [
       </ul>
 
       <h2>How we built this table</h2>
-      <p>We started from the 23 models in our space chart and the 14 in our price comparison, added every unit on GSPro's supported list that a maker or retailer page documented, and re-read each page between November 30 and December 3, 2026. Each row cites the pages used. We list a price only when a maker or retailer page showed it, and we copy accuracy claims as published. We left out units with almost no published specs, and we'll add rows as makers publish them. Spot an error or a newer figure? Email us and we'll update the row with its source.</p>
+      <p>We started from the 23 models in our space chart and the 14 in our price comparison, added every unit on GSPro's supported list that a maker or retailer page documented, and re-read each page between November 30 and December 3, 2026, then re-checked key prices on December 16, 2026. Each row cites the pages used. We list a price only when a maker or retailer page showed it, and we copy accuracy claims as published. We left out units with almost no published specs, and we'll add rows as makers publish them. Spot an error or a newer figure? Email us and we'll update the row with its source.</p>
 
       {related.length > 0 && (
         <>
