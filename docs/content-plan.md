@@ -23,6 +23,8 @@ Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current
 | 01-08 | [ ] best-golf-simulator-under-10000 | best golf simulator under $10,000 | golf retailers |
 | 01-11 | [ ] trackman-alternatives | trackman alternatives | Uneekor, Bushnell, SkyTrak |
 
+Pending cross-link (weekly writer, run of 2026-12-17): link best-launch-monitor-for-home-simulator to trackman-vs-foresight-for-home (live 2026-12-17) plus one more related guide, then clear any seo-check "fewer than 2 contextual links" warning, money pages first.
+
 ## Phase 1: authority guides (write in this order)
 
 ### Golf simulators (hub: golf-simulators)

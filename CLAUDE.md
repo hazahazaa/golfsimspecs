@@ -66,7 +66,7 @@ Voice: talk to one reader ("you"), plain US English, confident verdicts, verbs o
 ## Affiliate programs (status in docs/affiliate-programs.md)
 - Golf retailers first: Shop Indoor Golf (Affiliatly/CJ), Carl's Place (AvantLink, may need the US LLC), Rain or Shine Golf, SkyTrak (CJ), Rapsodo (direct), Mileseey (Awin). Amazon Associates for accessories once there is traffic (3 sales in 180 days).
 - Footer and /affiliate-disclosure/ carry the FTC disclosure and the mandatory Amazon Associates sentence.
-- Buy buttons: write `::buy{brand="skytrak" label="Check price at SkyTrak"}` in selling pages (keys in `src/data/affiliates.mjs`). It renders nothing while the program is pending, so pre-place them. When a program is approved: set `active: true` there AND add the `/go/<key>` line to `public/_redirects` (seo-check fails if one is missing). GA4 logs `affiliate_click` and `cta_click` events.
+- Buy buttons: write `::buy{brand="skytrak" label="Check price at SkyTrak"}` in selling pages (keys in `src/data/affiliates.mjs`). It renders nothing while the program is pending, so pre-place them. This overrides the older "no buy buttons until links exist" line in the weekly writer task's prompt. When a program is approved: set `active: true` there AND add the `/go/<key>` line to `public/_redirects` (seo-check fails if one is missing). GA4 logs `affiliate_click` and `cta_click` events.
 - Conversion path: every guide shows a "Shortlist" box with its hub's money pages (`HUBS[].shortlist` + `HUBS[].tool` in `src/data/site.ts`). Add each new selling page's slug to its hub's `shortlist`.
 
 ## Avoid (Google spam policies 2024–2026)
