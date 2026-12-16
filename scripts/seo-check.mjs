@@ -91,6 +91,13 @@ for (const f of fs.readdirSync(guideDir).filter((f) => f.endsWith('.md'))) {
 }
 for (const id of liveIds) if (fs.existsSync(path.join(guideDir, id + '.md')) && (inbound[id] || 0) < 2) warnings.push(`/${id}/: only ${inbound[id] || 0} contextual link(s) from other guides`);
 
+// Markdown blocks: a closing ::: must stand alone on its line, or the block swallows the rest of the article.
+for (const f of fs.readdirSync(guideDir).filter((f) => f.endsWith('.md'))) {
+  fs.readFileSync(path.join(guideDir, f), 'utf8').split('\n').forEach((line, i) => {
+    if (/^:{3,4}[ \t]+\S/.test(line)) errors.push(`${f}:${i + 1}: text after a closing ::: fence`);
+  });
+}
+
 console.log(`Checked ${pages.length} pages.`);
 warnings.forEach((w) => console.log('WARN ', w));
 errors.forEach((e) => console.log('ERROR', e));

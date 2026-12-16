@@ -223,7 +223,7 @@ Take the highest point your clubhead reaches and add **6 in** (MyGolfSpy's metho
 
 **Clubhead high point ≈ (0.82 × your height) + 45 in driver × sin(shaft angle)**
 
-We assume a 60° shaft angle for a typical swing and 90° (straight up) for a steep one. Shoulder height at 82% of standing height is a rough proportion, so treat the table as a screen, not a guarantee.
+We assume a 60° shaft angle for a typical swing and 90° (straight up) for a steep one. Shoulder height at 82% of standing height is a rough proportion, so treat the table as a screen, not a guarantee. To run it for your own height, driver and mat, use our [golf simulator ceiling height calculator](/golf-simulators/golf-simulator-ceiling-height-calculator/).
 
 | Golfer height | Typical swing, +6 in | Typical swing, +12 in | Steep swing, +12 in |
 |---|---|---|---|

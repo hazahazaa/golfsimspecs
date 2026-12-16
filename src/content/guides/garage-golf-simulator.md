@@ -76,7 +76,7 @@ This is desk research: we compared garage guidance from BenQ and Trackman, Garmi
 
 ## How big does a garage need to be for a golf simulator?
 
-Plan on at least **9 ft high, 10 ft wide and 14 ft deep** (2.74 x 3.05 x 4.27 m), which is BenQ's garage minimum for screen, launch monitor, projector and turf. Trackman's 2026 garage guide asks for more: **9–10 ft of ceiling, 10–15 ft of width and 15–20 ft of depth**.
+Plan on at least **9 ft high, 10 ft wide and 14 ft deep** (2.74 x 3.05 x 4.27 m), which is BenQ's garage minimum for screen, launch monitor, projector and turf. Trackman's 2026 garage guide asks for more: **9–10 ft of ceiling, 10–15 ft of width and 15–20 ft of depth**. For your exact height and swing, measure the clear height under the door track and enter it as your ceiling in our [ceiling height calculator](/golf-simulators/golf-simulator-ceiling-height-calculator/).
 
 Now hold that against the garage you have. Golfers Authority puts a typical single-car garage at about **12 x 20 ft** and an oversized one at **14 x 24 ft**. That means depth is rarely the problem in a garage. Width and height are.
 

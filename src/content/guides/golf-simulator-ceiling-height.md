@@ -110,7 +110,7 @@ Our assumptions:
 - **Shaft angle 60° above horizontal** for a typical swing, **90° (straight up)** for a steep, upright one.
 - Results rounded up to the next inch. Mat thickness not included.
 
-Worked example for a 5 ft 10 in (70 in) golfer: shoulder height 0.82 × 70 = 57.4 in. Typical swing: 57.4 + 45 × 0.866 = 96.4 in, rounded up to **97 in (8 ft 1 in)**. Add 6 in for **8 ft 7 in**, or 12 in for **9 ft 1 in**. Steep swing: 57.4 + 45 = 102.4 in, rounded to 103 in, plus 12 in = **9 ft 7 in**.
+Worked example for a 5 ft 10 in (70 in) golfer: shoulder height 0.82 × 70 = 57.4 in. Typical swing: 57.4 + 45 × 0.866 = 96.4 in, rounded up to **97 in (8 ft 1 in)**. Add 6 in for **8 ft 7 in**, or 12 in for **9 ft 1 in**. Steep swing: 57.4 + 45 = 102.4 in, rounded to 103 in, plus 12 in = **9 ft 7 in**. Skip the arithmetic with our [golf simulator ceiling height calculator](/golf-simulators/golf-simulator-ceiling-height-calculator/): it adds your mat and works backwards from your ceiling to the tallest golfer it fits.
 
 ## What ceiling height do you need for your height?
 

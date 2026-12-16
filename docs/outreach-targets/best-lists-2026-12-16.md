@@ -20,7 +20,7 @@ Subject: Golf simulator numbers for your [garage remodel] guide
 
 Hi [name],
 
-Golf simulators are now a common ask in [garage/basement] projects, and the first question is always size: ceiling height for a driver swing, width, depth. We publish a free calculator that answers it in feet and meters, with the formula shown: [room size calculator URL]. There's also a part-by-part cost calculator: [cost calculator URL].
+Golf simulators are now a common ask in [garage/basement] projects, and the first question is always size: ceiling height for a driver swing, width, depth. We publish two free calculators, in ft and m with the formula shown. Enter a ceiling and it tells you the tallest golfer whose driver fits under it ([ceiling height calculator URL]). For width and depth too: [room size calculator URL]. There's also a part-by-part cost calculator: [cost calculator URL].
 
 If your guide adds a simulator section, those could save your readers a measuring mistake. No strings attached.
 
@@ -28,7 +28,7 @@ GolfSimSpecs Editors
 
 ## Asset to use per row
 - Launch monitor lists → /launch-monitors/launch-monitor-space-chart/ or /launch-monitors/launch-monitor-true-cost-study/
-- Simulator / small-space lists → /golf-simulators/golf-simulator-room-size-calculator/ and /golf-simulators/golf-simulator-ceiling-height/
+- Simulator / small-space lists, basement and garage remodel pages, man caves → /golf-simulators/golf-simulator-ceiling-height-calculator/ (new 2026-12-16: "enter your ceiling, get the tallest golfer it fits" is the hook), plus the room size calculator
 - Screen / projector lists → /sim-setup/golf-simulator-projector-throw-calculator/ and /sim-setup/impact-screen-materials/
 - Cost / remodel pages → /golf-simulators/golf-simulator-cost-calculator/
 - Software pieces → /golf-simulators/gspro-vs-e6-connect/

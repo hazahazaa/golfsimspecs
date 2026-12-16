@@ -74,7 +74,7 @@ This is desk research from simulator retailers, a basement builder and a state b
 
 ## How much ceiling height does a basement golf simulator need?
 
-Aim for about **9 ft (2.74 m) of true clearance** at the tee for a driver and **10 ft (3.05 m)** to swing freely. That's the range All Seasons, a basement builder, gives, and Carl's Place puts the bare minimum at 8–9 ft with limited swings that depend on your height, swing and club.
+Aim for about **9 ft (2.74 m) of true clearance** at the tee for a driver and **10 ft (3.05 m)** to swing freely. That's the range All Seasons, a basement builder, gives, and Carl's Place puts the bare minimum at 8–9 ft with limited swings that depend on your height, swing and club. Run your own numbers, mat included, in our [ceiling height calculator](/golf-simulators/golf-simulator-ceiling-height-calculator/).
 
 | Clear height at tee | What works | Source |
 |---|---|---|
