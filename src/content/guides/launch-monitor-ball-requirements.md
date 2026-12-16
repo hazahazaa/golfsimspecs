@@ -91,7 +91,7 @@ Launch monitor ball requirements are the fine print that turns a $400 unit into 
 
 ## Which launch monitors need marked or special balls?
 
-Few need them for basic data; the rules mostly concern **spin**. Radar units that read a short indoor flight ask for dots, RCT or RPT balls. Camera units mostly read plain white balls, with the Uneekor QED as the clear exception. The table puts the maker's rule first and flags where only a retailer publishes one.
+Few need them for basic data; the rules mostly concern **spin**. Radar units that read a short indoor flight ask for dots, RCT or RPT balls. Camera units mostly read plain white balls, with the Uneekor QED as the clear exception. The table puts the maker's rule first and flags where only a retailer publishes one. The RPT rule is one of the real differences in our [Garmin R10 vs Rapsodo MLM2PRO](/launch-monitors/garmin-r10-vs-rapsodo-mlm2pro/) comparison.
 
 | Model | Type | Ball rule | Club stickers | Source |
 |---|---|---|---|---|

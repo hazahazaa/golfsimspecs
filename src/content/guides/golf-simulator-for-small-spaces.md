@@ -115,7 +115,7 @@ Under **9 ft (2.74 m)**, the ceiling decides your club list. Most golfers can ma
 Here's the clearance math, using MyGolfSpy's and PlayBetter's method. **Required ceiling = highest point of the clubhead in your swing + 6–12 in of clearance + the height of your mat or platform.** If your driver tops out at 8 ft 2 in (2.49 m) and you stand on a 1 in mat, an 8 ft 9 in ceiling gives you 6 in of clearance. Our [ceiling height guide](/golf-simulators/golf-simulator-ceiling-height/) walks through how to measure that high point. Our [ceiling height calculator](/golf-simulators/golf-simulator-ceiling-height-calculator/) shows the tallest golfer a given ceiling and mat can fit.
 
 :::warn[A raised platform eats your ceiling]
-Every inch of hitting platform or thick mat comes straight off your clearance. In an 8.5 ft room, a raised stance can turn a near miss into a ceiling strike. Measure the ceiling from the surface you'll stand on, and check lights, ducts and beams at the tee spot, not in the middle of the room.
+Every inch of hitting platform or thick mat comes straight off your clearance. In an 8.5 ft room, a raised stance can turn a near miss into a ceiling strike. Measure the ceiling from the surface you'll stand on, and check lights, ducts and beams at the tee spot, not in the middle of the room. Our [golf simulator lighting](/golf-simulators/golf-simulator-lighting/) guide covers where to place lights in a low room.
 :::
 
 ## What fits in a 10 ft wide room?

@@ -127,7 +127,7 @@ Brightness and room light together decide image quality; see [golf simulator pro
 
 **Years at home: MyGolfSpy logged about 20,000 shots on a Carl's Preferred and 14,000 on a Premium, and called both extremely durable.** A later MyGolfSpy test, requested by the screen's maker, said a SIGPRO Premium looked fine after about 150,000 shots.
 
-At 100 shots a session, twice a week, you'd hit about 10,400 shots a year, our arithmetic. Expect burn marks where balls land; Carl's Place calls them a normal result of impact, not a defect.
+At 100 shots a session, twice a week, you'd hit about 10,400 shots a year, our arithmetic. Expect burn marks where balls land; Carl's Place calls them a normal result of impact, not a defect. Your mat wears out faster than the screen at that pace; [hitting mat vs hitting strip](/sim-setup/hitting-mat-vs-hitting-strip/) covers the swap-a-strip option.
 
 Warranties are short. Shop Indoor Golf gives the SIGPRO Premium one year for residential use, covering rips and tears. Carl's Place doesn't state warranty terms on the pages we read.
 

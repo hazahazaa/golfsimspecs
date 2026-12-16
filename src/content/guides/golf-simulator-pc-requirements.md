@@ -98,7 +98,7 @@ Golf simulator PC requirements vary more than most buyers expect: one program ru
 | TGC 2019 (SkyTrak, recommended) | Windows 10 64-bit | Core i7 @ 3.2GHz | GTX 1060 (GTX 1080 for 4K) | 8GB | 30GB |
 | Awesome Golf (minimum) | Windows 10+ | 11th-gen Core i5 or comparable AMD/ARM | Integrated graphics | 4GB | 4GB |
 
-Two notes on the table. GSPro's page prints its minimum card as "GTX 3060", a name NVIDIA doesn't use; the Shop Indoor Golf FAQ calls it an RTX 3060, which is how we list it. TGC 2019's Steam page shows lower specs (GTX 650 minimum, GTX 660 recommended) than SkyTrak's article, so build to SkyTrak's figures if you'll use it with a launch monitor.
+Two notes on the table. GSPro's page prints its minimum card as "GTX 3060", a name NVIDIA doesn't use; the Shop Indoor Golf FAQ calls it an RTX 3060, which is how we list it. TGC 2019's Steam page shows lower specs (GTX 650 minimum, GTX 660 recommended) than SkyTrak's article, so build to SkyTrak's figures if you'll use it with a launch monitor. If the PC bill decides your software, our [GSPro vs E6 Connect](/golf-simulators/gspro-vs-e6-connect/) comparison weighs that against price and course count.
 
 :::warn[Check the brand app, not only the sim]
 Foresight lists **AMD processors** and **AMD Radeon, NVIDIA Quadro and Intel integrated graphics** as unsupported for its software. Uneekor says an NVIDIA GPU is required. A Ryzen and Radeon PC can run GSPro but still fail your launch monitor's own app.

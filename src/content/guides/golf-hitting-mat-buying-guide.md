@@ -190,7 +190,7 @@ A 2.5 in mat lifts your feet, and your club's arc, by 2.5 in. In an 8–9 ft roo
 
 ## The verdict
 
-For most home simulators, a **4 x 7 ft** mat around **2–2.5 in** tall with a replaceable strip is the safe buy: it takes real tees, leaves room for a floor monitor and spreads the wear onto a part you can swap. Pick a **4 x 10 ft** or center-hitting mat if lefties and righties share the bay. Drop to a **1.25–1.6 in** low-profile mat only if your ceiling forces it. The mat is one line in the total budget, so check our [golf simulator cost breakdown](/golf-simulators/golf-simulator-cost/) before you spend more here than on the screen. Specs come from makers' and retailers' published pages (desk research, see [how we research](/how-we-research/)).
+For most home simulators, a **4 x 7 ft** mat around **2–2.5 in** tall with a replaceable strip is the safe buy: it takes real tees, leaves room for a floor monitor and spreads the wear onto a part you can swap. Pick a **4 x 10 ft** or center-hitting mat if lefties and righties share the bay. Drop to a **1.25–1.6 in** low-profile mat only if your ceiling forces it. The mat is one line in the total budget, so check our [golf simulator cost breakdown](/golf-simulators/golf-simulator-cost/) before you spend more here than on the screen. Specs come from makers' and retailers' published pages (desk research, see [how we research](/how-we-research/)). If you'd rather buy the mat as part of a full kit, our [best golf simulator package](/golf-simulators/best-golf-simulator-package/) guide shows which packages already include one.
 
 :::next[Your next step]
 Check your ceiling clearance with the mat's height included.

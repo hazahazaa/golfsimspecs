@@ -93,7 +93,7 @@ Radar vs photometric is the first fork in any launch monitor decision, and it's 
 
 ## How does a radar launch monitor work?
 
-A radar launch monitor sits **6 to 9.5 ft behind the ball** and reads the Doppler shift of its microwave signal as the club and ball move away. FlightScope lists the Mevo+ radar at 24.08–24.16 GHz. Because it watches the ball leave, radar needs a clear line from behind the golfer to the target.
+A radar launch monitor sits **6 to 9.5 ft behind the ball** and reads the Doppler shift of its microwave signal as the club and ball move away. FlightScope lists the Mevo+ radar at 24.08–24.16 GHz. Because it watches the ball leave, radar needs a clear line from behind the golfer to the target. That short indoor flight is also why several radar units ask for dotted or RCT balls; our [launch monitor ball requirements](/launch-monitors/launch-monitor-ball-requirements/) table lists each rule.
 
 Each maker sets its own distance. Garmin's manual puts the R10 6 to 8 ft (1.8–2.4 m) behind the tee. FlightScope asks for 7 to 9 ft for the Mevo+, and Trackman lists about 7 ft as optimal for the Trackman 4, with 6 ft minimum and 9 ft 6 in maximum. Trackman also notes that cutting the space behind the ball can make readings less consistent, especially on fast shots.
 

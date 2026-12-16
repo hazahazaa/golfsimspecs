@@ -61,7 +61,7 @@ related:
 ---
 
 :::lead
-Using a launch monitor indoors vs outdoors changes what the unit can actually see. At the range, a radar unit watches your ball fly all the way and land. In a garage bay, the same unit gets 8 to 13 ft before the screen and has to model the rest. Camera units work the other way round: the room barely matters, the light does.
+Using a launch monitor indoors vs outdoors changes what the unit can actually see. At the range, a radar unit watches your ball fly all the way and land. In a garage bay, the same unit gets 8 to 13 ft before the screen and has to model the rest. Camera units work the other way round: the room barely matters, the light does. If your unit will live mostly indoors, our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/) picks are chosen on room fit first.
 :::
 
 ::::picks

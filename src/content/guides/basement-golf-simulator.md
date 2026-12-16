@@ -104,7 +104,7 @@ Before you buy anything, stand on the mat you'll use, where the tee will go, and
 
 ## What do you do about support posts?
 
-Plan the bay around them. A support post holds up the beam under the floor above, so moving or removing it is a structural change: you need a **structural engineer**, usually a new beam, and in most places a **permit**. GolferHive gives the same advice for joists: consult an engineer before cutting any.
+Plan the bay around them. A support post holds up the beam under the floor above, so moving or removing it is a structural change: you need a **structural engineer**, usually a new beam, and in most places a **permit**. GolferHive gives the same advice for joists: consult an engineer before cutting any. On a concrete slab, plan a moisture barrier and foam under the mat; our [golf simulator flooring](/golf-simulators/golf-simulator-flooring/) guide compares the options.
 
 Cheaper layouts that work:
 - **Post behind the screen.** The screen hangs 12–16 in off the back wall in Carl's Place's plan, so a post near the back wall can often sit in that gap or just outside the enclosure.

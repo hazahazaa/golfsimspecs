@@ -26,9 +26,20 @@ If your guide adds a simulator section, those could save your readers a measurin
 
 GolfSimSpecs Editors
 
+## Pitch C: simulator software pieces (GSPro / E6 / Awesome Golf lists, sim YouTubers, launch monitor reviews)
+Subject: 3-year software costs for your [simulator software] piece
+
+Hi [name],
+
+[One specific detail from their piece.] Readers comparing GSPro, E6 Connect and Awesome Golf usually miss the launch monitor plan that the software needs on top (Rapsodo Premium, Bushnell Gold, SkyTrak Essential). We keep a free, sourced table of 10 software plans with platforms, courses, the required brand plan and the 3-year cost, from $349.99 to $1,800: [software cost table URL].
+
+Feel free to use any figure from it. Happy to send the numbers for the setups you cover.
+
+GolfSimSpecs Editors
+
 ## Asset to use per row
 - Launch monitor lists → /launch-monitors/launch-monitor-space-chart/ or /launch-monitors/launch-monitor-true-cost-study/
 - Simulator / small-space lists, basement and garage remodel pages, man caves → /golf-simulators/golf-simulator-ceiling-height-calculator/ (new 2026-12-16: "enter your ceiling, get the tallest golfer it fits" is the hook), plus the room size calculator
 - Screen / projector lists → /sim-setup/golf-simulator-projector-throw-calculator/ and /sim-setup/impact-screen-materials/
 - Cost / remodel pages → /golf-simulators/golf-simulator-cost-calculator/
-- Software pieces → /golf-simulators/gspro-vs-e6-connect/
+- Software pieces, sim YouTubers, launch monitor reviews → /golf-simulators/golf-simulator-software-cost-table/ (new 2026-12-16, Pitch C: "the plan your launch monitor needs on top of the software" is the hook), plus /golf-simulators/gspro-vs-e6-connect/

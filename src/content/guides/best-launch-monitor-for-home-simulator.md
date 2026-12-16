@@ -8,7 +8,7 @@ image:
   id: "1758933067987-ac456b5d7266"
   alt: "Sequence of a golfer's swing shown in several overlapping motion frames"
 published: 2026-12-06
-updated: 2026-12-06
+updated: 2026-12-16
 takeaways:
   - "<strong>Best for most home sims:</strong> SkyTrak ST MAX, a camera-plus-radar unit beside the ball, <strong>$1,695</strong> on sale (regular $2,995) at Shop Indoor Golf. Not on GSPro's list."
   - "<strong>Best for short rooms on a budget:</strong> Square Golf at <strong>$699.99</strong>, beside the ball, no annual fee, GSPro-supported. <strong>Best cheap radar:</strong> Garmin R10 at $499.99."
@@ -70,6 +70,14 @@ sources:
     url: "https://gsprogolf.com/"
   - title: "MyGolfSpy: Launch monitor myths debunked (2024 accuracy comparisons)"
     url: "https://mygolfspy.com/news-opinion/launch-monitor-myths-debunked/"
+  - title: "GOLFTEC support: Detach a SkyTrak launch monitor from an account"
+    url: "https://support.golftec.com/kb/article/279-detach-skytrak-launch-monitor-from-an-account/"
+  - title: "SkyTrak: How to move your membership between SkyTrak units"
+    url: "https://resources.skytrakgolf.com/how-to-move-your-membership-from-your-skytrak-to-your-skytrak"
+  - title: "Foresight Sports help: How to transfer device ownership (fees, licenses)"
+    url: "https://help.foresightsports.com/hc/en-us/articles/44573547487763-How-to-Transfer-Device-Ownership"
+  - title: "App Store: E6 CONNECT (Garmin plan price)"
+    url: "https://apps.apple.com/us/app/id1360027026"
 related:
   - launch-monitor-under-1000
   - radar-vs-photometric-launch-monitor
@@ -276,6 +284,32 @@ Garmin Golf is optional if you only use GSPro, which would drop $299.97 from the
 - **SkyTrak+ :** sold out; SkyTrak says it's no longer available.
 - **Trackman 4 and iO, Full Swing KIT, Foresight GCQuad:** above a typical home budget; Full Swing KIT lists at $3,999 on sale at Shop Indoor Golf.
 
+## Which simulator software and balls does each pick need?
+
+**Five of the six picks are on GSPro's list (the GC3 needs FSX for it); the SkyTrak ST MAX is the exception and uses E6 Connect or TGC 2019 through SkyTrak instead.** The plan and ball rules below change your yearly bill more than the software itself, so check them before you choose.
+
+| Pick | Third-party software (Dec 2026) | Plan needed for it | Balls indoors |
+|---|---|---|---|
+| SkyTrak ST MAX | E6 Connect Basic ($300, SkyTrak store), TGC 2019 ($479/yr); not on GSPro's list | Essential $99.99/yr for both | No marked balls or stickers (retailer) |
+| Square Golf | GSPro (listed as "Square (Home)"), Awesome Golf | No annual fee (retailers) | Dotted balls for best spin |
+| Garmin R10 | GSPro, Awesome Golf, E6 Connect (Garmin Basic $300/yr on the App Store) | None for GSPro; Garmin Golf $99.99/yr for Home Tee Hero | Any ball; Garmin says RCT balls improve spin |
+| FlightScope Mevo+ | GSPro, Awesome Golf, TGC 2019, E6 Connect (12 courses included) | None | Metallic dots or RCT balls for indoor spin |
+| Foresight GC3 | GSPro, Awesome Golf | FSX 2020 or FSX Play for GSPro; Foresight Gold for Awesome Golf | No special ball (retailer) |
+| Garmin R50 | GSPro, E6 Connect, Awesome Golf, plus Home Tee Hero on its built-in screen | Garmin Golf $99.99/yr for course play | Any ball |
+
+Software runs from $159.99 a year (Awesome Golf) to $600 (E6 Connect Expanded). Our [golf simulator software cost table](/golf-simulators/golf-simulator-software-cost-table/) lists every plan with its 3-year cost, and the [GSPro vs E6 Connect](/golf-simulators/gspro-vs-e6-connect/) comparison helps you choose between those two. Ball rules for 13 models are in our [launch monitor ball requirements](/launch-monitors/launch-monitor-ball-requirements/) table.
+
+## Can you buy a used launch monitor and keep the plan?
+
+**You can buy one, but don't count on keeping the seller's plan: budget a new plan and, with Foresight, a transfer fee of $250 to $1,000.** Foresight says FSX licenses don't transfer, and SkyTrak applies a membership per account, so a used deal is only cheaper if the unit price leaves room for a fresh plan.
+
+| Brand | How the transfer works | Fee | Plan or software |
+|---|---|---|---|
+| SkyTrak | Detaches the unit under My Devices; you register it to your own account | None stated | SkyTrak's help pages cover moving a plan between your own units, not handing it to a buyer |
+| Foresight / Bushnell | The new owner opens a transfer of ownership ticket with Foresight support | $250 Launch Pro, $500 GC3, $1,000 GCQuad or Falcon (waived if you already own a registered Foresight unit or bought Foresight products or software worth more than the fee) | FSX licenses are non-transferable |
+
+Before you pay, ask the seller to detach or release the unit while you watch, check the serial number against the box, and confirm the device isn't reported lost or stolen: Foresight says it won't support stolen units.
+
 ## Are these launch monitors accurate enough for a home sim?
 
 **Close on ball speed and carry, weaker on spin, and the best evidence is comparisons against a premium reference unit.** MyGolfSpy's 2024 indoor comparisons, against a Foresight GC4, found carry differences from under 1% to about 2.5% for several popular units, and called spin the weak area.
@@ -316,6 +350,7 @@ Treat every accuracy line on a spec sheet as the manufacturer's claim. What deci
 - Your sim software on GSPro's list or the maker's page
 - PC, Mac, iPad or built-in screen
 - Whether the price you see is a sale that ends soon
+- If used: detached from the seller's account, and any transfer fee
 :::
 
 ## The verdict
