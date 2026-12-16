@@ -432,7 +432,7 @@ GolfSimSpecs Editors
 
 Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 4 items, 3 to never-contacted domains (1 email, 2 forms) + 1 follow-up (#44 Adam Young, oldest due). Follow-up #45 American Golfer cancelled (fresh-contact rule, dead). Contacts marked dead today: 2 (#45, #53 Golficity old form tab); 12-13 section closed. Pool: 28 "new" (3 used, 15 rejected, 3 new finds rejected). Slots 5-7 left free: today's candidates (best-X lists and adjacent remodel/design pages added 12-16) were templated lists, UK outlets, retailers or builders with quote forms only, or had no published contact. Still valid if unsent: 12-14 email #54 CE Pro (last day today), 12-15 follow-up #39 TwinCitiesGolf (until 12-17).
 
-### 1. follow-up — Adam Young Golf (adamyounggolf.com, CSV #44)
+### 1. follow-up — Adam Young Golf (adamyounggolf.com, CSV #44) (DRAFTED 2026-12-16)
 To: adam@adamyounggolf.com
 Subject: Reply in thread: Measured vs calculated spin, for your wedge study readers
 
@@ -440,7 +440,7 @@ Hi Adam, just bumping this in case it got buried. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 2. pitch — Extreme How-To (extremehowto.com, CSV #55)
+### 2. pitch — Extreme How-To (extremehowto.com, CSV #55) (DRAFTED 2026-12-16)
 To: chad@extremehowto.com
 Subject: Ceiling height by golfer height for your indoor golf simulator how-to
 
@@ -455,7 +455,7 @@ Could be a useful link next to the ceiling section. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 3. form — BestReviews (bestreviews.com, CSV #56)
+### 3. form — BestReviews (bestreviews.com, CSV #56) (FORM TAB FILLED 2026-12-16)
 Form: https://bestreviews.com/contact-us
 Fields: topic=Other | name=GolfSimSpecs Editors | product or category=Golf launch monitors | email=editors@golfsimspecs.com | subject=(no subject field: the first line of the message is the subject) | message=below
 
@@ -472,7 +472,7 @@ Could help readers check their room before buying. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 4. form — Home To Sight (hometosight.com, CSV #57)
+### 4. form — Home To Sight (hometosight.com, CSV #57) (FORM TAB FILLED 2026-12-16)
 Form: https://hometosight.com/contact/
 Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Ceiling height by golfer height for your small-space simulator list | message=below
 (Form has a "quick check" question: the owner answers it before submitting.)
