@@ -388,58 +388,8 @@ Items removed (2-day rule). #47 ThePricer and #48 Critical Golf form tabs (12-11
 ## 2026-12-12 (ready): CLOSED 2026-12-15
 Items removed (2-day rule). #34 Breaking Eighty follow-up sent 12-12 (last email). #49 Swing Yard form tab (12-12): submission unverifiable, past 2-day window -> dead, no re-contact. #50 Elkstone skipped (dead).
 
-## 2026-12-13 (ready)
-
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf from today: 3 items, all to never-contacted domains (2 emails, 1 form), 0 follow-ups (none due: next are #39-41 on 12-15, #44-45 on 12-16). Contacts marked dead today: 1 (#46 The Left Rough, old form tab); #26 Practical Golf expired_unsent (queued since 12-02). Pool: 21 "new" after refill (17 rejected/used, 16 added). Slots 4-7 left free: today's candidates were already contacted (Projector Central, Home Theater HiFi, Smart Home Hookup, Tom's Guide, Golf Link, Active), AI/listicle farms, venues, or had no published contact (GearBrain, Golf One Daily, Basement Golf, The Mulligan, Talk of the House, Pojo). Still valid if unsent: 12-11 forms #47 ThePricer and #48 Critical Golf (last day today), 12-12 form #49 Swing Yard (until 12-14).
-
-### 1. pitch — The Gentleman's Journal (thegentlemansjournal.com, CSV #51) (SENT 2026-12-13)
-To: contact@thegentlemansjournal.com
-Subject: Space figures for your best golf simulators guide
-
-Hi Rupert,
-
-Your best golf simulators guide gives room depth for six of the nine picks, but none for the SkyTrak+, and the Mevo+ appears as 12 ft in the comparison but 6 to 8 ft behind the ball in its review.
-
-Our free chart lists the published space needs (distance from the ball, ball flight, ceiling) for 23 launch monitors in feet and meters, each sourced to the maker or a retailer, including FlightScope's own Mevo+ setup sheet:
-https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
-
-Could help readers who measure before they buy. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 2. pitch — Austad's Golf (austads.com, CSV #52) (SENT 2026-12-13)
-To: customerservice@austadgolf.com
-Subject: Ceiling height by golfer height for your DIY simulator checklist
-
-Hi Austad's team (for Brady H.),
-
-Your DIY golf simulator checklist gives clear room ranges, from 8 ft net-only setups to 10 ft or more for drivers. The question many buyers still ask is how high their own swing goes, since a 6 ft 3 in golfer needs more clearance than a 5 ft 6 in one.
-
-Our free guide estimates the clear height needed by golfer height, with the formula and assumptions shown:
-https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height/
-
-Could fit next to your ceiling height line. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 3. form — Golficity (golficity.com, CSV #53) (DRAFTED 2026-12-13)
-Form: https://golficity.com/contact-us/
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Three-year plan costs for your budget launch monitor comparison | message=below
-(Form has an image anti-spam captcha: the owner answers it before submitting.)
-
-Hi Frank,
-
-Your budget launch monitor comparison explains each brand's plan well (Rapsodo Premium, Square credits, Mevo Gen 2 packages). Readers weighing the R10 against the MLM2PRO may also want the totals: over three years Rapsodo Premium adds about $600 and Garmin Golf about $300, so the cheapest unit at checkout ranks 4th of 10 once plans are paid.
-
-Our free study lists price plus three years of each brand's plan, with method and sources:
-https://golfsimspecs.com/launch-monitors/launch-monitor-true-cost-study/
-
-Free to cite if it helps. Thanks either way.
-
-GolfSimSpecs Editors
-
-### Décisions pour Lucas
-- Aucune.
+## 2026-12-13 (ready): CLOSED 2026-12-16
+Items removed (2-day rule). #51 Gentleman's Journal and #52 Austad's sent (f/u 12-18). #53 Golficity form tab (12-13): submission unverifiable, past 2-day window -> dead, no re-contact.
 
 ## 2026-12-14 (ready)
 
@@ -478,3 +428,65 @@ GolfSimSpecs Editors
 ### Décisions pour Lucas
 - Prospects golf avec contact publié quasi épuisés (0 neuf aujourd'hui, 1 à 3/jour depuis le 11/12). Options gratuites qui demandent Lucas : (a) afficher les e-mails pro des chaînes YouTube sim du pool (bouton « Afficher l'adresse e-mail » sur YouTube, connecté + captcha), (b) créer des comptes forum (golfsimulatorforum, tigerdroppings, Team Titleist) pour les réponses utiles avec lien. Sans ça, la file golf restera à 0-2 envois/jour.
 
+## 2026-12-16 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 4 items, 3 to never-contacted domains (1 email, 2 forms) + 1 follow-up (#44 Adam Young, oldest due). Follow-up #45 American Golfer cancelled (fresh-contact rule, dead). Contacts marked dead today: 2 (#45, #53 Golficity old form tab); 12-13 section closed. Pool: 28 "new" (3 used, 15 rejected, 3 new finds rejected). Slots 5-7 left free: today's candidates (best-X lists and adjacent remodel/design pages added 12-16) were templated lists, UK outlets, retailers or builders with quote forms only, or had no published contact. Still valid if unsent: 12-14 email #54 CE Pro (last day today), 12-15 follow-up #39 TwinCitiesGolf (until 12-17).
+
+### 1. follow-up — Adam Young Golf (adamyounggolf.com, CSV #44)
+To: adam@adamyounggolf.com
+Subject: Reply in thread: Measured vs calculated spin, for your wedge study readers
+
+Hi Adam, just bumping this in case it got buried. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 2. pitch — Extreme How-To (extremehowto.com, CSV #55)
+To: chad@extremehowto.com
+Subject: Ceiling height by golfer height for your indoor golf simulator how-to
+
+Hi Chad,
+
+John Byczek's indoor golf simulator how-to sets a clear target: 14 ft wide, 18 ft deep, 10 ft ceilings, with 9 to 10 ft as the average golfer's need. Readers with an 8 or 9 ft basement then ask: does my ceiling fit my height?
+
+Our free calculator answers it both ways, in ft and m, with the formula shown. With a 9 ft ceiling, a 1 in mat and a 45 in driver, it puts the tallest golfer at about 5 ft 8 in with 12 in of clearance, or 6 ft 3 in with 6 in:
+https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
+
+Could be a useful link next to the ceiling section. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 3. form — BestReviews (bestreviews.com, CSV #56)
+Form: https://bestreviews.com/contact-us
+Fields: topic=Other | name=GolfSimSpecs Editors | product or category=Golf launch monitors | email=editors@golfsimspecs.com | subject=(no subject field: the first line of the message is the subject) | message=below
+
+Room figures for your best launch monitors guide (for Kevin Luna)
+
+Hi Kevin,
+
+Your best launch monitors guide gives room figures for the SkyTrak+ package (10 ft wide, 8.5 ft ceiling) but not for the Garmin R10, Rapsodo MLM2PRO or Garmin R50, which each need a different distance behind or beside the ball. SkyTrak also now lists the SkyTrak+ as discontinued in favor of the ST MAX.
+
+Our free chart lists the published space needs of 23 launch monitors, those three and the ST MAX included, in feet and meters, each sourced to the maker or a retailer:
+https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
+
+Could help readers check their room before buying. Thanks either way.
+
+GolfSimSpecs Editors
+
+### 4. form — Home To Sight (hometosight.com, CSV #57)
+Form: https://hometosight.com/contact/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Ceiling height by golfer height for your small-space simulator list | message=below
+(Form has a "quick check" question: the owner answers it before submitting.)
+
+Hi Ayan,
+
+Your small-space simulator list is clear that a driver needs about 9.5 ft overhead, and many of your readers work with 8 ft basements. The real figure depends on the golfer: a 5 ft 6 in player and a 6 ft 3 in player need different clearance.
+
+Our free calculator works it out from golfer height, driver length and mat, or runs backwards from a ceiling to the tallest golfer it fits, in ft and m with the formula shown:
+https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
+
+Could sit next to your ceiling note. Thanks either way.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Aucune nouvelle (rappel du 15/12 toujours valable : sans comptes forum ou e-mails YouTube affichés par Lucas, la file golf reste à 1-3 neufs/jour).
