@@ -193,7 +193,7 @@ If you'd buy an extended warranty for a Launch Pro, add it to the Launch Pro row
 
 ## The verdict
 
-Buy the **Foresight GC3** if you'll keep the unit for years and want GSPro: the included year of Gold and 2-year warranty make up much of its $1,504 premium, and it's the current product. Buy the **Bushnell Launch Pro** if the up-front price matters most and Silver's club data is enough, but buy it knowing a major retailer lists it as end of life. For other camera units in the same budget, see our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/).
+Buy the **Foresight GC3** if you'll keep the unit for years and want GSPro: the included year of Gold and 2-year warranty make up much of its $1,504 premium, and it's the current product. Buy the **Bushnell Launch Pro** if the up-front price matters most and Silver's club data is enough, but buy it knowing a major retailer lists it as end of life. For other camera units in the same budget, see our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/). Weighing a camera unit that runs without a PC instead? Our [Garmin R50 vs SkyTrak comparison](/launch-monitors/garmin-r50-vs-skytrak-plus/) covers the R50's all-in-one setup.
 
 :::next[Your next step]
 Compare these two with 28 other units on price, spin and GSPro support.

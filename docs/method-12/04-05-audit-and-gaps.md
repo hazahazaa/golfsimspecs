@@ -59,8 +59,8 @@ Rule applied: **no new page until the existing ones answer the commercial questi
 | Return policy / where to buy a package | New section + table + FAQ in best-golf-simulator-package | **done 2026-12-16** |
 | SkyTrak ST MAX vs SkyTrak+ (SkyTrak program, current product) | New selling page `skytrak-st-max-vs-skytrak-plus`, replaces `skytrak-plus-vs-bushnell-launch-pro` on 12-27 in the calendar (SkyTrak+ is discontinued, so that duel has little future) | writer, 12-27 |
 | Garmin R10 alternatives | already queued 12-21 | writer |
-| Home sim vs sim bar / range: break-even | Phase-1 topic `golf-simulator-vs-driving-range-cost`, move up: original math (cost per hour at 1, 3, 5 sessions a week) | writer, January |
-| Financing (0% offers) | `golf-simulator-financing`: list retailer financing partners from their pages; no financial advice | writer, January |
+| Home sim vs sim bar / range: break-even | Section + break-even table in golf-simulator-cost (bay $30–60/h, MyGolfSpy range $20–80) | **done 2026-12-16** |
+| Financing (0% offers) | Section in golf-simulator-cost (Shop Indoor Golf: Shop Pay/Affirm 0–36%, Bread Pay 0–29.99%, interest example) | **done 2026-12-16** |
 | Club data: who measures what | `launch-monitor-club-data` | writer, January |
 | Used launch monitor + membership transfer | `used-launch-monitor-buying-guide` | writer, January |
 | Installation time | Only if a manufacturer states a figure; never estimate | watch |

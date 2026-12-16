@@ -146,7 +146,7 @@ You also need a cable chain that carries 4K at 60 Hz: BenQ points to HDMI 2.0 as
 | 1080p recommended | RTX 3070 / 3060 Ti | 16GB | 20GB |
 | 4K recommended | RTX 3080 or better | 32GB | 20GB |
 
-On the projector side, BenQ lists the 4K TK700STi at $1,499 and the 4K laser LK936ST at $4,899 on its own pages. Most entry sim packages instead bundle a 1080p short throw: Rain or Shine's R50 SwingBay ships with the Optoma ZW350ST, for example. Our [PC requirements guide](/golf-simulators/golf-simulator-pc-requirements/) prices the build.
+On the projector side, BenQ lists the 4K TK700STi at $1,499 and the 4K laser LK936ST at $4,899 on its own pages. Most entry sim packages instead bundle a 1080p short throw: Rain or Shine's R50 SwingBay ships with the Optoma ZW350ST, for example. Our [PC requirements guide](/golf-simulators/golf-simulator-pc-requirements/) prices the build. Whichever you buy, our [projector mount guide](/sim-setup/golf-simulator-projector-mount/) gives the height and offset math for hanging it.
 
 :::warn[Don't buy a 4K projector for a 1080p PC]
 If your graphics card can't hold 4K at a steady frame rate, you'll either drop the game to 1080p or get stutter. Check the card against GSPro's 4K line, or your software's, before you pay the 4K premium.

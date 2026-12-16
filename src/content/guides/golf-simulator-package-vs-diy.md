@@ -312,7 +312,7 @@ Enclosure size is the part you can't change later. Pick it for your room first. 
 - **Buying the scratch screen to save $589.** Bounce-back and a torn screen cost more than the kit difference.
 - **Forgetting the PC until setup day.** $2,999–$3,199.99 is the biggest surprise line.
 - **Ignoring shipping and freight.** $750 flat at one retailer; oversize items excluded from free shipping at another.
-- **Sizing the enclosure to the package, not the room.** Returns are expensive: SkyTrak, for one, has buyers pay return shipping on studio exchanges.
+- **Sizing the enclosure to the package, not the room.** Returns are expensive: SkyTrak, for one, has buyers pay return shipping on studio exchanges. Retailer restocking fees add 15 to 20% on most orders, up to 30% or more on custom sizes; our [return policy table](/golf-simulators/best-golf-simulator-package/#which-retailer-has-the-friendliest-return-policy-for-a-golf-simulator-package) compares four stores.
 
 :::checklist[Before you buy]{tone="turf"}
 - **Line-item list**: launch monitor, enclosure, screen, frame, projector, mount, mat, landing pad, side nets, software, PC

@@ -91,7 +91,7 @@ Spin rate is the ball's rotation right after impact, in revolutions per minute (
 
 Backspin creates lift. Too little and the ball falls out of the sky early. Too much and it balloons and stops short. Titleist, explaining why it built radar-friendly balls, lists peak height, descent angle, carry, roll out and total distance as the numbers spin affects.
 
-Outdoors, a radar can watch the real ball fly and land, so a spin error gets caught by what it sees. Indoors there is nothing to catch it. A spin read that is off by a few hundred rpm goes straight into the carry figure on your screen. Our guide to [measured vs calculated launch monitor data](/launch-monitors/launch-monitor-measured-vs-calculated-data/) walks through which other numbers get modeled the same way.
+Outdoors, a radar can watch the real ball fly and land, so a spin error gets caught by what it sees. Indoors there is nothing to catch it. A spin read that is off by a few hundred rpm goes straight into the carry figure on your screen. Our guide to [measured vs calculated launch monitor data](/launch-monitors/launch-monitor-measured-vs-calculated-data/) walks through which other numbers get modeled the same way. Our [indoor vs outdoor launch monitor guide](/launch-monitors/launch-monitor-indoor-vs-outdoor/) covers how much ball flight each type needs inside.
 
 ## How do camera launch monitors measure spin?
 

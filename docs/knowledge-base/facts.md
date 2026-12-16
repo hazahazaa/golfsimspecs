@@ -32,3 +32,7 @@
 
 ## Mileseey
 - No standalone simulator launch monitor from Mileseey found (searches 2026-12-16); its golf line is rangefinders and GPS. An Amazon listing shows a GeneSonic Pro GPS speaker "with integrated launch monitor" (not verified, not a sim unit). Weak fit for this site.
+
+## Sim bays and financing (read 2026-12-16)
+- MyGolfSpy (Mar 19, 2026): most US venues $20–80 per bay per hour, per bay not per golfer; memberships $100–500+. No sample size given.
+- Shop Indoor Golf financing page: Shop Pay Installments (Affirm) 0–36% APR; Bread Pay 12/18/24 months, 0–29.99% APR, 0% on 12-month; example 24 × $46.14 at 9.99% per $1,000; commercial leasing 24–60 months.

@@ -8,7 +8,7 @@ image:
   id: "1690288505715-977d41c653d3"
   alt: "Golf club and golf ball resting on short grass"
 published: 2026-11-29
-updated: 2026-11-29
+updated: 2026-12-16
 takeaways:
   - "Using listed prices seen in November 2026, our cheapest real build (radar unit, mat, net, your own tablet) costs <strong>$1,345.98</strong>. A projected garage bay costs <strong>$4,924.84</strong>, a dedicated room <strong>$11,003.93</strong>, a premium 4K room <strong>$21,257.93</strong>."
   - "Launch monitors listed from <strong>$399.99</strong> (Rapsodo MLM2PRO on sale) to <strong>$4,999.99</strong> (Garmin R50). Enclosures ran <strong>$999.95 to $5,104.95</strong>, projectors <strong>$1,499 to $6,104</strong>, golf sim PCs <strong>$1,999 to $3,199.99</strong>."
@@ -106,6 +106,10 @@ sources:
     url: "https://austads.com/products/rapsodo-mlm2-pro-golf-simulator-birdie-package"
   - title: "Carl's Place: Pixel Golf Home Golf Package"
     url: "https://shop.carlofet.com/train-and-entertain-golf-package"
+  - title: "MyGolfSpy: What golfers pay to play simulator golf (bay prices per hour)"
+    url: "https://mygolfspy.com/news-opinion/what-golfers-pay-to-play-simulator-golf/"
+  - title: "Shop Indoor Golf: Financing (Shop Pay Installments, Bread Pay, leasing terms)"
+    url: "https://shopindoorgolf.com/pages/financing"
 related:
   - golf-simulator-package-vs-diy
   - launch-monitor-subscription-costs
@@ -297,6 +301,7 @@ Double the hours or your local rate and it is still less than one month of most 
 - **Forgetting the PC.** If you choose GSPro after buying everything else, add $1,999 to $3,199.99.
 - **Assuming the kit includes pipe.** The $999.95 DIY kit doesn't.
 - **Ignoring freight.** Austad's charges a flat $750 on its package.
+- **Ordering the wrong size.** Restocking fees run 15 to 20% on most orders at the big sim retailers (up to 30% or more on custom sizes), plus return freight you pay.
 - **Pricing year one only.** Bushnell Gold plus GSPro is $849 a year, more than the projector, every year.
 :::
 
@@ -424,6 +429,30 @@ Rapsodo's $599.99 lifetime Premium matches three yearly payments ($599.97), so i
 ::::
 
 Our [package vs DIY guide](/golf-simulators/golf-simulator-package-vs-diy/) lays four packages side by side, line by line. If you'd rather start from finished setups, our [best golf simulator for home](/golf-simulators/best-golf-simulator-for-home/) picks six, from a $499.99 launch monitor bay to a $13,995 unit, by room fit and 3-year cost.
+
+## Is a home golf simulator cheaper than renting a simulator bay?
+
+**At 2 hours a week, a Garmin R10 package pays for itself in about 8 to 15 months against bay rentals of $30 to $60 an hour, and a DIY bay in about 10 to 19 months.** MyGolfSpy puts most US venues at $20 to $80 per bay per hour (March 2026). Below about 1 hour a week, or if friends split the bay, renting stays cheaper for longer.
+
+Our break-even math divides the cost of a home setup by the hourly bay price:
+
+| Home setup | Cost | Break-even at $30/h | At $60/h | At 2 h a week |
+|---|---|---|---|---|
+| Garmin R10 SIG10 package + projector, 3 years of Garmin Golf | $3,889.96 | 130 hours | 65 hours | 33 to 65 weeks |
+| Our DIY garage build, 3 years | $4,956.73 | 165 hours | 83 hours | 42 to 83 weeks |
+| Garmin R50 SwingBay, 3 years of Garmin Golf | $8,298.99 | 277 hours | 138 hours | 69 to 139 weeks |
+
+*Package costs from our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/), December 2026 prices. Venues charge per bay, so a group of four splits the hourly price; a home bay's value also depends on what you could resell it for, which we don't count. Electricity adds under $30 a year (see above).*
+
+## Can you finance a golf simulator?
+
+**Yes: the big sim retailers offer monthly payments, and some plans are 0% APR if you qualify.** Shop Indoor Golf, for example, lists Shop Pay Installments (through Affirm, 0 to 36% APR) and Bread Pay loans over 12, 18 or 24 months (0 to 29.99% APR; as low as 0% on 12-month loans), and commercial leasing for businesses. Terms depend on approval, so read the offer you get, not the banner.
+
+Interest changes the math. Bread Pay's own example is 24 payments of $46.14 at 9.99% APR per $1,000 borrowed, or $1,107.36 in total. On a $4,000 package that is about **$429 of interest**, roughly four years of a Garmin Golf plan. A 0% plan paid on time costs nothing extra. This isn't financial advice; compare the offer with your other options.
+
+:::tip[Count the return fee before you finance]
+If the bay might not fit, the restocking fee is the bigger risk: 15 to 20% on most orders at the big sim retailers, up to 30% or more on custom sizes. Our [retailer return policy table](/golf-simulators/best-golf-simulator-package/#which-retailer-has-the-friendliest-return-policy-for-a-golf-simulator-package) shows what a return would cost you.
+:::
 
 ## How do you choose your budget?
 

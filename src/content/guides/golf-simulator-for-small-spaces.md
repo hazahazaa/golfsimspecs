@@ -120,7 +120,7 @@ Every inch of hitting platform or thick mat comes straight off your clearance. I
 
 ## What fits in a 10 ft wide room?
 
-A **10 ft (3.05 m)** wide room works for one right- or left-hander with the tee offset toward one wall. Carl's Place and MyGolfSpy both give 10 ft as the minimum width. Mixed households need about 14 ft (4.27 m) with a centered tee, so a 10 ft room means one handedness.
+A **10 ft (3.05 m)** wide room works for one right- or left-hander with the tee offset toward one wall. Carl's Place and MyGolfSpy both give 10 ft as the minimum width. Mixed households need about 14 ft (4.27 m) with a centered tee, so a 10 ft room means one handedness. Our [left- and right-handed setup guide](/golf-simulators/golf-simulator-left-and-right-handed/) shows where the tee and launch monitor go in each case.
 
 The math: Carl's Place budgets about **7 ft of swing area** on the golfer's side. In a 10 ft room, that leaves about 3 ft (0.91 m) on the far side for the ball line and a side-mounted launch monitor. SkyTrak's figure is similar: 12 ft generally, plus 1–2 ft when both hands play.
 

@@ -1,0 +1,34 @@
+# Best-X lists and adjacent audiences that cite competitors, not us (method step 10, 2026-12-16)
+
+23 new rows in docs/prospects-pool.csv (added 2026-12-16), deduplicated against prospects-pool, outreach.csv, links-earned and the do-not-contact list. Spam AI listicles on unrelated expired domains (pwice, acfc, digitalnpq, narcosis-the-game, peggyomara, boundbyflame, mayfairfarms…) were skipped on purpose: no editor, no value.
+
+Rules (unchanged): Triumph Gmail only, 1 email + max 1 follow-up, only to a published contact, never claim testing, offer a data point first, link second.
+
+## Pitch A: best-X list (launch monitors, simulators, screens, mats)
+Subject: A room-depth column for your [best launch monitors] list
+
+Hi [name],
+
+[One specific detail you liked in their list.] One thing readers keep asking before buying is whether the unit fits their room. We keep a free chart of where 23 launch monitors sit (distance behind or beside the ball, from the makers' manuals and retailer specs) and the room depth each needs: [URL].
+
+If it's useful for a "how much space" line, feel free to use it. Happy to send the figures for the models on your list.
+
+GolfSimSpecs Editors
+
+## Pitch B: adjacent audiences (garage/basement remodel, home design, man cave, AV integrators)
+Subject: Golf simulator numbers for your [garage remodel] guide
+
+Hi [name],
+
+Golf simulators are now a common ask in [garage/basement] projects, and the first question is always size: ceiling height for a driver swing, width, depth. We publish a free calculator that answers it in feet and meters, with the formula shown: [room size calculator URL]. There's also a part-by-part cost calculator: [cost calculator URL].
+
+If your guide adds a simulator section, those could save your readers a measuring mistake. No strings attached.
+
+GolfSimSpecs Editors
+
+## Asset to use per row
+- Launch monitor lists → /launch-monitors/launch-monitor-space-chart/ or /launch-monitors/launch-monitor-true-cost-study/
+- Simulator / small-space lists → /golf-simulators/golf-simulator-room-size-calculator/ and /golf-simulators/golf-simulator-ceiling-height/
+- Screen / projector lists → /sim-setup/golf-simulator-projector-throw-calculator/ and /sim-setup/impact-screen-materials/
+- Cost / remodel pages → /golf-simulators/golf-simulator-cost-calculator/
+- Software pieces → /golf-simulators/gspro-vs-e6-connect/

@@ -106,7 +106,7 @@ Two mats can share a 2.5 in total height and feel very different, because one is
 
 ## Foam, rubber or gel: which base is easiest on your joints?
 
-The base decides how the mat absorbs a fat shot. SIGPRO builds its Softy on foam and its Super Softy on heavy-duty rubber, Fiberbuilt uses a modular rubber frame with EPS pods, and TrueStrike uses gel under the strike area. All of them say the result is easier on wrists and elbows; none published test data on the pages we read.
+The base decides how the mat absorbs a fat shot. SIGPRO builds its Softy on foam and its Super Softy on heavy-duty rubber, Fiberbuilt uses a modular rubber frame with EPS pods, and TrueStrike uses gel under the strike area. All of them say the result is easier on wrists and elbows; none published test data on the pages we read. What goes under the mat matters too: our [golf simulator flooring guide](/golf-simulators/golf-simulator-flooring/) covers the foam or rubber layer and the moisture barrier.
 
 Treat the specific figures as marketing. Carl's Place's listing says Fiberbuilt's Player Preferred turf "takes in 94.7% of club head vibration," with no test method given. Shop Indoor Golf's guide says cheap, hard mats can lead to sore elbows and wrists. That matches common sense, but it's a seller's claim, not a study.
 
