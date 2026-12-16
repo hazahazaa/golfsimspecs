@@ -264,7 +264,7 @@ No launch monitor fixes a low ceiling. Most retailer room tables assume 9 to 10 
 | Foresight GC3 | $3,999 | Year 1 included; renewal not published | Not calculable | — |
 | Garmin R50 | $4,999.99 | 3 × $99.99 | **$5,299.96** | $6,049.96 |
 
-Garmin Golf is optional if you only use GSPro, which would drop $299.97 from the R10 and R50 lines. For every plan, see [launch monitor subscription costs](/launch-monitors/launch-monitor-subscription-costs/), and for the full chart, our [true cost study](/launch-monitors/launch-monitor-true-cost-study/).
+Garmin Golf is optional if you only use GSPro, which would drop $299.97 from the R10 and R50 lines. For every plan, see [launch monitor subscription costs](/launch-monitors/launch-monitor-subscription-costs/), and for the full chart, our [true cost study](/launch-monitors/launch-monitor-true-cost-study/). To swap GSPro for E6 Connect or Awesome Golf, compare their 3-year prices in the [simulator software cost table](/golf-simulators/golf-simulator-software-cost-table/).
 
 ## Which ones did we leave out, and why?
 

@@ -20,7 +20,7 @@ faqs:
   - q: "What is the cheapest way to build a golf simulator?"
     a: "Skip the projector and enclosure. A Rapsodo MLM2PRO at $399.99 on sale, a SIGPRO 3D mat at $396.99 and a Net Return Mini at $549 total $1,345.98, using the phone or tablet you own. You need room depth: a radar unit behind the ball plus net and ball flight takes about 17.5 to 19.5 ft."
   - q: "Do golf simulators have monthly fees?"
-    a: "Many do, though most bill yearly. Rapsodo Premium was $199.99 a year, SkyTrak plans ran $99.99 to $599.99, and Bushnell Launch Pro tiers $199 or $599. GSPro adds $250 a year. FlightScope says Mevo+ data is free, and Awesome Golf sells a $299.99 lifetime license, so a no-fee setup is possible."
+    a: "Many do, though most bill yearly. Rapsodo Premium was $199.99 a year, SkyTrak plans ran $99.99 to $599.99, and Bushnell Launch Pro tiers $199 or $599. GSPro adds $250 a year. FlightScope says Mevo+ data is free, and Awesome Golf sells a $349.99 lifetime license, so a no-fee setup is possible."
   - q: "Do I need a gaming PC for a golf simulator?"
     a: "Only for PC software such as GSPro, which asks for at least an RTX 3060 graphics card. Golf sim PCs listed at $1,999 (laptop, on sale) to $3,199.99 (4K desktop) at Shop Indoor Golf. E6 Connect and Awesome Golf also run on an iPad, which keeps a starter or garage build PC-free."
   - q: "How much does it cost to run a golf simulator?"
@@ -168,7 +168,7 @@ The 3-year totals include electricity where the build has a projector or PC. Eac
 |---|---|---|---|---|
 | Launch monitor | $399.99 (MLM2PRO, sale) | $4,999.99 (Garmin R50) | Rapsodo, Garmin | Radar vs camera, measured spin, club data |
 | Brand subscription | $0 (Mevo+ data) | $599.99/yr (SkyTrak Elite) | FlightScope, SkyTrak | Course play, club data, third-party access |
-| Third-party sim software | $119.99/yr or $299.99 lifetime (Awesome Golf) | $250/yr (GSPro), $300/yr (E6 Connect Basic) | Awesome Golf, GSPro, FlightScope | Courses, PC vs iPad |
+| Third-party sim software | $159.99/yr or $349.99 lifetime (Awesome Golf, Dec 2026) | $250/yr (GSPro), $300/yr (E6 Connect Basic) | Awesome Golf, GSPro, FlightScope | Courses, PC vs iPad |
 | Hitting net | $549 (Net Return Mini, 5 ft wide) | $1,599 (Net Return Pro XL, 10 ft wide) | Shop Indoor Golf | Width, weight, frame |
 | Enclosure with screen | $999.95 (Carl's DIY kit, pipe extra) | $5,104.95 (Carl's Pro, 15.5 ft wide) | Carl's Place, Rain or Shine Golf | Width, depth, side and top panels |
 | Frame pipe (DIY kit) | About $20 per 10 ft EMT section | Depends on size | Carl's Place blog | Enclosure width and depth |
@@ -273,7 +273,7 @@ GSPro asks for an RTX 3080 or better and 32GB of memory for 4K, which is why the
 | Rapsodo MLM2PRO Premium | $199.99 (1 yr), $329.99 (2 yr), $599.99 lifetime | Needed for measured spin |
 | SkyTrak | $0 Basic; $99.99 Essential; $299.99–$349.99 Core; $599.99 Elite | Course play from Core up |
 | Bushnell Launch Pro | $0; Silver $199; Gold $599 (Bushnell) or $499 (Foresight help) | Gold needed for GSPro |
-| Awesome Golf | $119.99/yr or $299.99 lifetime | Runs on iPad and Windows |
+| Awesome Golf | $159.99/yr or $349.99 lifetime (Dec 2026) | Runs on iPad and Windows |
 | GSPro | $250/yr | Windows only; some brands need a paid tier first |
 | E6 Connect Basic (FlightScope) | $300/yr | Windows or iPad |
 
@@ -338,7 +338,7 @@ Depth check: a net with a radar unit behind the ball takes **17.5 to 19.5 ft (5.
 | Mat | SIGPRO Softy, 4 x 7 ft | $749.99 |
 | Floor | 1/2 in EVA tiles, 180 sq ft | $415.92 |
 | Outlet | Electrician, Angi average | $300 |
-| Software | Awesome Golf lifetime (iPad or Windows) | $299.99 |
+| Software | Awesome Golf lifetime (iPad or Windows) | $299.99 (Nov 2026 sale; $349.99 in Dec) |
 | **Upfront** | | **$4,924.84** |
 | Electricity, 3 years | Projector only, 234 h/yr (250 W assumed) | $31.89 |
 | **3-year total** | | **$4,956.73** |
@@ -393,7 +393,7 @@ Above this, buyers usually move to commercial-grade launch monitors whose prices
 Garmin Golf's price comes from MyGolfSpy, not a Garmin page. Confirm which SkyTrak plans cover the ST MAX before you buy.
 
 :::tip[Lifetime plans break even around year three]
-Rapsodo's $599.99 lifetime Premium matches three yearly payments ($599.97), so it only saves money from year four. Awesome Golf's $299.99 lifetime equals 2.5 years at $119.99. If you might sell the unit within two years, pay yearly.
+Rapsodo's $599.99 lifetime Premium matches three yearly payments ($599.97), so it only saves money from year four. Awesome Golf's $349.99 lifetime equals about 2.2 years at $159.99 (December 2026 prices). If you might sell the unit within two years, pay yearly.
 :::
 
 ## Is a golf simulator package worth it?

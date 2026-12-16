@@ -131,7 +131,7 @@ Garmin's membership, the Foresight+ year bundled with the GC3, and most app-stor
 
 Add the unit price to **three years of the plan you'd actually use**. On that basis, the cheapest setups here land around **$900 to $1,100** over three years and the dearest pass **$5,000**. Here is the worked math. For units listed below $1,000, our [launch monitors under $1,000 comparison](/launch-monitors/launch-monitor-under-1000/) runs the same 3-year math for seven models.
 
-Assumptions: listed unit prices seen in November 2026 (several are sale prices), three full years of the plan, no tax, no balls, no third-party software unless stated. Trials of 30 to 45 days are ignored. SkyTrak prices assume its membership plans apply to the ST MAX; confirm with SkyTrak.
+Assumptions: listed unit prices seen in November 2026 (several are sale prices), three full years of the plan, no tax, no balls, no third-party software unless stated. Trials of 30 to 45 days are ignored. SkyTrak prices assume its membership plans apply to the ST MAX; confirm with SkyTrak. For the software side (GSPro, E6 Connect, Awesome Golf, TGC 2019), see the [golf simulator software cost table](/golf-simulators/golf-simulator-software-cost-table/).
 
 | Setup | Unit price | 3 years of plan | 3-year total |
 |---|---|---|---|

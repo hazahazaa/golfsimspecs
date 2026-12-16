@@ -145,7 +145,7 @@ The MLM2PRO price is tied to a Rapsodo sale that the page says runs November 19 
 | Square Golf | Yes ("Square (Home)") | Not itemized | Yes | Square app, 1,000 course tokens included |
 | Rapsodo MLM2XPRO | Not named (list says MLM2Pro) | Not confirmed | Not confirmed | Rapsodo app and PC app (Studios plan) |
 
-If GSPro is your goal, budget a Windows PC as well; GSPro lists an RTX 3060 graphics card as its 1080p minimum. A reader comment on MyGolfSpy says Rapsodo's new apps work with existing units, but we couldn't confirm the MLM2XPRO's third-party support from a Rapsodo page, so check before you buy it for GSPro. Our [golf simulator software guide](/golf-simulators/golf-simulator-software-guide/) compares the four main programs.
+If GSPro is your goal, budget a Windows PC as well; GSPro lists an RTX 3060 graphics card as its 1080p minimum. A reader comment on MyGolfSpy says Rapsodo's new apps work with existing units, but we couldn't confirm the MLM2XPRO's third-party support from a Rapsodo page, so check before you buy it for GSPro. Our [golf simulator software guide](/golf-simulators/golf-simulator-software-guide/) compares the four main programs. Software prices, from $159.99 a year (Awesome Golf) to $600 (E6 Connect Expanded), are compared over three years in our [simulator software cost table](/golf-simulators/golf-simulator-software-cost-table/).
 
 ## How much room does each budget launch monitor need?
 

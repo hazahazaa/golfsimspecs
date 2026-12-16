@@ -1,22 +1,22 @@
 ---
 title: "Golf Simulator Software Compared: Costs and Specs (2026)"
 h1: "Golf Simulator Software Guide: GSPro, E6 Connect, Awesome Golf and TGC 2019 Compared"
-description: "GSPro costs $250 a year, Awesome Golf $119.99, E6 Connect Basic $300 and TGC 2019 $479 via SkyTrak. Compare launch monitor support, PC and iPad needs."
+description: "GSPro costs $250 a year, Awesome Golf $159.99, E6 Connect Basic $300 and TGC 2019 $479 via SkyTrak. Compare launch monitor support, PC and iPad needs."
 hub: golf-simulators
 kind: comparison
 image:
   id: "1591491680738-eae9159fced6"
   alt: "Golfer teeing off next to a pond on a parkland course"
 published: 2026-11-29
-updated: 2026-12-03
+updated: 2026-12-16
 takeaways:
-  - "Listed yearly prices seen in November 2026: <strong>$119.99</strong> Awesome Golf, <strong>$250</strong> GSPro, <strong>$300 to $600</strong> E6 Connect (through FlightScope or SkyTrak), <strong>$479</strong> TGC 2019 (through SkyTrak)."
+  - "Listed yearly prices (Nov to Dec 2026): <strong>$159.99</strong> Awesome Golf, <strong>$250</strong> GSPro, <strong>$300 to $600</strong> E6 Connect (through FlightScope or SkyTrak), <strong>$479</strong> TGC 2019 (through SkyTrak)."
   - "<strong>GSPro and TGC 2019 run on Windows only.</strong> E6 Connect runs on Windows and iPad. Awesome Golf runs on Windows, Mac, iPad, Android and ChromeOS."
   - "Your launch monitor plan often comes on top: Rapsodo needs <strong>Premium</strong> and Foresight/Bushnell need <strong>Gold</strong> before third-party software will connect."
   - "Hardware gap: GSPro asks for an <strong>RTX 3060</strong> as its 1080p minimum; Awesome Golf says <strong>integrated graphics</strong> are enough."
 faqs:
   - q: "What is the best golf simulator software for beginners?"
-    a: "For most beginners, Awesome Golf is the easiest start. It costs $119.99 a year or $299.99 for lifetime in the US (seen November 2026), has a 14-day free trial, and runs on an iPad or a laptop with integrated graphics. You can move to GSPro later if you want realistic course play and own a Windows gaming PC."
+    a: "For most beginners, Awesome Golf is the easiest start. It costs $159.99 a year or $349.99 for lifetime in the US (December 2026; a November sale cut that to $119.99 and $299.99), has a 14-day free trial, and runs on an iPad or a laptop with integrated graphics. You can move to GSPro later if you want realistic course play and own a Windows gaming PC."
   - q: "Does GSPro work on a Mac or iPad?"
     a: "No. GSPro's own site says it is available only for Windows 10 and 11 PCs, with no macOS or iOS version. If you only own a Mac or iPad, look at Awesome Golf, which runs on macOS and iPadOS, or E6 Connect, which runs on iPad and Windows."
   - q: "Is TGC 2019 still available?"
@@ -78,7 +78,7 @@ Your launch monitor measures the shot; golf simulator software decides where the
 
 ::::picks
 :::pick[Go Awesome Golf if…]{tone="screen" badge="For iPad, Mac or a laptop"}
-- You want the lowest entry cost: **$119.99 a year** or **$299.99** lifetime
+- You want the lowest entry cost: **$159.99 a year** or **$349.99** lifetime
 - You'll run it on an **iPad**, a Mac or a PC with **integrated graphics**
 - Family games matter more than tour-level course realism
 :::
@@ -91,7 +91,7 @@ Your launch monitor measures the shot; golf simulator software decides where the
 ::::
 
 :::stats
-- **$119.99/yr** Awesome Golf, the cheapest annual plan here
+- **$159.99/yr** Awesome Golf, the cheapest annual plan here
 - **$250/yr** GSPro, Windows 10 or 11 only
 - **33** launch monitors GSPro lists as officially supported
 - **14 days** Awesome Golf free trial
@@ -99,18 +99,18 @@ Your launch monitor measures the shot; golf simulator software decides where the
 
 ## How much does golf simulator software cost per year?
 
-Listed prices seen in November 2026 run from **$119.99 a year** (Awesome Golf) to **$600 a year** (E6 Connect Expanded through FlightScope). Prices change, often during sales, so confirm at checkout. E6 Connect and TGC 2019 are sold through launch monitor brands, so the price depends on which unit you own.
+Listed prices seen in November and December 2026 run from **$159.99 a year** (Awesome Golf) to **$600 a year** (E6 Connect Expanded through FlightScope). Prices change, often during sales, so confirm at checkout. E6 Connect and TGC 2019 are sold through launch monitor brands, so the price depends on which unit you own.
 
 | Software | Price seen Nov 2026 | Courses listed | Platforms | Notes |
 |---|---|---|---|---|
-| Awesome Golf | $14.99/month, $119.99/yr (listed as down from $159.99), $299.99 lifetime | Not stated | Windows, macOS, ChromeOS, iPad/iPhone, Android | 14-day trial; license tied to your launch monitor, not your device |
+| Awesome Golf | $14.99/month, $159.99/yr, $349.99 lifetime (Dec 2026; $119.99 and $299.99 on sale in Nov) | Not stated | Windows, macOS, ChromeOS, iPad/iPhone, Android | 14-day trial; license tied to your launch monitor, not your device |
 | GSPro | $250/yr | 2,500+ community courses | Windows 10/11 only | No lifetime option for new buyers |
 | E6 Connect Basic (FlightScope) | $300/yr | 27 standard + 12 rotating, 17 practice areas | Windows, iPad | Mevo+ includes a 12-course license |
 | E6 Connect Expanded (FlightScope) | $600/yr | 90+ courses, 17 practice areas | Windows, iPad | — |
 | E6 Connect Basic (SkyTrak) | $300 | Not itemized | Windows, iPad | Needs an active SkyTrak Essential plan |
 | TGC 2019 (SkyTrak) | $479/yr | 170,000+ (SkyTrak's figure) | Windows only | Needs an active SkyTrak Essential plan |
 
-The App Store listing for Awesome Golf shows the annual plan at $159.99 while the maker's pricing page shows $119.99; buying inside the app is where the final price appears. TruGolf also sells **E6 Connect Home** as a one-time **$1,000** license, but only for its own Apogee launch monitors.
+Awesome Golf's pricing page and the App Store both showed $159.99 a year in December 2026, after a November sale at $119.99; buying inside the app is where the final price appears. TruGolf also sells **E6 Connect Home** as a one-time **$1,000** license, but only for its own Apogee launch monitors.
 
 ## Which launch monitors work with each software?
 
@@ -151,19 +151,19 @@ If you'll run 4K, plan on a step up: GSPro asks for an RTX 3080 and 32GB, and Sk
 
 ## What does each software cost over 3 years?
 
-Multiply the yearly fee by three and add your launch monitor's required plan. At November 2026 list prices, three years of software alone run from **$299.99** (Awesome Golf lifetime) to **$1,800** (E6 Connect Expanded).
+Multiply the yearly fee by three and add your launch monitor's required plan. At November 2026 list prices, three years of software alone run from **$349.99** (Awesome Golf lifetime, December 2026 price) to **$1,800** (E6 Connect Expanded).
 
 | Setup | Software, 3 years | Brand plan needed | 3-year total |
 |---|---|---|---|
-| Awesome Golf lifetime, Garmin R10 | $299.99 | None for Awesome Golf | **$299.99** |
-| Awesome Golf annual, Garmin R10 | 3 × $119.99 = $359.97 | None for Awesome Golf | **$359.97** |
+| Awesome Golf lifetime, Garmin R10 | $349.99 | None for Awesome Golf | **$349.99** |
+| Awesome Golf annual, Garmin R10 | 3 × $159.99 = $479.97 | None for Awesome Golf | **$479.97** |
 | GSPro, FlightScope Mevo+ | 3 × $250 = $750 | Mevo+ core data is free | **$750** |
 | GSPro, Rapsodo MLM2PRO | $750 | Premium 3 × $199.99 = $599.97 | **$1,349.97** |
 | E6 Connect Basic, Mevo+ | 3 × $300 = $900 | None | **$900** |
 | TGC 2019, SkyTrak | 3 × $479 = $1,437 | Essential 3 × $99.99 = $299.97 | **$1,736.97** |
 | E6 Connect Expanded, Mevo+ | 3 × $600 = $1,800 | None | **$1,800** |
 
-Assumptions: list prices seen in November 2026, no renewal price changes, no tax. Rapsodo also sells a $599.99 lifetime Premium plan, which changes the MLM2PRO line to the same $1,349.97 over three years and less after that.
+Assumptions: list prices seen in November 2026, no renewal price changes, no tax. Rapsodo also sells a $599.99 lifetime Premium plan, which changes the MLM2PRO line to the same $1,349.97 over three years and less after that. All ten software plans, with platforms, course counts and required launch monitor plans, sit in one sortable [golf simulator software cost table](/golf-simulators/golf-simulator-software-cost-table/).
 
 :::tip[Start with the trial, then buy the long plan]
 Awesome Golf offers 14 days free. Run it on the device you already own before you buy a gaming PC: if the graphics feel good enough on an iPad, you've saved the price of a graphics card.
@@ -189,7 +189,7 @@ Awesome Golf offers 14 days free. Run it on the device you already own before yo
 
 ::::proscons
 :::pros[What we like about Awesome Golf]
-- Lowest prices: **$119.99/yr** or **$299.99** lifetime
+- Lowest prices: **$159.99/yr** or **$349.99** lifetime
 - Runs on iPad, Mac, Android and light Windows laptops
 - License follows your launch monitor across devices
 :::

@@ -1,0 +1,232 @@
+---
+import Base from '../../layouts/Base.astro';
+import Crumbs from '../../components/Crumbs.astro';
+import AuthorBox from '../../components/AuthorBox.astro';
+import ShareWidget from '../../components/ShareWidget.astro';
+import { EDITORIAL } from '../../data/site';
+import Mark from '../../components/Mark.astro';
+import { articleSchema, breadcrumbSchema, faqSchema, abs } from '../../lib/schema';
+import { unsplash } from '../../lib/img';
+import { liveGuides, guideUrl } from '../../lib/content';
+
+const IMG = { id: '1782936429929-52afffb78e04', alt: 'Golf ball sitting on a tee in green grass' };
+const hero = unsplash(IMG.id, 1200, 675);
+
+const path = '/golf-simulators/golf-simulator-software-cost-table/';
+const h1 = 'Golf Simulator Software Cost Table: GSPro, E6 Connect, Awesome Golf and TGC 2019 Over 3 Years';
+const title = 'Golf Simulator Software Cost: 3-Year Price Table (2026)';
+const description =
+  'Golf simulator software costs $159.99 to $600 a year: GSPro $250, E6 Connect $300 to $600, Awesome Golf $159.99. 3-year cost and required plans, Dec 2026.';
+const published = new Date('2026-12-16');
+const updated = new Date('2026-12-16');
+const crumbs = [
+  { name: 'Golf Simulators', href: '/golf-simulators/' },
+  { name: 'Golf simulator software cost table', href: path },
+];
+
+const RELATED = ['golf-simulator-software-guide', 'gspro-vs-e6-connect', 'launch-monitor-subscription-costs', 'golf-simulator-cost', 'best-launch-monitor-for-home-simulator'];
+const live = await liveGuides();
+const related = RELATED.map((s) => live.find((g) => g.id === s)).filter(Boolean) as typeof live;
+
+interface Row { sw: string; seller: string; price: string; billing: string; platforms: string; courses: string; needs: string; three: number | null; threeNote: string }
+// Prices seen on maker/store pages, Nov 15 to Dec 16 2026. 3-year = software only (brand plans listed in "Also needed").
+const ROWS: Row[] = [
+  { sw: 'Awesome Golf (lifetime)', seller: 'Awesome Golf', price: '$349.99 once', billing: 'One-time', platforms: 'Windows, macOS, iPad/iPhone, Android, ChromeOS', courses: 'Not stated', needs: 'Rapsodo Premium, Bushnell or Foresight Gold on those devices', three: 349.99, threeNote: '1 × $349.99' },
+  { sw: 'Awesome Golf (annual)', seller: 'Awesome Golf', price: '$159.99/yr', billing: 'Yearly', platforms: 'Windows, macOS, iPad/iPhone, Android, ChromeOS', courses: 'Not stated', needs: 'Same as above', three: 479.97, threeNote: '3 × $159.99' },
+  { sw: 'Awesome Golf (monthly)', seller: 'Awesome Golf', price: '$14.99/mo', billing: 'Monthly', platforms: 'Windows, macOS, iPad/iPhone, Android, ChromeOS', courses: 'Not stated', needs: 'Same as above', three: 539.64, threeNote: '36 × $14.99' },
+  { sw: 'GSPro', seller: 'GSPro', price: '$250/yr', billing: 'Yearly (lifetime no longer sold)', platforms: 'Windows 10/11 only', courses: '2,500+ community courses', needs: 'Rapsodo Premium, Bushnell Gold, Uneekor Pro, Foresight FSX 2020 or FSX Play on those devices', three: 750, threeNote: '3 × $250' },
+  { sw: 'E6 Connect Rapsodo Basic', seller: 'App Store', price: '$250/yr', billing: 'Yearly', platforms: 'iPad/iPhone', courses: 'Not itemized', needs: 'Rapsodo Premium', three: 750, threeNote: '3 × $250' },
+  { sw: 'E6 Connect Basic (FlightScope)', seller: 'FlightScope', price: '$300/yr', billing: 'Yearly', platforms: 'Windows, iPad', courses: '27 standard + 12 rotating (FlightScope, Nov 2026)', needs: 'None (Mevo+ already includes 12 courses)', three: 900, threeNote: '3 × $300' },
+  { sw: 'E6 Connect Garmin Basic', seller: 'App Store', price: '$300/yr', billing: 'Yearly', platforms: 'iPad/iPhone', courses: 'Not itemized', needs: 'None stated', three: 900, threeNote: '3 × $300' },
+  { sw: 'E6 Connect Basic (SkyTrak)', seller: 'SkyTrak', price: '$300', billing: 'Term not stated on the page', platforms: 'Windows, iPad', courses: 'Not itemized', needs: 'SkyTrak Essential ($99.99/yr)', three: null, threeNote: 'term not stated' },
+  { sw: 'TGC 2019 (SkyTrak)', seller: 'SkyTrak', price: '$479/yr', billing: 'Yearly', platforms: 'Windows only', courses: '150,000 to 170,000+ (SkyTrak pages differ)', needs: 'SkyTrak Essential ($99.99/yr)', three: 1437, threeNote: '3 × $479' },
+  { sw: 'E6 Connect Expanded (FlightScope)', seller: 'FlightScope', price: '$600/yr', billing: 'Yearly', platforms: 'Windows, iPad', courses: '90+ (FlightScope, Nov 2026)', needs: 'None', three: 1800, threeNote: '3 × $600' },
+];
+const money = (v: number) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 });
+
+interface Combo { setup: string; sw: string; plan: string; total: string }
+const COMBOS: Combo[] = [
+  { setup: 'Garmin R10 + Awesome Golf lifetime', sw: '$349.99', plan: 'None needed for Awesome Golf', total: '$349.99' },
+  { setup: 'FlightScope Mevo+ + GSPro', sw: '3 × $250 = $750', plan: '$0 (Mevo+ data is free)', total: '$750' },
+  { setup: 'FlightScope Mevo+ + included E6 courses', sw: '$0 (12 courses)', plan: '$0', total: '$0' },
+  { setup: 'FlightScope Mevo+ + E6 Connect Basic', sw: '3 × $300 = $900', plan: '$0', total: '$900' },
+  { setup: 'Rapsodo MLM2PRO + GSPro', sw: '$750', plan: 'Premium 3 × $199.99 = $599.97', total: '$1,349.97' },
+  { setup: 'Rapsodo MLM2PRO + GSPro, Premium lifetime', sw: '$750', plan: 'Premium lifetime $599.99', total: '$1,349.99' },
+  { setup: 'SkyTrak ST MAX + TGC 2019', sw: '3 × $479 = $1,437', plan: 'Essential 3 × $99.99 = $299.97', total: '$1,736.97' },
+  { setup: 'Bushnell Launch Pro + GSPro', sw: '$750', plan: 'Gold 3 × $499 to $599 = $1,497 to $1,797', total: '$2,247 to $2,547' },
+];
+
+const faqs = [
+  {
+    q: 'How much does golf simulator software cost per year?',
+    a: 'Between $159.99 and $600 a year for the main titles in December 2026: Awesome Golf $159.99, GSPro $250, E6 Connect Basic $300, TGC 2019 through SkyTrak $479 and E6 Connect Expanded $600. Awesome Golf is the only one here still sold as a lifetime license, at $349.99.',
+  },
+  {
+    q: 'What is the cheapest golf simulator software over three years?',
+    a: 'Free bundled courses come first: FlightScope includes 12 E6 Connect courses with the Mevo+. Among paid titles, Awesome Golf lifetime at $349.99 is cheapest over three years, then Awesome Golf annual at $479.97. GSPro costs $750 over three years, but its 2,500+ community courses make it the cheapest per course.',
+  },
+  {
+    q: 'Do I need a launch monitor subscription on top of the software?',
+    a: 'Often, yes. GSPro lists Rapsodo Premium for the MLM2PRO, Bushnell Gold for the Launch Pro, a Uneekor Pro package for Uneekor units and FSX 2020 or FSX Play for Foresight units. SkyTrak needs an Essential plan ($99.99 a year) for E6 Connect and TGC 2019. Garmin and FlightScope Mevo+ connect to GSPro without a paid brand plan.',
+  },
+  {
+    q: 'Does GSPro still sell a lifetime license?',
+    a: 'No. GSPro\'s site says the lifetime add-on is no longer available, although existing lifetime licenses keep working. New buyers pay $250 a year. Refund requests must be made within 7 days of a direct purchase, minus a $15 processing fee, and purchases through Foresight or Bushnell do not qualify.',
+  },
+  {
+    q: 'Which simulator software runs on a Mac or iPad?',
+    a: 'Awesome Golf runs on macOS, iPad, iPhone, Android, ChromeOS and Windows. E6 Connect runs on Windows and iPad. GSPro and TGC 2019 are Windows-only, so a Mac owner needs a Windows PC or a Windows install that the maker supports to use them.',
+  },
+];
+const schema = [
+  articleSchema({ title, description, path, published, updated, section: 'Golf Simulators', image: hero }),
+  breadcrumbSchema(crumbs),
+  faqSchema(faqs),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: h1,
+    description,
+    url: abs(path),
+    creator: { '@type': 'Organization', name: EDITORIAL.name },
+    dateModified: updated.toISOString().slice(0, 10),
+    license: abs('/terms/'),
+  },
+];
+---
+<Base title={title} description={description} type="article" schema={schema} published={published.toISOString()} modified={updated.toISOString()} image={hero}>
+  <div class="wrap tracer">
+    <Crumbs items={crumbs} />
+    <header class="art-head">
+      <a class="kicker" href="/golf-simulators/">Data</a>
+      <h1>{h1}</h1>
+      <p class="dek">{description}</p>
+      <div class="meta">
+        <span class="who"><span class="avatar"><Mark id="by" /></span><span>By <a href={`/${EDITORIAL.slug}/`}>{EDITORIAL.name}</a></span></span>
+        <span>Updated <time datetime={updated.toISOString()}>December 16, 2026</time></span>
+        <a href="/how-we-research/">How we research</a>
+      </div>
+    </header>
+    <figure class="tool-hero" style="margin: 22px 0 0">
+      <img src={unsplash(IMG.id, 1200, 520)} alt={IMG.alt} width="1200" height="520" loading="eager" style="width:100%;height:auto;border-radius:12px" />
+    </figure>
+    <article class="prose" style="max-width: 980px; margin-top: 28px">
+      <p><strong>Short answer:</strong> golf simulator software costs <strong>$159.99 to $600 a year</strong> in December 2026. Over three years that is <strong>$349.99</strong> (Awesome Golf lifetime) to <strong>$1,800</strong> (E6 Connect Expanded), before any launch monitor plan the software needs. GSPro, the Windows favorite with 2,500+ community courses, costs <strong>$750</strong> over three years. Click a column header to sort.</p>
+
+      <div class="table-wrap">
+        <table id="swtable">
+          <thead>
+            <tr>
+              <th><button type="button" data-k="0">Software</button></th>
+              <th><button type="button" data-k="1">Sold by</button></th>
+              <th>Price</th>
+              <th>Billing</th>
+              <th>Platforms</th>
+              <th>Courses</th>
+              <th>Also needed</th>
+              <th><button type="button" data-k="7" data-num="1">3-year software cost</button></th>
+            </tr>
+          </thead>
+          <tbody>
+            {ROWS.map((r) => (
+              <tr>
+                <td data-v={r.sw}><strong>{r.sw}</strong></td>
+                <td data-v={r.seller}>{r.seller}</td>
+                <td>{r.price}</td>
+                <td>{r.billing}</td>
+                <td>{r.platforms}</td>
+                <td>{r.courses}</td>
+                <td>{r.needs}</td>
+                <td data-v={r.three ?? 999999}>{r.three === null ? 'not calculable' : money(r.three)} <small>({r.threeNote})</small></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Listed prices on the makers' and stores' pages, seen November 15 to December 16, 2026; SkyTrak shows its E6 and TGC prices as sale prices, and Awesome Golf ran a sale at $119.99/yr and $299.99 lifetime in November 2026. FlightScope's E6 prices are confirmed on the App Store (Basic 12 months $300, Expanded $600). "Also needed" lists the launch monitor plans that GSPro, Awesome Golf or SkyTrak name as required; check your own device. Desk research, no hands-on testing.</p>
+
+      <h2>What does software cost with the launch monitor plan it needs?</h2>
+      <p>The software price is only half the bill when your launch monitor locks simulator links behind its own plan. A Rapsodo MLM2PRO owner pays about <strong>$1,350</strong> over three years for GSPro plus Premium, while a Mevo+ owner pays <strong>$750</strong> for the same software.</p>
+      <div class="table-wrap">
+        <table class="combo">
+          <thead><tr><th>Setup</th><th>Software, 3 years</th><th>Brand plan, 3 years</th><th>3-year total</th></tr></thead>
+          <tbody>
+            {COMBOS.map((c) => (<tr><td><strong>{c.setup}</strong></td><td>{c.sw}</td><td>{c.plan}</td><td><strong>{c.total}</strong></td></tr>))}
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Brand plans: Rapsodo Premium $199.99/yr or $599.99 lifetime; SkyTrak Essential $99.99/yr; Bushnell Launch Pro Gold $599 (Bushnell) or $499 (Foresight help page). Launch monitor prices are not included; see the <a href="/launch-monitors/launch-monitor-price-comparison/">launch monitor price comparison</a> for those.</p>
+
+      <h2>What the table tells you</h2>
+      <ul>
+        <li><strong>Lifetime wins after year two.</strong> Awesome Golf lifetime ($349.99) costs less than its annual plan from year three on ($479.97).</li>
+        <li><strong>Per course, GSPro is cheapest by far.</strong> $250 ÷ 2,500 courses is about $0.10 per course per year, against about $7.69 for E6 Connect Basic ($300 ÷ 39). Our <a href="/golf-simulators/gspro-vs-e6-connect/">GSPro vs E6 Connect</a> comparison covers the trade-offs.</li>
+        <li><strong>Your launch monitor decides the shortlist.</strong> SkyTrak is not on GSPro's official list (December 2026), so SkyTrak owners choose between E6 Connect and TGC 2019. Check support per model in the <a href="/golf-simulators/golf-simulator-software-guide/">golf simulator software guide</a>.</li>
+        <li><strong>Plans add up.</strong> The <a href="/launch-monitors/launch-monitor-subscription-costs/">launch monitor subscription costs</a> guide lists every brand plan; the <a href="/golf-simulators/golf-simulator-cost-calculator/">golf simulator cost calculator</a> adds software to a full build.</li>
+      </ul>
+
+      {related.length > 0 && (
+        <>
+          <h2>Related guides</h2>
+          <ul>
+            {related.map((g) => <li><a href={guideUrl(g)}>{g.data.h1}</a></li>)}
+          </ul>
+        </>
+      )}
+
+      <ShareWidget title="Golf simulator software cost table" kind="table" height={640} />
+
+      <section class="faq">
+        <h2 id="faq">Frequently asked questions</h2>
+        {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </section>
+      <AuthorBox />
+      <section class="sources">
+        <h2>Sources</h2>
+        <ol>
+          <li><a href="https://gsprogolf.com/" rel="nofollow noopener" target="_blank">GSPro: Pricing, platform, refund policy</a></li>
+          <li><a href="https://www.awesome-golf.com/en/docs/reference/licenses/pricing" rel="nofollow noopener" target="_blank">Awesome Golf: License pricing</a></li>
+          <li><a href="https://www.awesome-golf.com/en/docs/reference/licenses/with-launch-monitor" rel="nofollow noopener" target="_blank">Awesome Golf: Licenses with a launch monitor</a></li>
+          <li><a href="https://flightscope.com/product/e6-connect-basic-subscription" rel="nofollow noopener" target="_blank">FlightScope: E6 Connect Basic subscription</a></li>
+          <li><a href="https://flightscope.com/product/e6-connect-expanded-subscription" rel="nofollow noopener" target="_blank">FlightScope: E6 Connect Expanded subscription</a></li>
+          <li><a href="https://flightscope.com/products/mevo-plus" rel="nofollow noopener" target="_blank">FlightScope: Mevo+ (12 E6 courses included)</a></li>
+          <li><a href="https://apps.apple.com/us/app/id1360027026" rel="nofollow noopener" target="_blank">App Store: E6 Connect (FlightScope, Garmin and Rapsodo plan prices)</a></li>
+          <li><a href="https://skytrakgolf.com/collections/all-products/products/e6-connect-basic" rel="nofollow noopener" target="_blank">SkyTrak: E6 Connect Basic</a></li>
+          <li><a href="https://SkyTrakGolf.com/products/the-golf-club-2019" rel="nofollow noopener" target="_blank">SkyTrak: The Golf Club 2019</a></li>
+          <li><a href="https://www.skytrakgolf.com/membership" rel="nofollow noopener" target="_blank">SkyTrak: Membership plans</a></li>
+          <li><a href="https://rapsodo.com/pages/golf-subscriptions" rel="nofollow noopener" target="_blank">Rapsodo: Golf subscriptions</a></li>
+          <li><a href="https://www.bushnellgolf.com/launch-monitors/launch-pro" rel="nofollow noopener" target="_blank">Bushnell Golf: Launch Pro memberships</a></li>
+        </ol>
+      </section>
+    </article>
+  </div>
+  <style>
+    .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--rule); border-radius: 10px; max-width: 100%; margin: 20px 0 8px; }
+    .prose .table-wrap table { display: table; margin: 0; min-width: 900px; font-size: 0.9rem; }
+    .table-wrap th, .table-wrap td { vertical-align: top; padding: 9px 10px; }
+    .table-wrap tbody tr:nth-child(even) { background: var(--zebra); }
+    .table-wrap th button { font: inherit; font-weight: 700; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; white-space: nowrap; }
+    .table-wrap th button::after { content: ' ↕'; color: var(--text-3); font-weight: 400; }
+    .table-wrap small { color: var(--text-3); }
+    .prose p.note { font-family: var(--ui); font-size: 13px; color: var(--text-3); }
+    .prose .table-wrap table.combo { min-width: 640px; }
+  </style>
+  <script is:inline>
+    (function () {
+      var t = document.getElementById('swtable'), body = t.tBodies[0], dir = {};
+      t.querySelectorAll('th button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var k = +b.getAttribute('data-k'), num = b.hasAttribute('data-num');
+          dir[k] = !dir[k];
+          var rows = Array.prototype.slice.call(body.rows);
+          rows.sort(function (a, c) {
+            var x = a.cells[k].getAttribute('data-v'), y = c.cells[k].getAttribute('data-v');
+            var r = num ? (+x - +y) : x.localeCompare(y);
+            return dir[k] ? r : -r;
+          });
+          rows.forEach(function (r) { body.appendChild(r); });
+        });
+      });
+    })();
+  </script>
+</Base>

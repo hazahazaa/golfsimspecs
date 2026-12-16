@@ -36,3 +36,4 @@
 ## Sim bays and financing (read 2026-12-16)
 - MyGolfSpy (Mar 19, 2026): most US venues $20–80 per bay per hour, per bay not per golfer; memberships $100–500+. No sample size given.
 - Shop Indoor Golf financing page: Shop Pay Installments (Affirm) 0–36% APR; Bread Pay 12/18/24 months, 0–29.99% APR, 0% on 12-month; example 24 × $46.14 at 9.99% per $1,000; commercial leasing 24–60 months.
+- 2026-12-16: Awesome Golf regular US price $14.99/mo, $159.99/yr, $349.99 lifetime (pricing page, updated 2026-12-02); Nov 2026 sale was $119.99/$299.99. Guides and the cost calculator now use the regular price (golf-simulator-cost worked build 2 keeps $299.99, labeled as the Nov sale). FlightScope E6 pages now show course bundles ($250/12 courses, $100/8); E6 Basic $300 / Expanded $600 confirmed on the App Store. SkyTrak lists E6 Basic $300 (term not stated) and TGC 2019 $479 as sale prices. New data page: /golf-simulators/golf-simulator-software-cost-table/.

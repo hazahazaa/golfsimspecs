@@ -155,7 +155,7 @@ GSPro also asks for a stable internet connection and Ethernet or Bluetooth, depe
 GSPro conditions are from GSPro's own pricing section; E6 rows come from the maker or seller pages listed in sources. TruGolf names Garmin, Rapsodo and FlightScope as compatible and says over 18 monitors work, without a full list. If you haven't chosen a unit yet, our [best launch monitor for a home simulator](/launch-monitors/best-launch-monitor-for-home-simulator/) marks GSPro support for each pick.
 
 :::warn[Check the brand plan before you count on GSPro]
-GSPro's $250 isn't always the whole bill. Rapsodo needs Premium ($199.99/yr), Bushnell needs a Gold plan and Uneekor a Pro package before GSPro connects. Add that to the 3-year math, or the cheaper software can end up the dearer setup.
+GSPro's $250 isn't always the whole bill. Rapsodo needs Premium ($199.99/yr), Bushnell needs a Gold plan and Uneekor a Pro package before GSPro connects. Add that to the 3-year math, or the cheaper software can end up the dearer setup. Our [simulator software cost table](/golf-simulators/golf-simulator-software-cost-table/) adds those plans to GSPro, E6, Awesome Golf and TGC 2019 for you.
 :::
 
 ## Which has better courses and features?
@@ -210,7 +210,7 @@ Many launch monitors include a starter E6 license (Mevo+, X3C, Full Swing KIT), 
 
 ## The verdict
 
-If you have a **Windows gaming PC and a supported launch monitor**, GSPro is the better value: $250 a year for a library that dwarfs E6's, $750 over three years. If you play on an **iPad**, own a **SkyTrak**, or got an **E6 license with your unit**, E6 Connect is the practical choice, and Basic at $300 a year is enough to start. Want more options, including Awesome Golf at $119.99 a year? Our [golf simulator software guide](/golf-simulators/golf-simulator-software-guide/) compares four programs. Software support also splits the bundles: GSPro doesn't list SkyTrak, which matters for the ST MAX package in our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/).
+If you have a **Windows gaming PC and a supported launch monitor**, GSPro is the better value: $250 a year for a library that dwarfs E6's, $750 over three years. If you play on an **iPad**, own a **SkyTrak**, or got an **E6 license with your unit**, E6 Connect is the practical choice, and Basic at $300 a year is enough to start. Want more options, including Awesome Golf at $159.99 a year? Our [golf simulator software guide](/golf-simulators/golf-simulator-software-guide/) compares four programs. Software support also splits the bundles: GSPro doesn't list SkyTrak, which matters for the ST MAX package in our [golf simulator package comparison](/golf-simulators/best-golf-simulator-package/).
 
 :::next[Your next step]
 Price the whole setup, software included, before you subscribe.
