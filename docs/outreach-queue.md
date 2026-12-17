@@ -391,42 +391,11 @@ Items removed (2-day rule). #34 Breaking Eighty follow-up sent 12-12 (last email
 ## 2026-12-13 (ready): CLOSED 2026-12-16
 Items removed (2-day rule). #51 Gentleman's Journal and #52 Austad's sent (f/u 12-18). #53 Golficity form tab (12-13): submission unverifiable, past 2-day window -> dead, no re-contact.
 
-## 2026-12-14 (ready)
+## 2026-12-14 (ready): CLOSED 2026-12-17
+Items removed (2-day rule). #54 CE Pro sent 2026-12-14 (f/u 12-19).
 
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 1 item, an email to a never-contacted domain, 0 follow-ups (none due: #39-41 on 12-15, #44-45 on 12-16). Contacts marked dead today: 2 (#47 ThePricer, #48 Critical Golf, old form tabs). Pool: 22 "new" after refill (12 pool rows rejected + 6 new finds rejected, 1 used, 14 added: sim YouTubers from Feedspot, PGA of Canada, Titleist forum, Heavy). Slots 2-7 left free: today's candidates were UK/AU outlets, club-facility features, contributor/placed content (Resident, Attire Club, BJJEE, Golf Oklahoma), old trade pieces without a readable email (Residential Systems, HomeCrux), or AI listicle farms. Golf prospects with a published editorial contact are close to exhausted; next pool source = sim YouTubers' published business emails. Still valid if unsent: 12-12 form #49 Swing Yard (last day today), 12-13 items #51-53 (until 12-15).
-
-### 1. pitch — CE Pro (cepro.com, CSV #54) (DRAFTED 2026-12-14)
-To: nicholas.boever@emeraldx.com
-Subject: Throw distance math for golf simulator rooms
-
-Hi Nick,
-
-Your Florida golf simulator project (Sony laser projector with a short-throw lens) shows the call integrators make on every sim room: where the lens can go without hanging over the golfer. Throw distance is throw ratio times image width, so a 0.85 lens on a 12 ft wide image sits about 10.2 ft out, almost above a tee 10 ft from the screen.
-
-Our free calculator runs that math for any ratio and screen width, and shows where the projector lands relative to the tee:
-https://golfsimspecs.com/sim-setup/golf-simulator-projector-throw-calculator/
-
-Could be a handy reference for future sim room projects. Thanks either way.
-
-GolfSimSpecs Editors
-
-### Décisions pour Lucas
-- Aucune.
-
-## 2026-12-15 (ready)
-
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 1 item = 1 follow-up (#39 TwinCitiesGolf, oldest due), 0 new domains. Follow-ups #40 Smart Home Perfected and #41 Ceedo cancelled (fresh-contact rule, dead). Contacts marked dead today: 3 (#40, #41, #49 Swing Yard old form tab). Pool: 22 "new" after refill (4 rejected, 2 new finds rejected, 4 added), but most "new" rows are forums (need an owner account) or YouTubers (business email only visible when signed in to YouTube). Slots 2-7 left free: every candidate today was already contacted, a retailer/manufacturer, an AI listicle farm (digitalnpq, foliumbiosciences, abramsartists, peggyomara...), sponsored content (KSL), or had no published contact (Golf Post, Golferhive, Heavy). Still valid if unsent: 12-13 form #53 Golficity (last day today), 12-14 email #54 CE Pro (until 12-16).
-
-### 1. follow-up — TwinCitiesGolf (twincitiesgolf.com, CSV #39) (DRAFTED 2026-12-15)
-To: info@twincitiesgolf.com
-Subject: Reply in thread: A written room check for your home simulator specs page
-
-Hi, just bumping this in case it got buried. Thanks either way.
-
-GolfSimSpecs Editors
-
-### Décisions pour Lucas
-- Prospects golf avec contact publié quasi épuisés (0 neuf aujourd'hui, 1 à 3/jour depuis le 11/12). Options gratuites qui demandent Lucas : (a) afficher les e-mails pro des chaînes YouTube sim du pool (bouton « Afficher l'adresse e-mail » sur YouTube, connecté + captcha), (b) créer des comptes forum (golfsimulatorforum, tigerdroppings, Team Titleist) pour les réponses utiles avec lien. Sans ça, la file golf restera à 0-2 envois/jour.
+## 2026-12-15 (ready): CLOSED 2026-12-17
+Items removed. #39 TwinCitiesGolf follow-up sent 2026-12-15 (last email; dead if silent).
 
 ## 2026-12-16 (ready)
 
@@ -502,3 +471,49 @@ https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
 
 Thanks again,
 GolfSimSpecs Editors
+
+## 2026-12-17 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 3 items today = item 1 in the "2026-12-17 priority" section above (EJ Groff, last nudge on an open yes) + 2 free GUEST ARTICLE offers to never-contacted independent blogs below (1 email, 1 form). 0 follow-ups due (#51, #52 on 12-18; #54 on 12-19). Contacts marked dead today: 0. Pool: 12 "new" rows rejected under the 2026-12-17 rule (brands, remodel marketplaces, big orgs, templated lists), 24 rows added (14 new, 2 used, 8 rejected on check), 30 "new" left (many need an owner account or are long shots). Slots 4-7 left free: no other independent blog with a published contact and a free contributor route qualified today (golf blogs on Feedspot lists all used or rejected; adjacent garage/home-theater blogs were contractors, retailers, media groups or link-selling "write for us" pages). Still valid if unsent: 12-16 items #55 Extreme How-To, #56 BestReviews form, #57 Home To Sight form (until 12-18).
+
+### 2. pitch (guest article) — Two Rep Cave (tworepcave.com, CSV #58)
+To: david@tworepcave.com
+Subject: Guest article idea: a golf simulator in a garage gym
+
+Hi David,
+
+Your garage gym tours keep running into the same question a lot of owners now have: can the rack and a golf net or simulator share one garage? Two Rep Cave doesn't cover that yet. Three ideas I could write for your readers:
+
+1. Power rack plus golf simulator in one garage: the clearances that work
+2. Hitting mat over rubber gym flooring: what to check before you swing
+3. Ceiling height for a garage golf sim, by golfer height (with the math)
+
+We're a small editorial team writing desk-researched guides on home golf setups. Writing sample:
+https://golfsimspecs.com/golf-simulators/garage-golf-simulator/
+
+I can send the full draft this week, free, with one link to a page that gives the data.
+
+GolfSimSpecs Editors
+
+### 3. form (guest article) — RP Golf, Ron Patey (rpgolf.wordpress.com, CSV #59)
+Form: https://rpgolf.wordpress.com/contact/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | website=https://golfsimspecs.com | comment=below (no subject field: the first line of the message is the subject)
+
+Free guest article for your winter readers: a home golf simulator
+
+Hi Ron,
+
+You cover golf tech and gift guides almost daily, and Ottawa winters push a lot of golfers to look at home simulators. I'd like to offer a free guest article written for your readers, with every measurement in feet and metres. Three options:
+
+1. Will a simulator fit my basement? Ceiling height by golfer height
+2. What the cheapest launch monitors really cost over 3 years, subscriptions included
+3. A winter checklist for a garage simulator (door tracks, heat, outlets)
+
+Sample of our data: https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
+
+I can send the full draft this week, with one link to a page that gives the data.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Aucune nouvelle. Rappel : les blogs golf indépendants avec contact publié sont épuisés ; la file golf reste à 1-3 neufs/jour sans comptes forum ou e-mails YouTube affichés par Lucas (voir 15/12).
