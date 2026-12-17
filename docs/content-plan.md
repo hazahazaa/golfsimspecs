@@ -13,9 +13,9 @@ Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current
 | 12-09 | [x] best-golf-simulator-package (2026-12-09) | best golf simulator package | Shop Indoor Golf, Rain or Shine (to apply) |
 | 12-12 | [x] skytrak-plus-vs-garmin-r10 (2026-12-12) | skytrak vs garmin r10 | SkyTrak (pending) |
 | 12-15 | [x] best-golf-simulator-for-home (2026-12-15) | best home golf simulator | golf retailers |
-| 12-18 | [ ] best-golf-hitting-mat | best golf hitting mat | golf retailers |
-| 12-21 | [ ] garmin-r10-alternatives | garmin r10 alternatives | Mileseey, SkyTrak (pending) |
-| 12-24 | [ ] best-golf-simulator-projector | best projector for golf simulator | golf retailers |
+| 12-18 | [x] best-golf-hitting-mat (2026-12-18) | best golf hitting mat | golf retailers |
+| 12-21 | [x] garmin-r10-alternatives (2026-12-21) | garmin r10 alternatives | Mileseey, SkyTrak (pending) |
+| 12-24 | [x] best-golf-simulator-projector (2026-12-24) | best projector for golf simulator | golf retailers |
 | 12-27 | [ ] skytrak-st-max-vs-skytrak-plus | skytrak st max vs skytrak plus | SkyTrak (pending), retailers |
 | 12-30 | [ ] best-golf-impact-screen | best golf impact screen | golf retailers |
 | 01-02 | [ ] best-golf-simulator-enclosure | best golf simulator enclosure | golf retailers |
@@ -27,7 +27,7 @@ Lucas's "5 levers" plan: keep 1 article per day, but from the end of the current
 
 **Brief for 12-21 garmin-r10-alternatives (2026-12-16; re-verify prices on the writing day).** Search intent: R10 owners or shoppers who want something better indoors, cheaper per year or with no radar setback. Open buying questions to answer, each as an H2: Which alternative is best indoors in a short room? (Square Golf $699.99, beside the ball at 16.53 in, no annual fee); Which is cheapest over 3 years? (Rainmaker $499.99 sale, 5 ft behind, 12 months of app then $79/yr = $657.99; Square $699.99; R10 $799.96 with Garmin Golf); Which measures spin best without special balls? (camera units vs R10 RCT note); Is the Rapsodo MLM2PRO cheaper than the R10? ($399.99 sale in Nov, $549.99 sale in Dec: re-verify; Premium $199.99/yr needed for spin: ~$1,000 to ~$1,150 over 3 years); When is a Mevo+ ($1,099 sale, 7–9 ft behind, no fee, 12 E6 courses) or Mevo Gen2 ($1,149) worth the jump?; Should you upgrade to the R50 ($4,999.99) instead?; Do alternatives work with GSPro? (R10, MLM2PRO with Premium, Square Home, Rainmaker on GSPro's list; SC4 Pro E6 only; SC300i none). Original proof: one table (price, tech, position, room depth, plan, 3-year cost, GSPro) + a "switch from R10" decision checklist. Data already sourced in launch-monitor-under-1000, launch-monitor-price-comparison and launch-monitor-comparison-table. Link: launch-monitor-under-1000, garmin-r10-vs-rapsodo-mlm2pro, which-launch-monitor-quiz, golf-simulator-software-cost-table, best-launch-monitor-for-home-simulator (money page). Pre-place `::buy` only for brands in src/data/affiliates.mjs; Garmin has no approved program.
 
-Pending cross-link (weekly writer, run of 2026-12-17): link best-launch-monitor-for-home-simulator to trackman-vs-foresight-for-home (live 2026-12-17) plus one more related guide, then clear any seo-check "fewer than 2 contextual links" warning, money pages first.
+Pending cross-link (weekly writer, run of 2026-12-17): done in that run (best-launch-monitor-for-home-simulator now links trackman-vs-foresight-for-home). Next run (2026-12-24): once live, link the Dec 18-24 guides from older guides where link-suggest shows gaps. Skipped skytrak-plus-vs-bushnell-launch-pro (SkyTrak+ discontinued; Launch Pro end of life at a major retailer).
 
 ## Phase 1: authority guides (write in this order)
 
@@ -46,7 +46,7 @@ Pending cross-link (weekly writer, run of 2026-12-17): link best-launch-monitor-
 - [x] golf-simulator-flooring (2026-11-29): subfloor, foam, turf thickness
 - [x] golf-simulator-lighting (2026-12-05): lux, glare on screen, camera-based monitor needs
 - [x] golf-simulator-soundproofing (2026-12-11): impact noise, neighbors, apartments
-- [ ] golf-simulator-for-apartments: noise, floor load, lease issues
+- [x] golf-simulator-for-apartments (2026-12-20): noise, floor load, lease issues
 - [ ] outdoor-golf-simulator: patio/backyard setups, weather, sun on screen
 - [ ] golf-simulator-electricity-cost: projector + PC + monitor kWh per hour (tool)
 - [ ] golf-simulator-home-value: does it add resale value (evidence-based, cautious)
@@ -72,7 +72,7 @@ Pending cross-link (weekly writer, run of 2026-12-17): link best-launch-monitor-
 - [ ] launch-monitor-under-2000
 - [ ] launch-monitor-for-beginners: which data matters at each handicap
 - [ ] launch-monitor-for-lefties: setup changes by technology
-- [ ] launch-monitor-club-data: club path, face angle, attack angle: who measures what
+- [x] launch-monitor-club-data (2026-12-22): club path, face angle, attack angle: who measures what
 - [ ] launch-monitor-putting-data
 - [ ] launch-monitor-battery-life-and-power
 - [ ] launch-monitor-app-compatibility: which sim software works with which monitor
@@ -101,13 +101,13 @@ Pending cross-link (weekly writer, run of 2026-12-17): link best-launch-monitor-
 ## Tools and data pages (.astro, 1 per week, publish directly)
 - [x] golf-simulator-room-size-calculator (2026-11-28) (golf-simulators): room fit check by height, handedness, monitor type
 - [x] golf-simulator-projector-throw-calculator (2026-11-30) (sim-setup): throw distance, image size, mount height
-- [ ] ceiling-height-calculator-golf-swing (golf-simulators)
+- [x] golf-simulator-ceiling-height-calculator (2026-12-16) (golf-simulators)
 - [x] golf-simulator-cost-calculator (2026-11-30) (golf-simulators): package builder with component prices (dated)
 - [x] launch-monitor-comparison-table (2026-12-03) (launch-monitors): /launch-monitors/launch-monitor-comparison-table/, 30 models filterable by price, technology, position, GSPro; spin conditions, plan, accuracy claim with sources (CC BY 4.0, Dataset schema). Extends the price comparison (14 models) and space chart (23)
 - [x] which-launch-monitor-quiz (2026-12-10) (launch-monitors): /launch-monitors/which-launch-monitor-quiz/, room + budget + needs -> 3 spec-based matches from 17 models
 - [x] launch-monitor-space-chart (2026-11-29) (launch-monitors): distance behind/beside ball by model
-- [ ] golf-simulator-software-cost-table (golf-simulators): yearly fees by software and monitor
-- [ ] impact-screen-size-calculator (sim-setup)
+- [x] golf-simulator-software-cost-table (2026-12-16) (golf-simulators): yearly fees by software and monitor
+- [x] golf-impact-screen-size-calculator (2026-12-17) (sim-setup): /sim-setup/golf-impact-screen-size-calculator/, wall + ceiling -> largest screen per ratio, viewable area, 4K pixels kept
 - [ ] golf-sim-electricity-cost-calculator (golf-simulators)
 - [ ] golf-simulator-vs-range-break-even (golf-simulators)
 
@@ -124,10 +124,10 @@ Spec-based "best for" picks with "Buy if / Skip if", a spec box per pick and a p
 - [ ] best-radar-launch-monitor
 - [ ] best-photometric-launch-monitor
 - [ ] best-portable-launch-monitor
-- [ ] best-golf-simulator-projector
+- [x] best-golf-simulator-projector (2026-12-24)
 - [ ] best-short-throw-projector-for-golf
 - [ ] best-golf-impact-screen
-- [ ] best-golf-hitting-mat
+- [x] best-golf-hitting-mat (2026-12-18)
 - [ ] best-golf-simulator-enclosure
 - [ ] best-golf-net-for-home
 - [ ] best-golf-simulator-software
@@ -140,17 +140,17 @@ Spec-based "best for" picks with "Buy if / Skip if", a spec box per pick and a p
 Spec profiles only: manufacturer specs, space needs, 3-year cost, measured vs calculated metrics, compatible software, owner reports linked (Reddit/forums), optional credited third-party YouTube embed. Stated as desk research.
 - [x] garmin-r10-vs-rapsodo-mlm2pro (2026-12-04)
 - [x] skytrak-plus-vs-garmin-r10 (2026-12-12)
-- [ ] skytrak-plus-vs-bushnell-launch-pro
+- [~] skytrak-plus-vs-bushnell-launch-pro (dropped 2026-12-17: SkyTrak+ discontinued, Launch Pro end of life at Shop Indoor Golf; covered by garmin-r50-vs-skytrak-plus and foresight-gc3-vs-bushnell-launch-pro)
 - [x] garmin-r50-vs-skytrak-plus (2026-12-10): covers SkyTrak+ (discontinued) and its ST MAX successor
 - [x] foresight-gc3-vs-bushnell-launch-pro (2026-12-14)
 - [ ] uneekor-eye-mini-vs-foresight-gc3
 - [x] trackman-vs-foresight-for-home (2026-12-17)
-- [ ] rapsodo-mlm2pro-vs-mevo-plus
+- [x] rapsodo-mlm2pro-vs-mevo-plus (2026-12-19)
 - [ ] flightscope-mevo-plus-vs-garmin-r10
 - [ ] square-golf-vs-garmin-r10
 - [x] gspro-vs-e6-connect (2026-12-08)
 - [ ] awesome-golf-vs-e6-connect
-- [ ] carls-place-vs-shop-indoor-golf-packages
+- [x] carls-place-vs-shop-indoor-golf-packages (2026-12-23): same MLM2PRO package at both retailers, normalized
 - [ ] benq-vs-optoma-short-throw-golf
 - [ ] golf-simulator-package-comparison-table
 - [ ] garmin-r10-indoor-setup

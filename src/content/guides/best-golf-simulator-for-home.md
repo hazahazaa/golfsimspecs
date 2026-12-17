@@ -228,7 +228,7 @@ We left out the Bushnell Launch Pro because Shop Indoor Golf marks its package e
 - Plans: Home about $700/yr after the first year (retailer)
 :::
 
-**Buy if** you want nothing on the floor, both-handed play from one spot and a no-compromise data set. **Skip if** you want GSPro or a sub-$10,000 bay. Order the mount range that matches your ceiling height.
+**Buy if** you want nothing on the floor, both-handed play from one spot and a no-compromise data set. **Skip if** you want GSPro or a sub-$10,000 bay. Order the mount range that matches your ceiling height. Weighing it against a Foresight camera unit? See [Trackman vs Foresight for home](/launch-monitors/trackman-vs-foresight-for-home/).
 
 ## Which home simulator fits your room?
 

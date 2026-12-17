@@ -282,7 +282,7 @@ Garmin Golf is optional if you only use GSPro, which would drop $299.97 from the
 - **Uneekor EYE MINI ($1,999, struck from $4,500):** camera unit with dimple reading, but Uneekor says a software package is required, from $199 a year (Pro), and $299 with GSPro included (Pro+).
 - **Bushnell Launch Pro:** Shop Indoor Golf marks it end of life.
 - **SkyTrak+ :** sold out; SkyTrak says it's no longer available.
-- **Trackman 4 and iO, Full Swing KIT, Foresight GCQuad:** above a typical home budget; Full Swing KIT lists at $3,999 on sale at Shop Indoor Golf.
+- **Trackman 4 and iO, Full Swing KIT, Foresight GCQuad:** above a typical home budget; Full Swing KIT lists at $3,999 on sale at Shop Indoor Golf. If your budget does reach that tier, our [Trackman vs Foresight for home](/launch-monitors/trackman-vs-foresight-for-home/) comparison covers room, plans and 3-year cost.
 
 ## Which simulator software and balls does each pick need?
 

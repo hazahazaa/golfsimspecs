@@ -91,6 +91,7 @@ PASS VALUE TO MONEY PAGES: links land on tools, data pages and guides. Each of t
 - /launch-monitors/launch-monitor-space-chart/ (live)
 - /launch-monitors/launch-monitor-comparison-table/ (live 2026-12-03): 30 launch monitors filterable by price, radar/camera, position and GSPro support, with spin conditions, plans and manufacturer accuracy claims, every row sourced, CC BY 4.0 (pitch to golf blogs' buying guides and forum FAQ threads)
 - /launch-monitors/which-launch-monitor-quiz/ (live 2026-12-10): 6-question quiz (room depth, ceiling, budget, GSPro, plans, spin) returning 3 spec-based matches from 17 models with reasons; embeddable via /widget/ (pitch to "which launch monitor should I buy" forum threads and beginner buying guides)
+- /sim-setup/golf-impact-screen-size-calculator/ (live 2026-12-17): wall width + ceiling -> largest screen in 16:9, 16:10, 4:3, 5:4 and 1:1 with viewable area and 4K pixels kept, Carl's Place buffers; embeddable via /widget/ (pitch to screen/enclosure DIY build posts and garage-sim guides)
 
 ## Template A: resource suggestion (blog with a golf simulator setup article)
 Subject: A room-size calculator for your golf simulator guide

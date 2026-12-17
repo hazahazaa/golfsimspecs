@@ -82,6 +82,8 @@ Work it in this order:
 3. **Try each ratio.** For each, the screen is limited by whichever runs out first: height × ratio, or the usable width.
 4. **Compare viewable area**, not the label. Carl's Place lists overall size (with the black vinyl border) and viewable size, and its diagonal figures use the viewable area.
 
+To skip the arithmetic, our [golf impact screen size calculator](/sim-setup/golf-impact-screen-size-calculator/) runs all five ratios for your wall and ceiling.
+
 Carl's Place also says it doesn't recommend indoor golf in a space under **96 in high or 100 in wide**, and the 4-in and side buffers assume its 6-in ball bungees on a 1-in pipe frame. A different frame changes the numbers, so check your enclosure's own spec.
 
 ## How wide is each aspect ratio at your ceiling height?

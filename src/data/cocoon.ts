@@ -64,6 +64,11 @@ export const COCOON: Record<string, { cluster: ClusterId; stage: Stage }> = {
   'impact-screen-materials': { cluster: 'gear', stage: 1 },
   'golf-hitting-mat-buying-guide': { cluster: 'gear', stage: 3 },
   'hitting-mat-vs-hitting-strip': { cluster: 'gear', stage: 2 },
+  // weekly run 2026-12-17 (Dec 18-24)
+  'rapsodo-mlm2pro-vs-mevo-plus': { cluster: 'garmin', stage: 2 },
+  'golf-simulator-for-apartments': { cluster: 'room', stage: 1 },
+  'launch-monitor-club-data': { cluster: 'launch-monitor', stage: 1 },
+  'carls-place-vs-shop-indoor-golf-packages': { cluster: 'packages', stage: 2 },
   // queued selling pages (content-plan calendar): mapped ahead so they join the right cluster on day one
   'best-golf-hitting-mat': { cluster: 'gear', stage: 3 },
   'garmin-r10-alternatives': { cluster: 'garmin', stage: 3 },

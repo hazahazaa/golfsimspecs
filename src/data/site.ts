@@ -27,7 +27,7 @@ export const HUBS = [
     blurb: 'Full home simulator setups: room size, enclosures, package costs and what each budget really buys.',
     accent: 'turf',
     // Money pages shown in the "shortlist" box on every guide of this hub (first live ones win) + the hub's decision tool.
-    shortlist: ['best-golf-simulator-for-home', 'best-golf-simulator-package', 'golf-simulator-package-vs-diy', 'golf-simulator-cost'],
+    shortlist: ['best-golf-simulator-for-home', 'best-golf-simulator-package', 'carls-place-vs-shop-indoor-golf-packages', 'golf-simulator-package-vs-diy', 'golf-simulator-cost'],
     tool: { name: 'Golf simulator cost calculator', href: '/golf-simulators/golf-simulator-cost-calculator/', dek: 'Price your setup part by part, with 3 years of fees.' },
     coming: ['Golf simulator room size guide', 'How much does a home golf simulator cost?', 'Garage golf simulator: what fits'],
     image: { id: '1762952078331-a680492cffe3', alt: 'Home golf room with a course on the wall screen and green putting mats on a wooden floor' } as null | { id: string; alt: string },
@@ -38,7 +38,7 @@ export const HUBS = [
     short: 'Launch Monitors',
     blurb: 'Radar vs camera, the data each one measures, the space it needs behind or beside the ball, and subscription costs.',
     accent: 'tracer',
-    shortlist: ['best-launch-monitor-for-home-simulator', 'launch-monitor-under-1000', 'garmin-r10-alternatives', 'skytrak-st-max-vs-skytrak-plus', 'trackman-alternatives', 'skytrak-plus-vs-garmin-r10'],
+    shortlist: ['best-launch-monitor-for-home-simulator', 'launch-monitor-under-1000', 'garmin-r10-alternatives', 'skytrak-st-max-vs-skytrak-plus', 'trackman-alternatives', 'skytrak-plus-vs-garmin-r10', 'rapsodo-mlm2pro-vs-mevo-plus'],
     tool: { name: 'Which launch monitor should I buy? Quiz', href: '/launch-monitors/which-launch-monitor-quiz/', dek: 'Six questions, three spec-based matches from 17 models.' },
     coming: ['Radar vs photometric launch monitors', 'Launch monitor space requirements', 'Launch monitor subscription costs'],
     image: { id: '1562204320-31975a5e09ce', alt: 'Close-up of a golf ball on a wooden tee in the grass' } as null | { id: string; alt: string },
