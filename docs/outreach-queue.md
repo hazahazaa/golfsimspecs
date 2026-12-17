@@ -401,7 +401,7 @@ Items removed. #39 TwinCitiesGolf follow-up sent 2026-12-15 (last email; dead if
 
 Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 4 items, 3 to never-contacted domains (1 email, 2 forms) + 1 follow-up (#44 Adam Young, oldest due). Follow-up #45 American Golfer cancelled (fresh-contact rule, dead). Contacts marked dead today: 2 (#45, #53 Golficity old form tab); 12-13 section closed. Pool: 28 "new" (3 used, 15 rejected, 3 new finds rejected). Slots 5-7 left free: today's candidates (best-X lists and adjacent remodel/design pages added 12-16) were templated lists, UK outlets, retailers or builders with quote forms only, or had no published contact. Still valid if unsent: 12-14 email #54 CE Pro (last day today), 12-15 follow-up #39 TwinCitiesGolf (until 12-17).
 
-### 1. follow-up — Adam Young Golf (adamyounggolf.com, CSV #44) (DRAFTED 2026-12-16)
+### 1. follow-up — Adam Young Golf (adamyounggolf.com, CSV #44) (DRAFTED 2026-12-16, SENT 2026-12-17)
 To: adam@adamyounggolf.com
 Subject: Reply in thread: Measured vs calculated spin, for your wedge study readers
 
@@ -409,7 +409,7 @@ Hi Adam, just bumping this in case it got buried. Thanks either way.
 
 GolfSimSpecs Editors
 
-### 2. pitch — Extreme How-To (extremehowto.com, CSV #55) (DRAFTED 2026-12-16)
+### 2. pitch — Extreme How-To (extremehowto.com, CSV #55) (DRAFTED 2026-12-16, SENT 2026-12-17)
 To: chad@extremehowto.com
 Subject: Ceiling height by golfer height for your indoor golf simulator how-to
 
@@ -462,7 +462,7 @@ GolfSimSpecs Editors
 
 ## 2026-12-17 priority (ready): close open yeses (ADD-ON 2026-12-17 rule 1)
 
-### 1. follow-up (last) — Local Golf Sims, EJ Groff (localgolfsims.com, CSV #11) (reply in his thread, not a new email)
+### 1. follow-up (last) — Local Golf Sims, EJ Groff (localgolfsims.com, CSV #11) (reply in his thread, not a new email) (DRAFTED 2026-12-17)
 To: egroff54@gmail.com
 Subject: Reply in thread (our 2026-12-09 reply about the room size calculator)
 
@@ -476,7 +476,7 @@ GolfSimSpecs Editors
 
 Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 2 items today = item 1 in the "2026-12-17 priority" section above (EJ Groff, last nudge on an open yes) + 1 free GUEST ARTICLE offer to a never-contacted independent blog below (form). Two Rep Cave (CSV #58) dropped: the same Triumph mailbox already pitched it twice for another project (pitch + follow-up), so it is dead for every site. 0 follow-ups due (#51, #52 on 12-18; #54 on 12-19). Contacts marked dead today: 0. Pool: 12 "new" rows rejected under the 2026-12-17 rule (brands, remodel marketplaces, big orgs, templated lists), 24 rows added (14 new, 2 used, 8 rejected on check), 30 "new" left (many need an owner account or are long shots). Slots 3-7 left free: no other independent blog with a published contact and a free contributor route qualified today (golf blogs on Feedspot lists all used or rejected; adjacent garage/home-theater blogs were contractors, retailers, media groups or link-selling "write for us" pages). Still valid if unsent: 12-16 items #55 Extreme How-To, #56 BestReviews form, #57 Home To Sight form (until 12-18).
 
-### 2. form (guest article) — RP Golf, Ron Patey (rpgolf.wordpress.com, CSV #59)
+### 2. form (guest article) — RP Golf, Ron Patey (rpgolf.wordpress.com, CSV #59) (FORM TAB FILLED 2026-12-17)
 Form: https://rpgolf.wordpress.com/contact/
 Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | website=https://golfsimspecs.com | comment=below (no subject field: the first line of the message is the subject)
 
