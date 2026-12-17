@@ -1,6 +1,16 @@
 # Outreach playbook (GolfSimSpecs)
 
 
+## STRATEGY ADD-ON 2026-12-17: FROM PITCHES TO LINKS (owner request 2026-12-17 "faut qu'on arrive à avoir des backlinks"; OVERRIDES every older section of this playbook and the routine prompt where they differ)
+
+Data 2026-11-27 to 2026-12-16, 4 sites: ~218 contacts pitched, ~12 human replies (~5 %), 0 link live. Every positive reply came from a SMALL INDEPENDENT blog run by a named person, offered something they could publish (a guest article, a fix for their page, a link swap). Brand/retailer inboxes (support@, customerservice@, sales@, info@ of shops), national media general inboxes and "here is our calculator, please link it" pitches got 0 positive replies. So:
+
+1. CLOSE OPEN YESES FIRST. Before any new pitch, check docs/outreach.csv for rows "replied" / "link_exchange_drafted" / guest accepted. Deliver what was promised (article draft, page fix, our side of the swap) within 24 h, and log the result in docs/links-earned.csv when a link goes live. Report to the owner only what needs his hands.
+2. NEW PITCH MIX (per site per day, same caps): at least 4 of the daily new contacts are GUEST ARTICLE OFFERS to independent blogs that already publish contributor posts for free (visible guest bylines or a free "write for us"/"contribute" page; any fee, "sponsored post" price list or link-selling sidebar -> reject). Pitch: their audience + 3 precise titles that fill a gap on their site + "I can send the full draft this week, free, with one link to a page that gives the data". Under 100 words. Max 2 resource/data pitches per day, only with a concrete hook (outdated figure, broken link, missing number on their page).
+3. NEVER PITCH: manufacturers, retailers and their support/sales inboxes, national/big media general inboxes (Gear Patrol, Daily Beast, Washingtonian, Bob Vila type), AI list farms, sites with link price lists. Mark such pool rows "rejected (2026-12-17 rule)".
+4. Accepted affiliate partners (Awin messaging, sent by the owner) and the free journalist feeds (SOS, HARO newsletter, SourceBottle once the owner opens it) stay on; answer only when our published data answers the query.
+5. No paid links ever (e.g. diyicebaths $40/link: declined), no link exchanges beyond one contextual in-text link that the owner approved, never footer/sitewide.
+
 ## STRATEGY ADD-ON 2026-12-16: ADJACENT NICHES (golf editorial contacts nearly exhausted; adds to 2026-12-07b, same rules)
 
 Since 2026-12-11 the golf pool yields 0-2 usable prospects a day: golf blogs and magazines with a published contact are mostly used up. When fewer than 3 golf-editorial prospects qualify on a day, fill the free slots from these adjacent audiences, which write about the rooms a simulator goes into (same fit checks, published contact only, one link, never paid):

@@ -490,3 +490,15 @@ GolfSimSpecs Editors
 
 ### Décisions pour Lucas
 - Aucune nouvelle (rappel du 15/12 toujours valable : sans comptes forum ou e-mails YouTube affichés par Lucas, la file golf reste à 1-3 neufs/jour).
+
+## 2026-12-17 priority (ready): close open yeses (ADD-ON 2026-12-17 rule 1)
+
+### 1. follow-up (last) — Local Golf Sims, EJ Groff (localgolfsims.com, CSV #11) (reply in his thread, not a new email)
+To: egroff54@gmail.com
+Subject: Reply in thread (our 2026-12-09 reply about the room size calculator)
+
+Hi EJ, quick update: our link to your small-room guide is live in our small-spaces article (golfsimspecs.com/golf-simulators/golf-simulator-for-small-spaces/). Whenever you have a minute, the room size calculator would fit in the Space Requirements section of your build-your-own page:
+https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
+
+Thanks again,
+GolfSimSpecs Editors
