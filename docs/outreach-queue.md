@@ -474,28 +474,9 @@ GolfSimSpecs Editors
 
 ## 2026-12-17 (ready)
 
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 3 items today = item 1 in the "2026-12-17 priority" section above (EJ Groff, last nudge on an open yes) + 2 free GUEST ARTICLE offers to never-contacted independent blogs below (1 email, 1 form). 0 follow-ups due (#51, #52 on 12-18; #54 on 12-19). Contacts marked dead today: 0. Pool: 12 "new" rows rejected under the 2026-12-17 rule (brands, remodel marketplaces, big orgs, templated lists), 24 rows added (14 new, 2 used, 8 rejected on check), 30 "new" left (many need an owner account or are long shots). Slots 4-7 left free: no other independent blog with a published contact and a free contributor route qualified today (golf blogs on Feedspot lists all used or rejected; adjacent garage/home-theater blogs were contractors, retailers, media groups or link-selling "write for us" pages). Still valid if unsent: 12-16 items #55 Extreme How-To, #56 BestReviews form, #57 Home To Sight form (until 12-18).
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 2 items today = item 1 in the "2026-12-17 priority" section above (EJ Groff, last nudge on an open yes) + 1 free GUEST ARTICLE offer to a never-contacted independent blog below (form). Two Rep Cave (CSV #58) dropped: the same Triumph mailbox already pitched it twice for another project (pitch + follow-up), so it is dead for every site. 0 follow-ups due (#51, #52 on 12-18; #54 on 12-19). Contacts marked dead today: 0. Pool: 12 "new" rows rejected under the 2026-12-17 rule (brands, remodel marketplaces, big orgs, templated lists), 24 rows added (14 new, 2 used, 8 rejected on check), 30 "new" left (many need an owner account or are long shots). Slots 3-7 left free: no other independent blog with a published contact and a free contributor route qualified today (golf blogs on Feedspot lists all used or rejected; adjacent garage/home-theater blogs were contractors, retailers, media groups or link-selling "write for us" pages). Still valid if unsent: 12-16 items #55 Extreme How-To, #56 BestReviews form, #57 Home To Sight form (until 12-18).
 
-### 2. pitch (guest article) — Two Rep Cave (tworepcave.com, CSV #58)
-To: david@tworepcave.com
-Subject: Guest article idea: a golf simulator in a garage gym
-
-Hi David,
-
-Your garage gym tours keep running into the same question a lot of owners now have: can the rack and a golf net or simulator share one garage? Two Rep Cave doesn't cover that yet. Three ideas I could write for your readers:
-
-1. Power rack plus golf simulator in one garage: the clearances that work
-2. Hitting mat over rubber gym flooring: what to check before you swing
-3. Ceiling height for a garage golf sim, by golfer height (with the math)
-
-We're a small editorial team writing desk-researched guides on home golf setups. Writing sample:
-https://golfsimspecs.com/golf-simulators/garage-golf-simulator/
-
-I can send the full draft this week, free, with one link to a page that gives the data.
-
-GolfSimSpecs Editors
-
-### 3. form (guest article) — RP Golf, Ron Patey (rpgolf.wordpress.com, CSV #59)
+### 2. form (guest article) — RP Golf, Ron Patey (rpgolf.wordpress.com, CSV #59)
 Form: https://rpgolf.wordpress.com/contact/
 Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | website=https://golfsimspecs.com | comment=below (no subject field: the first line of the message is the subject)
 
