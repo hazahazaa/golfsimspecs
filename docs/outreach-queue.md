@@ -462,7 +462,7 @@ GolfSimSpecs Editors
 
 ## 2026-12-17 priority (ready): close open yeses (ADD-ON 2026-12-17 rule 1)
 
-### 1. follow-up (last) — Local Golf Sims, EJ Groff (localgolfsims.com, CSV #11) (reply in his thread, not a new email) (DRAFTED 2026-12-17)
+### 1. follow-up (last) — Local Golf Sims, EJ Groff (localgolfsims.com, CSV #11) (reply in his thread, not a new email) (DRAFTED 2026-12-17, SENT 2026-12-17; EJ replied 12-18: link live, verify)
 To: egroff54@gmail.com
 Subject: Reply in thread (our 2026-12-09 reply about the room size calculator)
 
@@ -503,7 +503,7 @@ GolfSimSpecs Editors
 
 Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 4 items, all to never-contacted domains, all free GUEST ARTICLE offers (ADD-ON 2026-12-17 rule 2): 3 emails + 1 form. Follow-ups due today #51 (The Gentleman's Journal, UK national magazine general inbox) and #52 (Austad's, retailer customerservice@) cancelled: both are "never pitch" types under the 2026-12-17 rule, so no follow-up today (rows dead). #58 Two Rep Cave set dead in the CSV (dropped 12-17). Contacts marked dead today: 3. Pool: 4 used, 9 rejected, 7 rows added, 24 "new" left (mostly YouTubers and forums needing owner accounts). Slots 5-7 left free: other Canadian/Michigan/Calgary list entries were a retailer, a golf school with a hacked blog, inactive since 2024, a radio host's personal blog with no contact for pitches, or big media. Still valid if unsent: 12-17 #59 RP Golf form (until 12-19).
 
-### 1. pitch (guest article) — Flagstick Golf Magazine, Scott MacLeod (flagstick.com, CSV #60)
+### 1. pitch (guest article) — Flagstick Golf Magazine, Scott MacLeod (flagstick.com, CSV #60) (DRAFTED 2026-12-18)
 To: scotmac@flagstick.com
 Subject: Free guest article for your winter readers: fitting a golf simulator at home
 
@@ -521,7 +521,7 @@ Happy to send a full draft this week.
 
 GolfSimSpecs Editors
 
-### 2. pitch (guest article) — Big Picture Big Sound (bigpicturebigsound.com, CSV #61)
+### 2. pitch (guest article) — Big Picture Big Sound (bigpicturebigsound.com, CSV #61) (DRAFTED 2026-12-18)
 To: info@bigpicturebigsound.com
 Subject: Writer/contributor enquiry: projectors for home golf simulators
 
@@ -537,7 +537,7 @@ Sample: https://golfsimspecs.com/sim-setup/golf-simulator-projector-throw-calcul
 
 GolfSimSpecs Editors
 
-### 3. pitch (guest article) — MI Golf Journal (migolfjournal.com, CSV #62)
+### 3. pitch (guest article) — MI Golf Journal (migolfjournal.com, CSV #62) (DRAFTED 2026-12-18)
 To: michigangolfjournal@gmail.com
 Subject: Free guest article for Michigan golfers this winter: a home simulator
 
@@ -555,7 +555,7 @@ Happy to send a full draft this week.
 
 GolfSimSpecs Editors
 
-### 4. form (guest article) — The Michigan Golf Journal (michigangolfjournal.com, CSV #63)
+### 4. form (guest article) — The Michigan Golf Journal (michigangolfjournal.com, CSV #63) (FORM TAB FILLED 2026-12-18)
 Form: https://michigangolfjournal.com/contact-us/
 Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Story submission: planning a basement golf simulator room | message=below
 
