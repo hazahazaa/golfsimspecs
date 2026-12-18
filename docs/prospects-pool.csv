@@ -177,15 +177,22 @@ golfaround.ca,https://golfaround.ca/,guest,Calgary golf school/news site,rejecte
 golf360.substack.com,https://golf360.substack.com/about,newsletter,golf essays newsletter (Stephen Altschuler),rejected,2026-12-17,"no email, no guest contributions, essays only"
 the-home-cinema-guide.com,https://www.the-home-cinema-guide.com/about-me.html,adjacent-av,"independent home cinema blog (Paul, sole writer), hello@ published; resource pitch only if a projector page has a concrete gap (throw/golf)",new,2026-12-17,no guest posts; check country (may be UK) before use
 garage-gyms.com,https://www.garage-gyms.com/a,guest-adjacent,"independent garage gym blog since 2013, welcomes article contributions",new,2026-12-17,no email published (comments only): needs a published contact before use
-justgolfstuff.ca,https://bloggers.feedspot.com/canadian_golf_blogs/,guest,Canadian golf gear blog (Feedspot Canada list),new,2026-12-17,"check activity, contact, guest posts"
-eatsleepgolf.net,https://bloggers.feedspot.com/canadian_golf_blogs/,guest,Canadian golf blog (Feedspot Canada list),new,2026-12-17,"check activity, contact, guest posts"
-flagstick.com,https://bloggers.feedspot.com/canadian_golf_blogs/,guest,Ottawa golf magazine with contributors (Feedspot Canada list),new,2026-12-17,check editor contact; winter indoor angle
-golflifeab.com,https://bloggers.feedspot.com/canadian_golf_blogs/,guest,Alberta golf blog (Feedspot Canada list),new,2026-12-17,"check activity, contact"
-bulletingolf.substack.com,https://bulletingolf.substack.com,newsletter,golf newsletter,new,2026-12-17,check about page for public email / guest essays
-doakley.substack.com,https://doakley.substack.com,newsletter,The Unqualified Golf Writer newsletter,new,2026-12-17,check about page for public email / guest essays
+justgolfstuff.ca,https://bloggers.feedspot.com/canadian_golf_blogs/,guest,Canadian golf gear blog (Feedspot Canada list),rejected,2026-12-17,"check activity, contact, guest posts | 2026-12-18: retailer (2026-12-17 rule)"
+eatsleepgolf.net,https://bloggers.feedspot.com/canadian_golf_blogs/,guest,Canadian golf blog (Feedspot Canada list),rejected,2026-12-17,"check activity, contact, guest posts | 2026-12-18: media agency, not a blog"
+flagstick.com,https://bloggers.feedspot.com/canadian_golf_blogs/,guest,Ottawa golf magazine with contributors (Feedspot Canada list),used,2026-12-17,check editor contact; winter indoor angle | 2026-12-18 -> CSV #60
+golflifeab.com,https://bloggers.feedspot.com/canadian_golf_blogs/,guest,Alberta golf blog (Feedspot Canada list),rejected,2026-12-17,"check activity, contact | 2026-12-18: no post since 2024-10, podcast only"
+bulletingolf.substack.com,https://bulletingolf.substack.com,newsletter,golf newsletter,rejected,2026-12-17,"check about page for public email / guest essays | 2026-12-18: business-of-golf newsletter, no public email, no guest essays"
+doakley.substack.com,https://doakley.substack.com,newsletter,The Unqualified Golf Writer newsletter,rejected,2026-12-17,"check about page for public email / guest essays | 2026-12-18: personal newsletter, no public email, no guest essays"
 thewedgegolf.substack.com,https://thewedgegolf.substack.com/s/essays,newsletter,The Wedge golf essays (may run guest essays),new,2026-12-17,fetch failed 12-17; check guest essays + email
-golf500.substack.com,https://golf500.substack.com,newsletter,golf newsletter,new,2026-12-17,check about page for public email
+golf500.substack.com,https://golf500.substack.com,newsletter,golf newsletter,rejected,2026-12-17,"check about page for public email | 2026-12-18: fetch failed, no contact found"
 quadrilateral.substack.com,https://quadrilateral.substack.com/,newsletter,golf architecture newsletter,new,2026-12-17,low fit (architecture); check only if pool runs dry
 hometheaterpros.com,https://bloggers.feedspot.com/home_theatre_blogs/,adjacent-av,Home Theater Pros blog (Feedspot list),new,2026-12-17,check if installer business (then reject) or independent
-simplehomecinema.com,https://bloggers.feedspot.com/home_theatre_blogs/,adjacent-av,independent home cinema blog (Feedspot list),new,2026-12-17,check projector/golf content + contact
-bigpicturebigsound.com,https://bloggers.feedspot.com/home_theatre_blogs/,adjacent-av,independent home theater blog (Feedspot list),new,2026-12-17,check projector content + contact
+simplehomecinema.com,https://bloggers.feedspot.com/home_theatre_blogs/,adjacent-av,independent home cinema blog (Feedspot list),rejected,2026-12-17,"check projector/golf content + contact | 2026-12-18: no write-for-us, form only, likely UK, no golf content"
+bigpicturebigsound.com,https://bloggers.feedspot.com/home_theatre_blogs/,adjacent-av,independent home theater blog (Feedspot list),used,2026-12-17,check projector content + contact | 2026-12-18 -> CSV #61
+migolfjournal.com,https://www.migolfjournal.com/,guest,Michigan golf magazine (Feedspot Michigan list),used,2026-12-18,-> CSV #62
+michigangolfjournal.com,https://michigangolfjournal.com/,guest,"Back 9 Media Michigan monthly, story submissions via form",used,2026-12-18,-> CSV #63
+golfandtacos.com,https://golfandtacos.com/blog/,guest,Calgary women golf lessons blog,rejected,2026-12-18,"blog hacked with spam posts, golf school"
+buzzbishop.com,https://buzzbishop.com/category/sports/golf/,guest,Calgary radio host golf posts,rejected,2026-12-18,"gmail shown only for image licensing, no sim content"
+golftravelandleisure.com,https://golftravelandleisure.com/,guest,Canadian husband-and-wife golf travel writers (Feedspot Canada),new,2026-12-18,travel focus: check for winter/indoor angle + published email
+golfmichigan.com,https://www.golfmichigan.com/articles/,guest,Michigan golf directory with articles (Feedspot Michigan),new,2026-12-18,check if directory/ad business; published email?
+golfproyyc.com,https://www.golfproyyc.com/blog,adjacent,Calgary teaching pro blog (Todd Halpen),new,2026-12-18,coach site: check sim content + contact; low fit

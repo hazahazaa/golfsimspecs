@@ -498,3 +498,78 @@ GolfSimSpecs Editors
 
 ### Décisions pour Lucas
 - Aucune nouvelle. Rappel : les blogs golf indépendants avec contact publié sont épuisés ; la file golf reste à 1-3 neufs/jour sans comptes forum ou e-mails YouTube affichés par Lucas (voir 15/12).
+
+## 2026-12-18 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 4 items, all to never-contacted domains, all free GUEST ARTICLE offers (ADD-ON 2026-12-17 rule 2): 3 emails + 1 form. Follow-ups due today #51 (The Gentleman's Journal, UK national magazine general inbox) and #52 (Austad's, retailer customerservice@) cancelled: both are "never pitch" types under the 2026-12-17 rule, so no follow-up today (rows dead). #58 Two Rep Cave set dead in the CSV (dropped 12-17). Contacts marked dead today: 3. Pool: 4 used, 9 rejected, 7 rows added, 24 "new" left (mostly YouTubers and forums needing owner accounts). Slots 5-7 left free: other Canadian/Michigan/Calgary list entries were a retailer, a golf school with a hacked blog, inactive since 2024, a radio host's personal blog with no contact for pitches, or big media. Still valid if unsent: 12-17 #59 RP Golf form (until 12-19).
+
+### 1. pitch (guest article) — Flagstick Golf Magazine, Scott MacLeod (flagstick.com, CSV #60)
+To: scotmac@flagstick.com
+Subject: Free guest article for your winter readers: fitting a golf simulator at home
+
+Hi Scott,
+
+Your Indoor Golf Directory helps Ottawa golfers find a bay for the winter. Many of them then ask whether a simulator would fit at home. I'd like to offer a free guest article for Flagstick, with every measurement in feet and metres. Three options:
+
+1. Will a simulator fit my basement? Ceiling height by golfer height
+2. What a budget launch monitor really costs over 3 years, subscriptions included
+3. Garage simulator in a Canadian winter: door tracks, heat, outlets
+
+Sample of our data: https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
+
+Happy to send a full draft this week.
+
+GolfSimSpecs Editors
+
+### 2. pitch (guest article) — Big Picture Big Sound (bigpicturebigsound.com, CSV #61)
+To: info@bigpicturebigsound.com
+Subject: Writer/contributor enquiry: projectors for home golf simulators
+
+Hi Chris and team,
+
+Your UST projector coverage reaches the same readers who are now turning a basement into a golf simulator room, a setup that breaks normal home theater rules: the projector has to clear a swinging club and hit a 10 to 16 ft wide impact screen. I'd like to offer a free contributor article on it. Options:
+
+1. Projector throw for golf simulators: the math by screen width
+2. Short throw vs ultra short throw for a golf room
+3. 16:9 vs 4:3 impact screens with a 9 ft ceiling
+
+Sample: https://golfsimspecs.com/sim-setup/golf-simulator-projector-throw-calculator/
+
+GolfSimSpecs Editors
+
+### 3. pitch (guest article) — MI Golf Journal (migolfjournal.com, CSV #62)
+To: michigangolfjournal@gmail.com
+Subject: Free guest article for Michigan golfers this winter: a home simulator
+
+Hi,
+
+Michigan golfers lose about five months a year to winter, and many look at a home simulator around now. I'd like to offer MI Golf Journal a free guest article written for your readers. Three options:
+
+1. Will a simulator fit my basement? Ceiling height by golfer height
+2. What a budget launch monitor really costs over 3 years, subscriptions included
+3. A winter checklist for a garage simulator (door tracks, heat, outlets)
+
+Sample of our data: https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
+
+Happy to send a full draft this week.
+
+GolfSimSpecs Editors
+
+### 4. form (guest article) — The Michigan Golf Journal (michigangolfjournal.com, CSV #63)
+Form: https://michigangolfjournal.com/contact-us/
+Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Story submission: planning a basement golf simulator room | message=below
+
+Hello,
+
+Your contact page welcomes story submissions, so here is an offer for the winter months: a free article for your readers on planning a basement golf simulator, written from published maker specs, never paid.
+
+It would answer the three questions people ask first: how much ceiling height a golfer needs for a full driver swing (the answer depends on their height), how much room depth sits behind and in front of the ball, and what a starter setup costs over 3 years once launch monitor subscriptions are counted.
+
+Sample of our data: https://golfsimspecs.com/golf-simulators/basement-golf-simulator/
+
+I can send the full draft this week.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Aucune nouvelle.
