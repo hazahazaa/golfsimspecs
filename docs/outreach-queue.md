@@ -397,68 +397,8 @@ Items removed (2-day rule). #54 CE Pro sent 2026-12-14 (f/u 12-19).
 ## 2026-12-15 (ready): CLOSED 2026-12-17
 Items removed. #39 TwinCitiesGolf follow-up sent 2026-12-15 (last email; dead if silent).
 
-## 2026-12-16 (ready)
-
-Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 4 items, 3 to never-contacted domains (1 email, 2 forms) + 1 follow-up (#44 Adam Young, oldest due). Follow-up #45 American Golfer cancelled (fresh-contact rule, dead). Contacts marked dead today: 2 (#45, #53 Golficity old form tab); 12-13 section closed. Pool: 28 "new" (3 used, 15 rejected, 3 new finds rejected). Slots 5-7 left free: today's candidates (best-X lists and adjacent remodel/design pages added 12-16) were templated lists, UK outlets, retailers or builders with quote forms only, or had no published contact. Still valid if unsent: 12-14 email #54 CE Pro (last day today), 12-15 follow-up #39 TwinCitiesGolf (until 12-17).
-
-### 1. follow-up — Adam Young Golf (adamyounggolf.com, CSV #44) (DRAFTED 2026-12-16, SENT 2026-12-17)
-To: adam@adamyounggolf.com
-Subject: Reply in thread: Measured vs calculated spin, for your wedge study readers
-
-Hi Adam, just bumping this in case it got buried. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 2. pitch — Extreme How-To (extremehowto.com, CSV #55) (DRAFTED 2026-12-16, SENT 2026-12-17)
-To: chad@extremehowto.com
-Subject: Ceiling height by golfer height for your indoor golf simulator how-to
-
-Hi Chad,
-
-John Byczek's indoor golf simulator how-to sets a clear target: 14 ft wide, 18 ft deep, 10 ft ceilings, with 9 to 10 ft as the average golfer's need. Readers with an 8 or 9 ft basement then ask: does my ceiling fit my height?
-
-Our free calculator answers it both ways, in ft and m, with the formula shown. With a 9 ft ceiling, a 1 in mat and a 45 in driver, it puts the tallest golfer at about 5 ft 8 in with 12 in of clearance, or 6 ft 3 in with 6 in:
-https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
-
-Could be a useful link next to the ceiling section. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 3. form — BestReviews (bestreviews.com, CSV #56) (FORM TAB FILLED 2026-12-16)
-Form: https://bestreviews.com/contact-us
-Fields: topic=Other | name=GolfSimSpecs Editors | product or category=Golf launch monitors | email=editors@golfsimspecs.com | subject=(no subject field: the first line of the message is the subject) | message=below
-
-Room figures for your best launch monitors guide (for Kevin Luna)
-
-Hi Kevin,
-
-Your best launch monitors guide gives room figures for the SkyTrak+ package (10 ft wide, 8.5 ft ceiling) but not for the Garmin R10, Rapsodo MLM2PRO or Garmin R50, which each need a different distance behind or beside the ball. SkyTrak also now lists the SkyTrak+ as discontinued in favor of the ST MAX.
-
-Our free chart lists the published space needs of 23 launch monitors, those three and the ST MAX included, in feet and meters, each sourced to the maker or a retailer:
-https://golfsimspecs.com/launch-monitors/launch-monitor-space-chart/
-
-Could help readers check their room before buying. Thanks either way.
-
-GolfSimSpecs Editors
-
-### 4. form — Home To Sight (hometosight.com, CSV #57) (FORM TAB FILLED 2026-12-16)
-Form: https://hometosight.com/contact/
-Fields: name=GolfSimSpecs Editors | email=editors@golfsimspecs.com | subject=Ceiling height by golfer height for your small-space simulator list | message=below
-(Form has a "quick check" question: the owner answers it before submitting.)
-
-Hi Ayan,
-
-Your small-space simulator list is clear that a driver needs about 9.5 ft overhead, and many of your readers work with 8 ft basements. The real figure depends on the golfer: a 5 ft 6 in player and a 6 ft 3 in player need different clearance.
-
-Our free calculator works it out from golfer height, driver length and mat, or runs backwards from a ceiling to the tallest golfer it fits, in ft and m with the formula shown:
-https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
-
-Could sit next to your ceiling note. Thanks either way.
-
-GolfSimSpecs Editors
-
-### Décisions pour Lucas
-- Aucune nouvelle (rappel du 15/12 toujours valable : sans comptes forum ou e-mails YouTube affichés par Lucas, la file golf reste à 1-3 neufs/jour).
+## 2026-12-16 (ready): CLOSED 2026-12-19
+Items removed (2-day rule). #44 Adam Young follow-up and #55 Extreme How-To sent 2026-12-17. #56 BestReviews and #57 Home To Sight form tabs (12-16): submission unverifiable, past 2-day window -> dead, no re-contact.
 
 ## 2026-12-17 priority (ready): close open yeses (ADD-ON 2026-12-17 rule 1)
 
@@ -568,6 +508,87 @@ It would answer the three questions people ask first: how much ceiling height a 
 Sample of our data: https://golfsimspecs.com/golf-simulators/basement-golf-simulator/
 
 I can send the full draft this week.
+
+GolfSimSpecs Editors
+
+### Décisions pour Lucas
+- Aucune nouvelle.
+
+## 2026-12-19 (ready)
+
+Cloud prep run (no Chrome, Triumph not readable: replies and SOS/HARO digests not checked here). Cap 7 for golf: 5 items = 4 free GUEST ARTICLE offers to never-contacted domains (adjacent-niche rule 2026-12-16: US state/regional golf magazines with a published editor email; 2026-12-17 rule 2) + 1 follow-up (#54 CE Pro, the only one due). Contacts marked dead today: 2 (#56, #57 old form tabs); 12-16 section closed. Pool: 2 used, 1 rejected, 9 rows added (3 used at once), 28 "new" left. Slots 6-7 left free: write-for-us results were link-selling farms, basement-finishing blogs are all contractors, Minnesota Golfer has no current published address, Global Golfer is UK. Still valid if unsent: 12-18 items #60-#63 (until 12-20), 12-17 #59 RP Golf form (last day today). Pending check (batch, Chrome): EJ Groff link on localgolfsims.com/build-your-own (CSV #11).
+
+### 1. pitch (guest article) — GolfMichigan.com, Brian Weis (golfmichigan.com, CSV #64)
+To: brian@golftrips.com
+Subject: Article submission idea for GolfMichigan.com: a home simulator for the Michigan winter
+
+Hi Brian,
+
+Your "Want to write for us?" page asks for articles that help the reader, so here is an offer rather than a pitch for a product. Many Michigan golfers look at a home simulator around now, and the first question is whether it fits. Three options, 800 to 1,200 words, free:
+
+1. Will a simulator fit my basement? Ceiling height by golfer height
+2. What a budget launch monitor really costs over 3 years, subscriptions included
+3. A winter checklist for a garage simulator (door tracks, heat, outlets)
+
+Sample of our data: https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
+
+GolfSimSpecs Editors
+
+### 2. pitch (guest article) — Carolinas Golf magazine (carolinasgolf.org, CSV #65)
+To: editor@carolinasgolf.org
+Subject: Free article for the new digital edition: fitting a golf simulator at home
+
+Hi,
+
+With Carolinas Golf moving to a digital edition in February, I'd like to offer a free article for it. More members are adding a launch monitor or a full simulator at home, and most first ask whether their room is big enough. Three options:
+
+1. Will a simulator fit my room? Ceiling height by golfer height
+2. What a budget launch monitor really costs over 3 years, subscriptions included
+3. Garage or bonus room: a simple planning checklist
+
+Sample of our data: https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
+
+Happy to send a full draft.
+
+GolfSimSpecs Editors
+
+### 3. pitch (guest article) — Pacific Northwest Golfer, Tom Cade (thepnga.org, CSV #66)
+To: tom.cade@thepnga.org
+Subject: Free article idea for Pacific Northwest Golfer: a simulator for the rainy months
+
+Hi Tom,
+
+Wet Northwest winters send a lot of golfers indoors, and many now look at a launch monitor or simulator at home. I'd like to offer Pacific Northwest Golfer a free article on it, with every measurement in feet and metres for your BC readers. Three options:
+
+1. Will a simulator fit my basement? Ceiling height by golfer height
+2. What a budget launch monitor really costs over 3 years, subscriptions included
+3. Garage simulator checklist: door tracks, heat, outlets
+
+Sample of our data: https://golfsimspecs.com/golf-simulators/golf-simulator-ceiling-height-calculator/
+
+GolfSimSpecs Editors
+
+### 4. pitch (guest article) — Colorado AvidGolfer, Jim Bebbington (coloradoavidgolfer.com, CSV #67)
+To: jbebbington@coloradoavidgolfer.com
+Subject: Free article idea for winter: will a golf simulator fit your room?
+
+Hi Jim,
+
+Colorado golfers lose most of the winter to snow, and many look at a home simulator around now. The first question is always whether the room is big enough. I'd like to offer Colorado AvidGolfer a free article on it, print or online. Three options:
+
+1. Room size for a home simulator: width, depth and ceiling, by golfer height
+2. What a budget launch monitor really costs over 3 years, subscriptions included
+3. A winter checklist for a garage simulator (door tracks, heat, outlets)
+
+Sample of our data: https://golfsimspecs.com/golf-simulators/golf-simulator-room-size-calculator/
+
+GolfSimSpecs Editors
+
+### 5. follow-up (last) — CE Pro, Nick Boever (cepro.com, CSV #54)
+To: nicholas.boever@emeraldx.com
+Subject: Reply in thread: Throw distance math for golf simulator rooms
+
+Hi Nick, just bumping this in case it got buried. Thanks either way.
 
 GolfSimSpecs Editors
 
